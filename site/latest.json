@@ -121,7 +121,7 @@
   "drafts": {
     "2026-12-14": "☀️アンジュルム＆桃羽NEWS｜12/14(月)\n\n公開ソース自動集計（前日〜当日）\n\n【ブログ｜12-14】\nはなとクリスマスマーケット☆ 松本わかな\n🔗https://ameblo.jp/angerme-new/entry-12987488426.html\n\n【ブログ｜12-13】\nシー 伊勢鈴蘭\n🔗https://ameblo.jp/angerme-new/entry-12987406741.html\n\n未連携：X／締切日時の抽出。名前・愛称による分類は出演確認ではありません。 取得要確認：公式ブログ、YouTube、Instagram、TikTok\n\n#アンジュルム #ANGERME #長野桃羽"
   },
-  "checked_at": "2026-12-14T23:10:12+09:00",
+  "checked_at": "2026-12-14T23:12:47+09:00",
   "sources": {
     "公式ニュース": {
       "state": "ok",
@@ -132,12 +132,10 @@
       "count": 3
     },
     "公式ブログ": {
-      "state": "error",
-      "detail": "robots.txt unavailable"
+      "state": "error"
     },
     "YouTube": {
-      "state": "error",
-      "detail": "robots.txt disallows retrieval"
+      "state": "error"
     },
     "Instagram": {
       "state": "not_configured"
@@ -146,5 +144,6 @@
       "state": "not_configured"
     }
   },
-  "last_success_at": "2026-12-14T23:10:12+09:00"
+  "last_success_at": "2026-12-14T23:12:47+09:00",
+  "hidden_urls": []
 }
