@@ -1,42 +1,94 @@
 name: Update and publish Mocchi Press
 on:
   workflow_dispatch:
+    inputs:
+      operation:
+        description: '操作（update=収集 / news=記事 / member=メンバー / restore=復元）'
+        type: choice
+        options: [update, news_edit, news_hide, news_restore, member_edit, member_graduate, member_activate, restore]
+        default: update
+      target:
+        description: '対象（公式記事URL / メンバー氏名 / 復元コミットSHA）'
+        type: string
+      title:
+        description: '記事見出し / メンバー色名（変更する場合のみ）'
+        type: string
+      date:
+        description: '記事日付 / 誕生日（YYYY-MM-DD）'
+        type: string
+      kind:
+        description: 'カテゴリ（ブログ・グループ・FC・チケット・SNS・桃羽・その他） / 色コード #RRGGBB'
+        type: string
+      details:
+        description: '記事の短い説明 / 愛称（カンマ区切り）'
+        type: string
+      extra:
+        description: '関連メンバー氏名（カンマ区切り）'
+        type: string
   push:
     branches: [main]
+    paths: ['.github/workflows/publish.yml', 'mocchi-press-v8.zip']
   schedule:
     - cron: '41 2,5,8,11,14,17,20,23 * * *'
 permissions:
-  contents: write
-  pages: write
-  id-token: write
+  contents: read
 concurrency:
   group: mocchi-pages
   cancel-in-progress: false
 jobs:
   build:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: write
     steps:
       - uses: actions/checkout@v4
-      - name: Expand site package
-        run: unzip -n mocchi-press-v7.zip 'site/*' 'scripts/*' requirements.txt
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Expand V8, keep existing archive
+        run: |
+          set -eu
+          test -f mocchi-press-v8.zip
+          pkg=$(mktemp -d)
+          unzip -q mocchi-press-v8.zip -d "$pkg"
+          mkdir -p site scripts ops
+          cp -a "$pkg/scripts/." scripts/
+          cp "$pkg/requirements.txt" requirements.txt
+          for f in "$pkg"/site/* "$pkg"/site/.nojekyll; do
+            name=$(basename "$f")
+            if [ "$name" = latest.json ] || [ "$name" = members.json ]; then
+              [ -f "site/$name" ] && continue
+            fi
+            cp "$f" "site/$name"
+          done
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - run: pip install -r requirements.txt
-      - run: python scripts/update.py
+      - name: Apply authenticated admin operation
+        run: python scripts/ops.py command
+      - name: Collect public sources
+        if: github.event_name != 'workflow_dispatch' || inputs.operation == 'update'
+        run: python scripts/update.py
         env:
           INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
           INSTAGRAM_ACCOUNT_ID: ${{ secrets.INSTAGRAM_ACCOUNT_ID }}
           META_GRAPH_VERSION: ${{ vars.META_GRAPH_VERSION }}
           TIKTOK_ACCESS_TOKEN: ${{ secrets.TIKTOK_ACCESS_TOKEN }}
-      - name: Save public news archive
+      - name: Validate and apply corrections
+        run: python scripts/ops.py finish
+        env:
+          GA_MEASUREMENT_ID: ${{ vars.GA_MEASUREMENT_ID }}
+      - name: Save versioned public data backup
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add site/latest.json
+          git add site/latest.json site/members.json ops/overrides.json site/health.json
           if ! git diff --cached --quiet; then
-            git commit -m 'Update public news feed'
-            git push
+            git commit -m 'V8 public data backup'
+            git push origin HEAD:main
           fi
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
@@ -45,6 +97,9 @@ jobs:
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -52,3 +107,25 @@ jobs:
       - name: Publish
         id: deployment
         uses: actions/deploy-pages@v4
+  monitor:
+    needs: deploy
+    if: github.event_name != 'workflow_dispatch' || inputs.operation == 'update'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'requests>=2.32,<3'
+      - name: Open or close health alert
+        run: |
+          unzip -o mocchi-press-v8.zip scripts/notify.py
+          python scripts/notify.py
+        env:
+          GH_TOKEN: ${{ github.token }}
