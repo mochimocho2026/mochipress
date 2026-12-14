@@ -1,6 +1,57 @@
 {
   "news": [
     {
+      "id": "pub-3401345080102b8c1511",
+      "title": "お決まり 伊勢鈴蘭",
+      "url": "https://ameblo.jp/angerme-new/entry-12987500280.html",
+      "date": "2026-12-14",
+      "category": "ブログ",
+      "members": [
+        "伊勢鈴蘭"
+      ],
+      "description": "ハロプロ公式サイト掲載ブログの公開情報。詳細は出典へ。",
+      "source": "ハロプロ公式サイト掲載ブログ",
+      "author": "伊勢鈴蘭"
+    },
+    {
+      "id": "pub-36afc9901533ea5d3c50",
+      "title": "おやすみモード ♪為永幸音♪",
+      "url": "https://ameblo.jp/angerme-new/entry-12987500101.html",
+      "date": "2026-12-14",
+      "category": "ブログ",
+      "members": [
+        "為永幸音"
+      ],
+      "description": "ハロプロ公式サイト掲載ブログの公開情報。詳細は出典へ。",
+      "source": "ハロプロ公式サイト掲載ブログ"
+    },
+    {
+      "id": "pub-64e72912062fdae9c060",
+      "title": "になにな♡長野桃羽",
+      "url": "https://ameblo.jp/angerme-new/entry-12987499862.html",
+      "date": "2026-12-14",
+      "category": "ブログ",
+      "members": [
+        "長野桃羽"
+      ],
+      "description": "ハロプロ公式サイト掲載ブログの公開情報。詳細は出典へ。",
+      "source": "ハロプロ公式サイト掲載ブログ",
+      "author": "長野桃羽"
+    },
+    {
+      "id": "archive-790c8bf3964be8ec33bb",
+      "date": "2026-12-14",
+      "category": "ブログ",
+      "url": "https://ameblo.jp/angerme-new/entry-12987498805.html",
+      "title": "ココココ 川名凜",
+      "description": "公式ブログへのリンク。",
+      "members": [
+        "川名凜"
+      ],
+      "source": "過去記事・公式出典確認",
+      "author": "川名凜"
+    },
+    {
       "id": "seed-wakana",
       "date": "2026-12-14",
       "category": "ブログ",
@@ -25,6 +76,59 @@
         "松本わかな"
       ],
       "author": "伊勢鈴蘭"
+    },
+    {
+      "id": "archive-e7a889788af3a5e5fb83",
+      "date": "2026-12-13",
+      "category": "ブログ",
+      "url": "https://ameblo.jp/angerme-new/entry-12987406642.html",
+      "title": "みふたん 後藤花",
+      "description": "公式ブログへのリンク。",
+      "members": [
+        "後藤花"
+      ],
+      "source": "過去記事・公式出典確認",
+      "author": "後藤花"
+    },
+    {
+      "id": "archive-e1b52446b1d97f78ee87",
+      "date": "2026-12-13",
+      "category": "ブログ",
+      "url": "https://ameblo.jp/angerme-new/entry-12987405737.html",
+      "title": "限りある！ 川名凜",
+      "description": "公式ブログへのリンク。",
+      "members": [
+        "川名凜"
+      ],
+      "source": "過去記事・公式出典確認",
+      "author": "川名凜"
+    },
+    {
+      "id": "archive-92d2d178907124a306be",
+      "date": "2026-12-13",
+      "category": "ブログ",
+      "url": "https://ameblo.jp/angerme-new/entry-12987396922.html",
+      "title": "下井谷さんと映画♡ 長野桃羽",
+      "description": "下井谷幸穂との映画について。",
+      "members": [
+        "長野桃羽",
+        "下井谷幸穂"
+      ],
+      "source": "過去記事・公式出典確認",
+      "author": "長野桃羽"
+    },
+    {
+      "id": "pub-8e22e6a9d6f617dfa960",
+      "title": "カメラタイムの出来事 松本わかな",
+      "url": "https://ameblo.jp/angerme-new/entry-12987392688.html",
+      "date": "2026-12-13",
+      "category": "ブログ",
+      "members": [
+        "松本わかな"
+      ],
+      "description": "ハロプロ公式サイト掲載ブログの公開情報。詳細は出典へ。",
+      "source": "ハロプロ公式サイト掲載ブログ",
+      "author": "松本わかな"
     },
     {
       "id": "pub-f869c0781bed628108c4",
@@ -97,6 +201,54 @@
       "source": "公式ニュース"
     },
     {
+      "id": "archive-b94ded76ac4de4693861",
+      "date": "2026-12-07",
+      "category": "FC・チケット",
+      "url": "https://www.upfc.jp/helloproject/news_detail.php?%40uid=KPPiaL556ADBEW3w",
+      "title": "川名凜バースデーイベント グッズ公開",
+      "description": "受付締切12月29日23:59。",
+      "members": [
+        "川名凜"
+      ],
+      "source": "過去記事・公式出典確認"
+    },
+    {
+      "id": "archive-f6100b0526092529243c",
+      "date": "2026-12-06",
+      "category": "FC・チケット",
+      "url": "https://www.upfc.jp/helloproject/news_detail.php?%40uid=23xfYvSbGQHRuB8R",
+      "title": "橋迫鈴FCイベント グッズ公開",
+      "description": "受付締切12月14日23:59。",
+      "members": [
+        "橋迫鈴"
+      ],
+      "source": "過去記事・公式出典確認"
+    },
+    {
+      "id": "archive-e53db41987455916ccfd",
+      "date": "2026-12-04",
+      "category": "FC・チケット",
+      "url": "https://www.upfc.jp/helloproject/news_detail.php?%40uid=JngG0uhYiLFLSwxK",
+      "title": "川名凜バースデーイベント配信発表",
+      "description": "配信の詳細はFC公式ページへ。",
+      "members": [
+        "川名凜"
+      ],
+      "source": "過去記事・公式出典確認"
+    },
+    {
+      "id": "archive-f7ef4afb70e22e770382",
+      "date": "2026-12-02",
+      "category": "FC・チケット",
+      "url": "https://www.upfc.jp/helloproject/news_detail.php?%40uid=yKRSakrNGtpEzS8g",
+      "title": "川名凜バースデーイベント当日券販売",
+      "description": "12月8日の公演の過去の案内。",
+      "members": [
+        "川名凜"
+      ],
+      "source": "過去記事・公式出典確認"
+    },
+    {
       "id": "pub-7dd7a8e74df124000cc0",
       "title": "アンジュルム 新メンバー加入のお知らせ アンジュルム",
       "url": "https://helloproject.com/angerme/news/21327/",
@@ -107,6 +259,41 @@
       "source": "公式ニュース"
     },
     {
+      "id": "archive-97c42d7a5b694e780960",
+      "date": "2026-12-02",
+      "category": "ブログ",
+      "url": "https://ameblo.jp/angerme-new/entry-12986356379.html",
+      "title": "風林火山・極 ありがとう！ 松本わかな",
+      "description": "公式ブログへのリンク。",
+      "members": [
+        "松本わかな"
+      ],
+      "source": "過去記事・公式出典確認",
+      "author": "松本わかな"
+    },
+    {
+      "id": "archive-5b8449fcde7769b635a3",
+      "date": "2026-11-30",
+      "category": "FC・チケット",
+      "url": "https://www.upfc.jp/helloproject/news_detail.php?%40uid=74TKNfrs1k2JbYfJ",
+      "title": "為永幸音バースデーイベント2次受付",
+      "description": "受付は11月30日〜12月6日（終了）。",
+      "members": [
+        "為永幸音"
+      ],
+      "source": "過去記事・公式出典確認"
+    },
+    {
+      "id": "archive-2f0a5a3c5cffa1021232",
+      "date": "2026-11-27",
+      "category": "FC・チケット",
+      "url": "https://www.upfc.jp/helloproject/news_detail.php?%40uid=j8AYgFVEir8yVKVj",
+      "title": "クリスマスFCイベント 当日券予約",
+      "description": "12月17日の公演の予約販売に関する過去の案内。",
+      "members": [],
+      "source": "過去記事・公式出典確認"
+    },
+    {
       "id": "pub-e15f871b9672e25f18b5",
       "title": "ハロー！プロジェクト オフィシャルショップ大阪店臨時休業のお知らせ HELLO! PROJECT",
       "url": "https://helloproject.com/angerme/news/21345/",
@@ -115,14 +302,159 @@
       "members": [],
       "description": "公式ニュースの公開情報。詳細は出典へ。",
       "source": "公式ニュース"
+    },
+    {
+      "id": "archive-b43fad52ad611329e6af",
+      "date": "2026-11-27",
+      "category": "グループ",
+      "url": "https://helloproject.com/angerme/news/21342/",
+      "title": "秋ツアーファイナル「風林火山・極」グッズ情報",
+      "description": "12月2日の公演のグッズを案内。",
+      "members": [],
+      "source": "過去記事・公式出典確認"
+    },
+    {
+      "id": "archive-ed18d2ad1bc3f069cf59",
+      "date": "2026-11-27",
+      "category": "グループ",
+      "url": "https://helloproject.com/angerme/news/21329/",
+      "title": "「陰と陽 DUALITY」ライブ音源配信へ",
+      "description": "12月2日からライブ音源を配信するとの発表。",
+      "members": [],
+      "source": "過去記事・公式出典確認"
+    },
+    {
+      "id": "archive-3a4ed89ba62fb0a95705",
+      "date": "2026-11-25",
+      "category": "FC・チケット",
+      "url": "https://www.upfc.jp/helloproject/news_detail.php?%40uid=T9f61ExJNdPiz5PD",
+      "title": "為永幸音バースデーイベントのグッズ",
+      "description": "公式FCショップの過去の発表。",
+      "members": [
+        "為永幸音"
+      ],
+      "source": "過去記事・公式出典確認"
+    },
+    {
+      "id": "archive-83c95e7e3b4a74035cf6",
+      "date": "2026-11-23",
+      "category": "ブログ",
+      "url": "https://ameblo.jp/angerme-new/entry-12985443447.html",
+      "title": "ﾂｲﾝﾃｰﾙ 長野桃羽",
+      "description": "ツインテールについて。",
+      "members": [
+        "長野桃羽"
+      ],
+      "source": "過去記事・公式出典確認",
+      "author": "長野桃羽"
+    },
+    {
+      "id": "archive-ae6d597c064eb9194e4b",
+      "date": "2026-11-20",
+      "category": "FC・チケット",
+      "url": "https://www.upfc.jp/helloproject/news_detail.php?%40uid=rhunMhqhxs6vGsTh",
+      "title": "風林火山・極 公式リセール出品案内",
+      "description": "公演終了済みの過去の案内。",
+      "members": [],
+      "source": "過去記事・公式出典確認"
+    },
+    {
+      "id": "archive-9dbf06cdb11173ff82fd",
+      "date": "2026-11-20",
+      "category": "FC・チケット",
+      "url": "https://www.upfc.jp/helloproject/news_detail.php?%40uid=hVAiXQvJpPvs4Mhn",
+      "title": "橋迫鈴FCイベント「シャリとマグロ」開催発表",
+      "description": "2027年2月22日開催。",
+      "members": [
+        "橋迫鈴"
+      ],
+      "source": "過去記事・公式出典確認"
+    },
+    {
+      "id": "archive-f8d9754997fe7c7977d7",
+      "date": "2026-11-20",
+      "category": "FC・チケット",
+      "url": "https://www.upfc.jp/helloproject/news_detail.php?%40uid=UVDJ8nYSqf1tkrKx",
+      "title": "風林火山・極 公式リセール購入案内",
+      "description": "申込期間は11月20日〜24日（終了）。",
+      "members": [],
+      "source": "過去記事・公式出典確認"
+    },
+    {
+      "id": "archive-3a36cc99bb9846150725",
+      "date": "2026-11-19",
+      "category": "FC・チケット",
+      "url": "https://www.upfc.jp/helloproject/news_detail.php?%40uid=5IkPrshQDKfyAPzY",
+      "title": "川名凜バースデーイベントの当日券予約",
+      "description": "12月8日開催分の過去の案内。",
+      "members": [
+        "川名凜"
+      ],
+      "source": "過去記事・公式出典確認"
+    },
+    {
+      "id": "archive-0df93d88daee4322de72",
+      "date": "2026-11-18",
+      "category": "FC・チケット",
+      "url": "https://www.upfc.jp/helloproject/news_detail.php?%40uid=TQaAs6ebLE0uXUe4",
+      "title": "伊勢鈴蘭・川名凜の大阪バースデーイベント先行受付",
+      "description": "2027年1月25日開催。先行受付は12月2日終了。",
+      "members": [
+        "伊勢鈴蘭",
+        "川名凜"
+      ],
+      "source": "過去記事・公式出典確認"
+    },
+    {
+      "id": "archive-70bde461d75f369e2c81",
+      "date": "2026-11-17",
+      "category": "ブログ",
+      "url": "https://ameblo.jp/angerme-new/entry-12984799189.html",
+      "title": "すき本 長野桃羽",
+      "description": "好きな読書ジャンルについて。",
+      "members": [
+        "長野桃羽"
+      ],
+      "source": "過去記事・公式出典確認",
+      "author": "長野桃羽"
+    },
+    {
+      "id": "archive-db05fa1b0079c40dc1bb",
+      "date": "2026-11-15",
+      "category": "ブログ",
+      "url": "https://ameblo.jp/angerme-new/entry-12984610033.html",
+      "title": "アンジュだいすき〜長野桃羽",
+      "description": "公演の感想とファンへの感謝。",
+      "members": [
+        "長野桃羽"
+      ],
+      "source": "過去記事・公式出典確認",
+      "author": "長野桃羽"
+    },
+    {
+      "id": "archive-e7222df2cded03b275f9",
+      "date": "2026-11-14",
+      "category": "ブログ",
+      "url": "https://ameblo.jp/angerme-new/entry-12984514368.html",
+      "title": "伊勢鈴蘭のブログ：翌日の公演を前に",
+      "description": "翌日の公演への思いを綴る。",
+      "members": [
+        "伊勢鈴蘭"
+      ],
+      "source": "過去記事・公式出典確認",
+      "author": "伊勢鈴蘭"
     }
   ],
   "events": [],
   "drafts": {
-    "2026-12-14": "☀️アンジュルム＆桃羽NEWS｜12/14(月)\n\n公開ソース自動集計（前日〜当日）\n\n【ブログ｜12-14】\nはなとクリスマスマーケット☆ 松本わかな\n🔗https://ameblo.jp/angerme-new/entry-12987488426.html\n\n【ブログ｜12-13】\nシー 伊勢鈴蘭\n🔗https://ameblo.jp/angerme-new/entry-12987406741.html\n\n未連携：X／締切日時の抽出。名前・愛称による分類は出演確認ではありません。 取得要確認：公式ブログ、YouTube、Instagram、TikTok\n\n#アンジュルム #ANGERME #長野桃羽"
+    "2026-12-14": "☀️アンジュルム＆桃羽NEWS｜12/14(月)\n\n公開ソース自動集計（前日〜当日）\n\n【ブログ｜12-14】\nお決まり 伊勢鈴蘭\n🔗https://ameblo.jp/angerme-new/entry-12987500280.html\n\n【ブログ｜12-14】\nおやすみモード ♪為永幸音♪\n🔗https://ameblo.jp/angerme-new/entry-12987500101.html\n\n【ブログ｜12-14】\nになにな♡長野桃羽\n🔗https://ameblo.jp/angerme-new/entry-12987499862.html\n\n【ブログ｜12-14】\nココココ 川名凜\n🔗https://ameblo.jp/angerme-new/entry-12987498805.html\n\n【ブログ｜12-14】\nはなとクリスマスマーケット☆ 松本わかな\n🔗https://ameblo.jp/angerme-new/entry-12987488426.html\n\n【ブログ｜12-13】\nシー 伊勢鈴蘭\n🔗https://ameblo.jp/angerme-new/entry-12987406741.html\n\n【ブログ｜12-13】\nみふたん 後藤花\n🔗https://ameblo.jp/angerme-new/entry-12987406642.html\n\n【ブログ｜12-13】\n限りある！ 川名凜\n🔗https://ameblo.jp/angerme-new/entry-12987405737.html\n\n【ブログ｜12-13】\n下井谷さんと映画♡ 長野桃羽\n🔗https://ameblo.jp/angerme-new/entry-12987396922.html\n\n【ブログ｜12-13】\nカメラタイムの出来事 松本わかな\n🔗https://ameblo.jp/angerme-new/entry-12987392688.html\n\n未連携：X／締切日時の抽出。名前・愛称による分類は出演確認ではありません。 取得要確認：公式ブログ、YouTube、Instagram、TikTok\n\n#アンジュルム #ANGERME #長野桃羽"
   },
-  "checked_at": "2026-12-14T23:12:47+09:00",
+  "checked_at": "2026-12-14T23:31:24+09:00",
   "sources": {
+    "公式サイト掲載ブログ": {
+      "state": "ok",
+      "count": 10
+    },
     "公式ニュース": {
       "state": "ok",
       "count": 8
@@ -144,6 +476,6 @@
       "state": "not_configured"
     }
   },
-  "last_success_at": "2026-12-14T23:12:47+09:00",
+  "last_success_at": "2026-12-14T23:31:24+09:00",
   "hidden_urls": []
 }
