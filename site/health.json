@@ -1,11 +1,12 @@
 {
-  "checked_at": "2026-12-16T06:48:52+09:00",
+  "checked_at": "2026-12-16T07:04:58+09:00",
   "errors": [
     "公式ブログ",
     "YouTube"
   ],
   "unconfigured": [
     "Instagram",
-    "TikTok"
+    "TikTok",
+    "ブログ過去記事"
   ]
 }
