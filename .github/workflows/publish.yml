@@ -27,7 +27,7 @@ on:
         type: string
   push:
     branches: [main]
-    paths: ['.github/workflows/publish.yml', 'mocchi-press-v8.4.1.zip']
+    paths: ['.github/workflows/publish.yml', 'mocchi-press-v8.6.zip']
   schedule:
     - cron: '41 2,5,8,11,14,17,20,23 * * *'
 permissions:
@@ -47,12 +47,12 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
-      - name: Expand V8.4.1, keep existing archive
+      - name: Expand V8.6, keep existing archive
         run: |
           set -eu
-          test -f mocchi-press-v8.4.1.zip
+          test -f mocchi-press-v8.6.zip
           pkg=$(mktemp -d)
-          unzip -q mocchi-press-v8.4.1.zip -d "$pkg"
+          unzip -q mocchi-press-v8.6.zip -d "$pkg"
           mkdir -p site scripts ops
           cp -a "$pkg/scripts/." scripts/
           cp "$pkg/requirements.txt" requirements.txt
@@ -77,6 +77,11 @@ jobs:
           INSTAGRAM_ACCOUNT_ID: ${{ secrets.INSTAGRAM_ACCOUNT_ID }}
           META_GRAPH_VERSION: ${{ vars.META_GRAPH_VERSION }}
           TIKTOK_ACCESS_TOKEN: ${{ secrets.TIKTOK_ACCESS_TOKEN }}
+      - name: Resume public blog archive
+        if: github.event_name != 'workflow_dispatch' || inputs.operation == 'update'
+        run: python scripts/backfill.py
+        env:
+          AMEBA_ARCHIVE_ALLOWED: ${{ vars.AMEBA_ARCHIVE_ALLOWED }}
       - name: Validate and apply corrections
         run: python scripts/ops.py finish
         env:
@@ -86,6 +91,7 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add site/latest.json site/members.json ops/overrides.json site/health.json
+          if [ -f ops/blog-backfill.json ]; then git add ops/blog-backfill.json; fi
           if ! git diff --cached --quiet; then
             git commit -m 'V8 public data backup'
             git push origin HEAD:main
@@ -125,7 +131,7 @@ jobs:
       - run: pip install 'requests>=2.32,<3'
       - name: Open or close health alert
         run: |
-          unzip -o mocchi-press-v8.4.1.zip scripts/notify.py
+          unzip -o mocchi-press-v8.6.zip scripts/notify.py
           python scripts/notify.py
         env:
           GH_TOKEN: ${{ github.token }}
