@@ -1,4 +1,4 @@
-name: Update and publish Mocchi Press
+name: name: Update and publish Mocchi Press
 on:
   workflow_dispatch:
     inputs:
@@ -27,7 +27,7 @@ on:
         type: string
   push:
     branches: [main]
-    paths: ['.github/workflows/publish.yml', 'mocchi-press-v8.1.zip']
+    paths: ['.github/workflows/publish.yml', 'mocchi-press-v8.2.zip']
   schedule:
     - cron: '41 2,5,8,11,14,17,20,23 * * *'
 permissions:
@@ -47,12 +47,12 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
-      - name: Expand V8.1, keep existing archive
+      - name: Expand V8.2, keep existing archive
         run: |
           set -eu
-          test -f mocchi-press-v8.1.zip
+          test -f mocchi-press-v8.2.zip
           pkg=$(mktemp -d)
-          unzip -q mocchi-press-v8.1.zip -d "$pkg"
+          unzip -q mocchi-press-v8.2.zip -d "$pkg"
           mkdir -p site scripts ops
           cp -a "$pkg/scripts/." scripts/
           cp "$pkg/requirements.txt" requirements.txt
@@ -80,7 +80,7 @@ jobs:
       - name: Validate and apply corrections
         run: python scripts/ops.py finish
         env:
-          GA_MEASUREMENT_ID: ${{ vars.GA_MEASUREMENT_ID }}
+          CF_WEB_ANALYTICS_TOKEN: ${{ vars.CF_WEB_ANALYTICS_TOKEN }}
       - name: Save versioned public data backup
         run: |
           git config user.name 'github-actions[bot]'
@@ -125,7 +125,7 @@ jobs:
       - run: pip install 'requests>=2.32,<3'
       - name: Open or close health alert
         run: |
-          unzip -o mocchi-press-v8.1.zip scripts/notify.py
+          unzip -o mocchi-press-v8.2.zip scripts/notify.py
           python scripts/notify.py
         env:
           GH_TOKEN: ${{ github.token }}
