@@ -27,7 +27,7 @@ on:
         type: string
   push:
     branches: [main]
-    paths: ['.github/workflows/publish.yml', 'mocchi-press-v8.6.zip']
+    paths: ['.github/workflows/publish.yml', 'mocchi-press-v8.7.zip']
   schedule:
     - cron: '41 2,5,8,11,14,17,20,23 * * *'
 permissions:
@@ -47,12 +47,12 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
-      - name: Expand V8.6, keep existing archive
+      - name: Expand V8.7, keep existing archive
         run: |
           set -eu
-          test -f mocchi-press-v8.6.zip
+          test -f mocchi-press-v8.7.zip
           pkg=$(mktemp -d)
-          unzip -q mocchi-press-v8.6.zip -d "$pkg"
+          unzip -q mocchi-press-v8.7.zip -d "$pkg"
           mkdir -p site scripts ops
           cp -a "$pkg/scripts/." scripts/
           cp "$pkg/requirements.txt" requirements.txt
@@ -131,7 +131,7 @@ jobs:
       - run: pip install 'requests>=2.32,<3'
       - name: Open or close health alert
         run: |
-          unzip -o mocchi-press-v8.6.zip scripts/notify.py
+          unzip -o mocchi-press-v8.7.zip scripts/notify.py
           python scripts/notify.py
         env:
           GH_TOKEN: ${{ github.token }}
