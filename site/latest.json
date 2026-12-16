@@ -1,16 +1,28 @@
 {
   "news": [
     {
+      "id": "pub-e74beb84918dc56ff769",
+      "title": "NEW 12/21(月)新店舗「ハロー！プロジェクト オフィシャルショップ東京店」オープンのお知らせ HELLO! PROJECT",
+      "url": "https://helloproject.com/angerme/news/21429/",
+      "date": "2026-12-16",
+      "category": "グループ",
+      "members": [],
+      "description": "公式ニュースの公開情報。詳細は出典へ。",
+      "source": "公式ニュース"
+    },
+    {
       "id": "pub-a2c65c3bd6affdbc537a",
       "url": "https://ameblo.jp/angerme-new/entry-12987593161.html",
       "date": "2026-12-15",
       "category": "ブログ",
-      "title": "伊勢鈴蘭｜公式ブログ",
+      "title": "60TRY部での共演と次回出演のお知らせ",
       "description": "",
       "members": [
         "伊勢鈴蘭"
       ],
       "source": "公式ブログ索引",
+      "topic": "60TRY部での共演と次回出演のお知らせ",
+      "topic_source": "confirmed",
       "author": "伊勢鈴蘭",
       "lucky_items": []
     },
@@ -19,12 +31,16 @@
       "url": "https://ameblo.jp/angerme-new/entry-12987591775.html",
       "date": "2026-12-15",
       "category": "ブログ",
-      "title": "下井谷幸穂｜公式ブログ",
+      "title": "川名凜・為永幸音と麻辣湯へ",
       "description": "",
       "members": [
-        "下井谷幸穂"
+        "下井谷幸穂",
+        "川名凜",
+        "為永幸音"
       ],
       "source": "公式ブログ索引",
+      "topic": "川名凜・為永幸音と麻辣湯へ",
+      "topic_source": "confirmed",
       "author": "下井谷幸穂",
       "lucky_items": []
     },
@@ -33,12 +49,17 @@
       "url": "https://ameblo.jp/angerme-new/entry-12987591033.html",
       "date": "2026-12-15",
       "category": "ブログ",
-      "title": "川名凜｜公式ブログ",
+      "title": "ぴあアリーナ公演に合わせた赤髪",
       "description": "",
       "members": [
-        "川名凜"
+        "川名凜",
+        "松本わかな",
+        "伊勢鈴蘭",
+        "平山遊季"
       ],
       "source": "公式ブログ索引",
+      "topic": "ぴあアリーナ公演に合わせた赤髪",
+      "topic_source": "confirmed",
       "author": "川名凜",
       "lucky_items": []
     },
@@ -72,12 +93,16 @@
       "url": "https://ameblo.jp/angerme-new/entry-12987584163.html",
       "date": "2026-12-15",
       "category": "ブログ",
-      "title": "松本わかな｜公式ブログ",
+      "title": "形状記憶の折りたたみ傘と衣装の話",
       "description": "",
       "members": [
-        "松本わかな"
+        "松本わかな",
+        "吉田光里",
+        "坂本葵花"
       ],
       "source": "公式ブログ索引",
+      "topic": "形状記憶の折りたたみ傘と衣装の話",
+      "topic_source": "confirmed",
       "author": "松本わかな",
       "lucky_items": []
     },
@@ -86,12 +111,14 @@
       "url": "https://ameblo.jp/angerme-new/entry-12987581674.html",
       "date": "2026-12-15",
       "category": "ブログ",
-      "title": "橋迫鈴｜公式ブログ",
+      "title": "ディズニーシーで購入した記念写真",
       "description": "",
       "members": [
         "橋迫鈴"
       ],
       "source": "公式ブログ索引",
+      "topic": "ディズニーシーで購入した記念写真",
+      "topic_source": "confirmed",
       "author": "橋迫鈴",
       "lucky_items": []
     },
@@ -100,12 +127,14 @@
       "url": "https://ameblo.jp/angerme-new/entry-12987500280.html",
       "date": "2026-12-14",
       "category": "ブログ",
-      "title": "伊勢鈴蘭｜公式ブログ",
+      "title": "お決まり",
       "description": "",
       "members": [
         "伊勢鈴蘭"
       ],
       "source": "公式ブログ索引",
+      "topic": "お決まり",
+      "topic_source": "source_title",
       "author": "伊勢鈴蘭",
       "lucky_items": []
     },
@@ -114,10 +143,15 @@
       "url": "https://ameblo.jp/angerme-new/entry-12987500101.html",
       "date": "2026-12-14",
       "category": "ブログ",
-      "title": "アンジュルム｜公式ブログ",
+      "title": "おやすみモード",
       "description": "",
-      "members": [],
+      "members": [
+        "為永幸音"
+      ],
       "source": "公式ブログ索引",
+      "topic": "おやすみモード",
+      "topic_source": "source_title",
+      "author": "為永幸音",
       "lucky_items": []
     },
     {
@@ -146,16 +180,19 @@
       ]
     },
     {
-      "id": "archive-790c8bf3964be8ec33bb",
+      "id": "pub-790c8bf3964be8ec33bb",
       "url": "https://ameblo.jp/angerme-new/entry-12987498805.html",
       "date": "2026-12-14",
       "category": "ブログ",
-      "title": "川名凜｜公式ブログ",
+      "title": "味噌ラーメンとコーン・陶芸",
       "description": "",
       "members": [
-        "川名凜"
+        "川名凜",
+        "下井谷幸穂"
       ],
       "source": "公式ブログ索引",
+      "topic": "味噌ラーメンとコーン・陶芸",
+      "topic_source": "confirmed",
       "author": "川名凜",
       "lucky_items": []
     },
@@ -181,12 +218,15 @@
       "url": "https://ameblo.jp/angerme-new/entry-12987406741.html",
       "date": "2026-12-13",
       "category": "ブログ",
-      "title": "伊勢鈴蘭｜公式ブログ",
+      "title": "ディズニーシーの思い出と新曲のコール",
       "description": "",
       "members": [
-        "伊勢鈴蘭"
+        "伊勢鈴蘭",
+        "松本わかな"
       ],
       "source": "公式ブログ索引",
+      "topic": "ディズニーシーの思い出と新曲のコール",
+      "topic_source": "confirmed",
       "author": "伊勢鈴蘭",
       "lucky_items": []
     },
@@ -195,12 +235,14 @@
       "url": "https://ameblo.jp/angerme-new/entry-12987406642.html",
       "date": "2026-12-13",
       "category": "ブログ",
-      "title": "後藤花｜公式ブログ",
+      "title": "みふたんの誕生日をお祝い",
       "description": "",
       "members": [
         "後藤花"
       ],
       "source": "公式ブログ索引",
+      "topic": "みふたんの誕生日をお祝い",
+      "topic_source": "confirmed",
       "author": "後藤花",
       "lucky_items": []
     },
@@ -209,12 +251,14 @@
       "url": "https://ameblo.jp/angerme-new/entry-12987405737.html",
       "date": "2026-12-13",
       "category": "ブログ",
-      "title": "川名凜｜公式ブログ",
+      "title": "冬のイルミネーションと最近聴く音楽",
       "description": "",
       "members": [
         "川名凜"
       ],
       "source": "公式ブログ索引",
+      "topic": "冬のイルミネーションと最近聴く音楽",
+      "topic_source": "confirmed",
       "author": "川名凜",
       "lucky_items": []
     },
@@ -373,12 +417,15 @@
       "url": "https://ameblo.jp/angerme-new/entry-12986740329.html",
       "date": "2026-12-06",
       "category": "ブログ",
-      "title": "橋迫鈴｜公式ブログ",
+      "title": "川名凜の誕生日をお祝い",
       "description": "",
       "members": [
-        "橋迫鈴"
+        "橋迫鈴",
+        "川名凜"
       ],
       "source": "公式ブログ索引",
+      "topic": "川名凜の誕生日をお祝い",
+      "topic_source": "confirmed",
       "author": "橋迫鈴",
       "lucky_items": []
     },
@@ -417,12 +464,14 @@
       "url": "https://ameblo.jp/angerme-new/entry-12986423333.html",
       "date": "2026-12-03",
       "category": "ブログ",
-      "title": "橋迫鈴｜公式ブログ",
+      "title": "ぴあアリーナ公演とダンスの振り返り",
       "description": "",
       "members": [
         "橋迫鈴"
       ],
       "source": "公式ブログ索引",
+      "topic": "ぴあアリーナ公演とダンスの振り返り",
+      "topic_source": "confirmed",
       "author": "橋迫鈴",
       "lucky_items": []
     },
@@ -440,7 +489,7 @@
     },
     {
       "id": "pub-7dd7a8e74df124000cc0",
-      "title": "アンジュルム 新メンバー加入のお知らせ アンジュルム",
+      "title": "アンジュルム 新メンバー加入のお知らせ",
       "url": "https://helloproject.com/angerme/news/21327/",
       "date": "2026-12-02",
       "category": "グループ",
@@ -776,12 +825,18 @@
       "url": "https://ameblo.jp/angerme-new/entry-12964686624.html",
       "date": "2026-04-30",
       "category": "ブログ",
-      "title": "長野桃羽｜公式ブログ",
+      "title": "メンバー5人でアイス万博へ",
       "description": "",
       "members": [
-        "長野桃羽"
+        "長野桃羽",
+        "伊勢鈴蘭",
+        "為永幸音",
+        "下井谷幸穂",
+        "後藤花"
       ],
       "source": "公式ブログ索引",
+      "topic": "メンバー5人でアイス万博へ",
+      "topic_source": "confirmed",
       "author": "長野桃羽",
       "lucky_items": []
     },
@@ -790,12 +845,14 @@
       "url": "https://ameblo.jp/angerme-new/entry-12964154352.html",
       "date": "2026-04-25",
       "category": "ブログ",
-      "title": "長野桃羽｜公式ブログ",
+      "title": "春ツアー群馬公演と福岡公演への期待",
       "description": "",
       "members": [
         "長野桃羽"
       ],
       "source": "公式ブログ索引",
+      "topic": "春ツアー群馬公演と福岡公演への期待",
+      "topic_source": "confirmed",
       "author": "長野桃羽",
       "lucky_items": []
     },
@@ -820,12 +877,14 @@
       "url": "https://ameblo.jp/angerme-new/entry-12962502644.html",
       "date": "2026-04-09",
       "category": "ブログ",
-      "title": "長野桃羽｜公式ブログ",
+      "title": "プレバトで1位・特待生に",
       "description": "",
       "members": [
         "長野桃羽"
       ],
       "source": "公式ブログ索引",
+      "topic": "プレバトで1位・特待生に",
+      "topic_source": "confirmed",
       "author": "長野桃羽",
       "lucky_items": [
         {
@@ -895,12 +954,14 @@
       "url": "https://ameblo.jp/angerme-new/entry-12947573589.html",
       "date": "2025-11-21",
       "category": "ブログ",
-      "title": "長野桃羽｜公式ブログ",
+      "title": "海外映画と武道館公演のリハーサル",
       "description": "",
       "members": [
         "長野桃羽"
       ],
       "source": "公式ブログ索引",
+      "topic": "海外映画と武道館公演のリハーサル",
+      "topic_source": "confirmed",
       "author": "長野桃羽",
       "lucky_items": [
         {
@@ -918,12 +979,14 @@
       "url": "https://ameblo.jp/angerme-new/entry-12933628395.html",
       "date": "2025-09-26",
       "category": "ブログ",
-      "title": "長野桃羽｜公式ブログ",
+      "title": "MotoGPステージ欠席と秋ツアーのお知らせ",
       "description": "",
       "members": [
         "長野桃羽"
       ],
       "source": "公式ブログ索引",
+      "topic": "MotoGPステージ欠席と秋ツアーのお知らせ",
+      "topic_source": "confirmed",
       "author": "長野桃羽",
       "lucky_items": [
         {
@@ -941,14 +1004,26 @@
       "url": "https://ameblo.jp/angerme-new/entry-12931785171.html",
       "date": "2025-09-20",
       "category": "ブログ",
-      "title": "長野桃羽｜公式ブログ",
+      "title": "遠征先の差し入れ・ずんだシェイク",
       "description": "",
       "members": [
-        "長野桃羽"
+        "長野桃羽",
+        "平山遊季"
       ],
       "source": "公式ブログ索引",
+      "topic": "遠征先の差し入れ・ずんだシェイク",
+      "topic_source": "confirmed",
       "author": "長野桃羽",
-      "lucky_items": []
+      "lucky_items": [
+        {
+          "date": "2025-09-21",
+          "value": "アクセサリー"
+        },
+        {
+          "date": "2025-09-19",
+          "value": "わくわくどきどきもちもっちな気もっち"
+        }
+      ]
     },
     {
       "id": "pub-2afae0b63ad3b09ed780",
@@ -1132,9 +1207,9 @@
   ],
   "events": [],
   "drafts": {
-    "2026-12-16": "☀️アンジュルム＆桃羽NEWS｜12/16(水)\n\n公開ソース自動集計（前日〜当日）\n\n【ブログ｜12-15】\n伊勢鈴蘭｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12987593161.html\n\n【ブログ｜12-15】\n下井谷幸穂｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12987591775.html\n\n【ブログ｜12-15】\n川名凜｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12987591033.html\n\n【ブログ｜12-15】\nメンバーと初めてのディズニーシー\n🔗https://ameblo.jp/angerme-new/entry-12987588073.html\n\n【ブログ｜12-15】\n松本わかな｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12987584163.html\n\n【ブログ｜12-15】\n橋迫鈴｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12987581674.html\n\n未連携：X／締切日時の抽出。名前・愛称による分類は出演確認ではありません。 取得要確認：公式ブログ、YouTube、Instagram、TikTok、ブログ過去記事\n\n#アンジュルム #ANGERME #長野桃羽"
+    "2026-12-16": "☀️アンジュルム＆桃羽NEWS｜12/16(水)\n\n公開ソース自動集計（前日〜当日）\n\n【グループ｜12-16】\nNEW 12/21(月)新店舗「ハロー！プロジェクト オフィシャルショップ東京店」オープンのお知らせ HELLO! PROJECT\n🔗https://helloproject.com/angerme/news/21429/\n\n【ブログ｜12-15】\n60TRY部での共演と次回出演のお知らせ\n🔗https://ameblo.jp/angerme-new/entry-12987593161.html\n\n【ブログ｜12-15】\n川名凜・為永幸音と麻辣湯へ\n🔗https://ameblo.jp/angerme-new/entry-12987591775.html\n\n【ブログ｜12-15】\nぴあアリーナ公演に合わせた赤髪\n🔗https://ameblo.jp/angerme-new/entry-12987591033.html\n\n【ブログ｜12-15】\nメンバーと初めてのディズニーシー\n🔗https://ameblo.jp/angerme-new/entry-12987588073.html\n\n【ブログ｜12-15】\n形状記憶の折りたたみ傘と衣装の話\n🔗https://ameblo.jp/angerme-new/entry-12987584163.html\n\n【ブログ｜12-15】\nディズニーシーで購入した記念写真\n🔗https://ameblo.jp/angerme-new/entry-12987581674.html\n\n未連携：X／締切日時の抽出。名前・愛称による分類は出演確認ではありません。 取得要確認：公式ブログ、YouTube、Instagram、TikTok、ブログ過去記事\n\n#アンジュルム #ANGERME #長野桃羽"
   },
-  "checked_at": "2026-12-16T17:39:11+09:00",
+  "checked_at": "2026-12-16T18:00:21+09:00",
   "sources": {
     "公式サイト掲載ブログ": {
       "state": "ok",
@@ -1164,7 +1239,7 @@
       "state": "not_configured"
     }
   },
-  "last_success_at": "2026-12-16T17:39:11+09:00",
+  "last_success_at": "2026-12-16T18:00:21+09:00",
   "archive_coverage": {
     "state": "paused",
     "detail": "過去記事の自動取得停止中・手動確認で補完",
@@ -1186,7 +1261,7 @@
         "review": 0,
         "list_complete": false,
         "indexed": 6,
-        "lucky": 8
+        "lucky": 10
       },
       "202510": {
         "expected_month_total": null,
