@@ -153,8 +153,8 @@
   },
   "ZYX｜白いtokyo": {
     "id": null,
-    "checked": "2026-12-16",
-    "revision": 2
+    "checked": "2026-12-17",
+    "revision": 3
   },
   "モーニング娘。｜わがまま気のまま愛のジョーク": {
     "id": "688190415",
@@ -2747,6 +2747,102 @@
     "revision": 3
   },
   "release:688190445": {
+    "checked": "2026-12-17",
+    "revision": 3
+  },
+  "release:1339083272": {
+    "checked": "2026-12-17",
+    "revision": 3
+  },
+  "release:272786534": {
+    "checked": "2026-12-17",
+    "revision": 3
+  },
+  "release:272144967": {
+    "checked": "2026-12-17",
+    "revision": 3
+  },
+  "release:272580533": {
+    "checked": "2026-12-17",
+    "revision": 3
+  },
+  "release:627335546": {
+    "checked": "2026-12-17",
+    "revision": 3
+  },
+  "release:1874903431": {
+    "checked": "2026-12-17",
+    "revision": 3
+  },
+  "release:589366012": {
+    "checked": "2026-12-17",
+    "revision": 3
+  },
+  "release:212081729": {
+    "checked": "2026-12-17",
+    "revision": 3
+  },
+  "release:538739567": {
+    "checked": "2026-12-17",
+    "revision": 3
+  },
+  "release:209705392": {
+    "checked": "2026-12-17",
+    "revision": 3
+  },
+  "release:335762579": {
+    "checked": "2026-12-17",
+    "revision": 3
+  },
+  "release:563499530": {
+    "checked": "2026-12-17",
+    "revision": 3
+  },
+  "release:209701092": {
+    "checked": "2026-12-17",
+    "revision": 3
+  },
+  "release:1438607870": {
+    "checked": "2026-12-17",
+    "revision": 3
+  },
+  "release:271693311": {
+    "checked": "2026-12-17",
+    "revision": 3
+  },
+  "release:405171515": {
+    "checked": "2026-12-17",
+    "revision": 3
+  },
+  "release:278098146": {
+    "checked": "2026-12-17",
+    "revision": 3
+  },
+  "release:325649953": {
+    "checked": "2026-12-17",
+    "revision": 3
+  },
+  "release:212081730": {
+    "checked": "2026-12-17",
+    "revision": 3
+  },
+  "release:212082502": {
+    "checked": "2026-12-17",
+    "revision": 3
+  },
+  "release:214325099": {
+    "checked": "2026-12-17",
+    "revision": 3
+  },
+  "release:514495011": {
+    "checked": "2026-12-17",
+    "revision": 3
+  },
+  "release:688190229": {
+    "checked": "2026-12-17",
+    "revision": 3
+  },
+  "release:212082501": {
     "checked": "2026-12-17",
     "revision": 3
   }
