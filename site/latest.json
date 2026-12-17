@@ -1,6 +1,16 @@
 {
   "news": [
     {
+      "id": "pub-9538b12be5b22f4349fe",
+      "title": "「Hello! Projectデジタルコレクション」にてクリスマスキャンペーンを開催します！",
+      "url": "https://www.upfc.jp/helloproject/news_detail.php?@uid=I4zN4Dxvst1QK9k4",
+      "date": "2026-12-18",
+      "category": "FC・チケット",
+      "members": [],
+      "description": "FC公開情報の公開情報。詳細は出典へ。",
+      "source": "FC公開情報"
+    },
+    {
       "id": "pub-c0dd0be8af7b7f1bc9eb",
       "title": "「Hello! Projectデジタルコレクション」期間限定レアリティ確定チケット専用カードパック追加！",
       "url": "https://www.upfc.jp/helloproject/news_detail.php?@uid=6D5GEiaMKFt3gGjf",
@@ -9,6 +19,86 @@
       "members": [],
       "description": "FC公開情報の公開情報。詳細は出典へ。",
       "source": "FC公開情報"
+    },
+    {
+      "id": "pub-538b5926690da97e6e2c",
+      "url": "https://ameblo.jp/angerme-new/entry-12987780469.html",
+      "date": "2026-12-17",
+      "category": "ブログ",
+      "title": "クリスマスイベントありがとう",
+      "description": "",
+      "members": [
+        "川名凜"
+      ],
+      "source": "公式ブログ索引",
+      "topic": "クリスマスイベントありがとう",
+      "topic_source": "source_title",
+      "author": "川名凜",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-5e2cdb2c4ae49b48947c",
+      "url": "https://ameblo.jp/angerme-new/entry-12987778773.html",
+      "date": "2026-12-17",
+      "category": "ブログ",
+      "title": "クリスマスイベント",
+      "description": "",
+      "members": [
+        "後藤花"
+      ],
+      "source": "公式ブログ索引",
+      "topic": "クリスマスイベント",
+      "topic_source": "source_title",
+      "author": "後藤花",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-966095b577c4f9b14dfd",
+      "url": "https://ameblo.jp/angerme-new/entry-12987778273.html",
+      "date": "2026-12-17",
+      "category": "ブログ",
+      "title": "贅沢すぎるクリイベ",
+      "description": "",
+      "members": [
+        "松本わかな"
+      ],
+      "source": "公式ブログ索引",
+      "topic": "贅沢すぎるクリイベ",
+      "topic_source": "source_title",
+      "author": "松本わかな",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-a6dfec046338036007f5",
+      "url": "https://ameblo.jp/angerme-new/entry-12987776399.html",
+      "date": "2026-12-17",
+      "category": "ブログ",
+      "title": "幸せな日。",
+      "description": "",
+      "members": [
+        "伊勢鈴蘭"
+      ],
+      "source": "公式ブログ索引",
+      "topic": "幸せな日。",
+      "topic_source": "source_title",
+      "author": "伊勢鈴蘭",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-cdd13b27ee331eb056ad",
+      "url": "https://ameblo.jp/angerme-new/entry-12987776275.html",
+      "date": "2026-12-17",
+      "category": "ブログ",
+      "title": "鈴が鳴るぅぅ",
+      "description": "",
+      "members": [
+        "平山遊季"
+      ],
+      "source": "公式ブログ索引",
+      "topic": "鈴が鳴るぅぅ",
+      "topic_source": "source_title",
+      "author": "平山遊季",
+      "lucky_items": []
     },
     {
       "id": "pub-e74beb84918dc56ff769",
@@ -1466,9 +1556,9 @@
   ],
   "events": [],
   "drafts": {
-    "2026-12-17": "☀️アンジュルム＆桃羽NEWS｜12/17(木)\n\n公開ソース自動集計（前日〜当日）\n\n【FC・チケット｜12-17】\n「Hello! Projectデジタルコレクション」期間限定レアリティ確定チケット専用カードパック追加！\n🔗https://www.upfc.jp/helloproject/news_detail.php?@uid=6D5GEiaMKFt3gGjf\n\n【グループ｜12-16】\n12/21(月)新店舗「ハロー！プロジェクト オフィシャルショップ東京店」オープンのお知らせ HELLO! PROJECT\n🔗https://helloproject.com/angerme/news/21429/\n\n【ブログ｜12-16】\n伊勢鈴蘭｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12987684561.html\n\n【ブログ｜12-16】\n長野桃羽｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12987682581.html\n\n【ブログ｜12-16】\n為永幸音｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12987681666.html\n\n【ブログ｜12-16】\n川名凜｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12987680746.html\n\n【ブログ｜12-16】\n橋迫鈴｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12987678029.html\n\n【ブログ｜12-16】\n平山遊季｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12987671088.html\n\n【ブログ｜12-16】\n松本わかな｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12987669377.html\n\n【ブログ｜12-16】\n後藤花｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12987661127.html\n\n未連携：X／締切日時の抽出。名前・愛称による分類は出演確認ではありません。 取得要確認：公式ブログ、YouTube、Instagram、TikTok、ブログ過去記事\n\n#アンジュルム #ANGERME #長野桃羽"
+    "2026-12-18": "☀️アンジュルム＆桃羽NEWS｜12/18(金)\n\n公開ソース自動集計（前日〜当日）\n\n【FC・チケット｜12-18】\n「Hello! Projectデジタルコレクション」にてクリスマスキャンペーンを開催します！\n🔗https://www.upfc.jp/helloproject/news_detail.php?@uid=I4zN4Dxvst1QK9k4\n\n【FC・チケット｜12-17】\n「Hello! Projectデジタルコレクション」期間限定レアリティ確定チケット専用カードパック追加！\n🔗https://www.upfc.jp/helloproject/news_detail.php?@uid=6D5GEiaMKFt3gGjf\n\n【ブログ｜12-17】\n川名凜｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12987780469.html\n\n【ブログ｜12-17】\n後藤花｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12987778773.html\n\n【ブログ｜12-17】\n松本わかな｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12987778273.html\n\n【ブログ｜12-17】\n伊勢鈴蘭｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12987776399.html\n\n【ブログ｜12-17】\n平山遊季｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12987776275.html\n\n未連携：X／締切日時の抽出。名前・愛称による分類は出演確認ではありません。 取得要確認：公式ブログ、YouTube、Instagram、TikTok、ブログ過去記事\n\n#アンジュルム #ANGERME #長野桃羽"
   },
-  "checked_at": "2026-12-17T21:13:40+09:00",
+  "checked_at": "2026-12-18T00:22:13+09:00",
   "sources": {
     "公式サイト掲載ブログ": {
       "state": "ok",
@@ -1480,7 +1570,7 @@
     },
     "FC公開情報": {
       "state": "ok",
-      "count": 4
+      "count": 5
     },
     "FCグッズ公開告知": {
       "state": "ok",
@@ -1502,7 +1592,7 @@
       "state": "not_configured"
     }
   },
-  "last_success_at": "2026-12-17T21:13:40+09:00",
+  "last_success_at": "2026-12-18T00:22:13+09:00",
   "archive_coverage": {
     "state": "paused",
     "detail": "過去記事の自動取得停止中・手動確認で補完",
@@ -1658,7 +1748,7 @@
         "processed": 0,
         "review": 0,
         "list_complete": false,
-        "indexed": 29,
+        "indexed": 34,
         "lucky": 6
       }
     },
