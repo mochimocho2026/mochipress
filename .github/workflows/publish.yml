@@ -23,14 +23,14 @@ on:
         description: '記事の短い説明 / 愛称（カンマ区切り）'
         type: string
       extra:
-        description: '関連メンバー氏名（カンマ区切り）'
+        description: '関連メンバー氏名（カンマ区切り） / member_edit時は所属グループID（任意）'
         type: string
       batch:
         description: "blog_batch用：確認済みJSON配列（管理画面で作成）"
         type: string
   push:
     branches: [main]
-    paths: ['.github/workflows/publish.yml', 'mocchi-press-v9.6.zip']
+    paths: ['.github/workflows/publish.yml', 'mocchi-press-v10.0.zip']
   schedule:
     - cron: '41 2,5,8,11,14,17,20,23 * * *'
 permissions:
@@ -50,12 +50,12 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
-      - name: Expand V9.6, keep existing archive
+      - name: Expand V10.0, keep existing archive
         run: |
           set -eu
-          test -f mocchi-press-v9.6.zip
+          test -f mocchi-press-v10.0.zip
           pkg=$(mktemp -d)
-          unzip -q mocchi-press-v9.6.zip -d "$pkg"
+          unzip -q mocchi-press-v10.0.zip -d "$pkg"
           mkdir -p site scripts ops
           cp -a "$pkg/scripts/." scripts/
           cp "$pkg/requirements.txt" requirements.txt
@@ -70,8 +70,12 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install -r requirements.txt
+      - name: Merge new member master without overwriting existing edits
+        run: python scripts/migrate_members.py
       - name: Apply authenticated admin operation
-        run: python scripts/ops.py command
+        run: |
+          python scripts/ops.py command
+          python scripts/migrate_members.py
       - name: Collect public sources
         if: github.event_name != 'workflow_dispatch' || inputs.operation == 'update'
         run: python scripts/update.py
@@ -99,7 +103,7 @@ jobs:
           if [ -f ops/apple-track-cache.json ]; then git add ops/apple-track-cache.json; fi
           if [ -f ops/blog-backfill.json ]; then git add ops/blog-backfill.json; fi
           if ! git diff --cached --quiet; then
-            git commit -m 'V9.6 public data backup'
+            git commit -m 'V10.0 public data backup'
             git push origin HEAD:main
           fi
       - uses: actions/configure-pages@v5
@@ -137,7 +141,7 @@ jobs:
       - run: pip install 'requests>=2.32,<3'
       - name: Open or close health alert
         run: |
-          unzip -o mocchi-press-v9.6.zip scripts/notify.py
+          unzip -o mocchi-press-v10.0.zip scripts/notify.py
           python scripts/notify.py
         env:
           GH_TOKEN: ${{ github.token }}
