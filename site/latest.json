@@ -1,6 +1,25 @@
 {
   "news": [
     {
+      "id": "pub-bbd409e658c66ef89878",
+      "url": "https://ameblo.jp/morningmusume16ki/entry-12987973042.html",
+      "date": "2026-12-20",
+      "groups": [
+        "morningmusume"
+      ],
+      "category": "ブログ",
+      "title": "野中さん",
+      "description": "",
+      "members": [
+        "弓桁朱琴"
+      ],
+      "source": "公式ブログ索引",
+      "topic": "野中さん",
+      "topic_source": "source_title",
+      "author": "弓桁朱琴",
+      "lucky_items": []
+    },
+    {
       "id": "pub-5e9d7f63df13c567ee83",
       "title": "NEW モーニング娘。'26 野中美希の卒業に関するお知らせ モーニング娘。'26",
       "url": "https://helloproject.com/morningmusume/news/21434/",
@@ -23,12 +42,14 @@
         "tsubakifactory"
       ],
       "category": "ブログ",
-      "title": "小野田紗栞｜公式ブログ",
+      "title": "自由帳♪",
       "description": "",
       "members": [
         "小野田紗栞"
       ],
       "source": "公式ブログ索引",
+      "topic": "自由帳♪",
+      "topic_source": "source_title",
       "author": "小野田紗栞",
       "lucky_items": []
     },
@@ -40,12 +61,14 @@
         "tsubakifactory"
       ],
       "category": "ブログ",
-      "title": "小野瑞歩｜公式ブログ",
+      "title": "まーらーたん☺︎",
       "description": "",
       "members": [
         "小野瑞歩"
       ],
       "source": "公式ブログ索引",
+      "topic": "まーらーたん☺︎",
+      "topic_source": "source_title",
       "author": "小野瑞歩",
       "lucky_items": []
     },
@@ -57,12 +80,14 @@
         "tsubakifactory"
       ],
       "category": "ブログ",
-      "title": "福田真琳｜公式ブログ",
+      "title": "かんしゃ！",
       "description": "",
       "members": [
         "福田真琳"
       ],
       "source": "公式ブログ索引",
+      "topic": "かんしゃ！",
+      "topic_source": "source_title",
       "author": "福田真琳",
       "lucky_items": []
     },
@@ -74,12 +99,14 @@
         "tsubakifactory"
       ],
       "category": "ブログ",
-      "title": "河西結心｜公式ブログ",
+      "title": "癒され話",
       "description": "",
       "members": [
         "河西結心"
       ],
       "source": "公式ブログ索引",
+      "topic": "癒され話",
+      "topic_source": "source_title",
       "author": "河西結心",
       "lucky_items": []
     },
@@ -91,12 +118,14 @@
         "tsubakifactory"
       ],
       "category": "ブログ",
-      "title": "土居楓奏｜公式ブログ",
+      "title": "コンスープ！！",
       "description": "",
       "members": [
         "土居楓奏"
       ],
       "source": "公式ブログ索引",
+      "topic": "コンスープ！！",
+      "topic_source": "source_title",
       "author": "土居楓奏",
       "lucky_items": []
     },
@@ -108,12 +137,14 @@
         "tsubakifactory"
       ],
       "category": "ブログ",
-      "title": "村田結生｜公式ブログ",
+      "title": "リレー選手の",
       "description": "",
       "members": [
         "村田結生"
       ],
       "source": "公式ブログ索引",
+      "topic": "リレー選手の",
+      "topic_source": "source_title",
       "author": "村田結生",
       "lucky_items": []
     },
@@ -125,12 +156,14 @@
         "tsubakifactory"
       ],
       "category": "ブログ",
-      "title": "石井泉羽｜公式ブログ",
+      "title": "れっさーに会えたよーな",
       "description": "",
       "members": [
         "石井泉羽"
       ],
       "source": "公式ブログ索引",
+      "topic": "れっさーに会えたよーな",
+      "topic_source": "source_title",
       "author": "石井泉羽",
       "lucky_items": []
     },
@@ -142,12 +175,14 @@
         "rosychronicle"
       ],
       "category": "ブログ",
-      "title": "小野田華凜｜公式ブログ",
+      "title": "『BOOKMARK』千秋楽",
       "description": "",
       "members": [
         "小野田華凜"
       ],
       "source": "公式ブログ索引",
+      "topic": "『BOOKMARK』千秋楽",
+      "topic_source": "source_title",
       "author": "小野田華凜",
       "lucky_items": []
     },
@@ -159,12 +194,14 @@
         "rosychronicle"
       ],
       "category": "ブログ",
-      "title": "植村葉純｜公式ブログ",
+      "title": "2026年最後のライブ",
       "description": "",
       "members": [
         "植村葉純"
       ],
       "source": "公式ブログ索引",
+      "topic": "2026年最後のライブ",
+      "topic_source": "source_title",
       "author": "植村葉純",
       "lucky_items": []
     },
@@ -176,12 +213,14 @@
         "rosychronicle"
       ],
       "category": "ブログ",
-      "title": "相馬優芽｜公式ブログ",
+      "title": "新しく修得できた歌い方",
       "description": "",
       "members": [
         "相馬優芽"
       ],
       "source": "公式ブログ索引",
+      "topic": "新しく修得できた歌い方",
+      "topic_source": "source_title",
       "author": "相馬優芽",
       "lucky_items": []
     },
@@ -193,12 +232,14 @@
         "rosychronicle"
       ],
       "category": "ブログ",
-      "title": "島川波菜｜公式ブログ",
+      "title": "866章_ ライブもみーーんなもだいすき♥",
       "description": "",
       "members": [
         "島川波菜"
       ],
       "source": "公式ブログ索引",
+      "topic": "866章_ ライブもみーーんなもだいすき♥",
+      "topic_source": "source_title",
       "author": "島川波菜",
       "lucky_items": []
     },
@@ -210,12 +251,14 @@
         "rosychronicle"
       ],
       "category": "ブログ",
-      "title": "上村麗菜｜公式ブログ",
+      "title": "2026ラストの",
       "description": "",
       "members": [
         "上村麗菜"
       ],
       "source": "公式ブログ索引",
+      "topic": "2026ラストの",
+      "topic_source": "source_title",
       "author": "上村麗菜",
       "lucky_items": []
     },
@@ -227,12 +270,14 @@
         "rosychronicle"
       ],
       "category": "ブログ",
-      "title": "村越彩菜｜公式ブログ",
+      "title": "♡ティラノサウルスになる。",
       "description": "",
       "members": [
         "村越彩菜"
       ],
       "source": "公式ブログ索引",
+      "topic": "♡ティラノサウルスになる。",
+      "topic_source": "source_title",
       "author": "村越彩菜",
       "lucky_items": []
     },
@@ -244,12 +289,14 @@
         "rosychronicle"
       ],
       "category": "ブログ",
-      "title": "松原ユリヤ｜公式ブログ",
+      "title": "2026年ラストライブ",
       "description": "",
       "members": [
         "松原ユリヤ"
       ],
       "source": "公式ブログ索引",
+      "topic": "2026年ラストライブ",
+      "topic_source": "source_title",
       "author": "松原ユリヤ",
       "lucky_items": []
     },
@@ -261,12 +308,14 @@
         "rosychronicle"
       ],
       "category": "ブログ",
-      "title": "吉田姫杷｜公式ブログ",
+      "title": "ジェリー890 研修生ちゃんもありがと〜❤︎ᵕ̈",
       "description": "",
       "members": [
         "吉田姫杷"
       ],
       "source": "公式ブログ索引",
+      "topic": "ジェリー890 研修生ちゃんもありがと〜❤︎ᵕ̈",
+      "topic_source": "source_title",
       "author": "吉田姫杷",
       "lucky_items": []
     },
@@ -278,12 +327,14 @@
         "rosychronicle"
       ],
       "category": "ブログ",
-      "title": "橋田歩果｜公式ブログ",
+      "title": "大人!!!⚾",
       "description": "",
       "members": [
         "橋田歩果"
       ],
       "source": "公式ブログ索引",
+      "topic": "大人!!!⚾",
+      "topic_source": "source_title",
       "author": "橋田歩果",
       "lucky_items": []
     },
@@ -295,12 +346,14 @@
         "ochanorma"
       ],
       "category": "ブログ",
-      "title": "窪田七海｜公式ブログ",
+      "title": "麻辣湯⸜❤︎⸝",
       "description": "",
       "members": [
         "窪田七海"
       ],
       "source": "公式ブログ索引",
+      "topic": "麻辣湯⸜❤︎⸝",
+      "topic_source": "source_title",
       "author": "窪田七海",
       "lucky_items": []
     },
@@ -312,12 +365,14 @@
         "ochanorma"
       ],
       "category": "ブログ",
-      "title": "北原もも｜公式ブログ",
+      "title": "ほんとに盛れた‼️‼️☘️",
       "description": "",
       "members": [
         "北原もも"
       ],
       "source": "公式ブログ索引",
+      "topic": "ほんとに盛れた‼️‼️☘️",
+      "topic_source": "source_title",
       "author": "北原もも",
       "lucky_items": []
     },
@@ -329,12 +384,14 @@
         "ochanorma"
       ],
       "category": "ブログ",
-      "title": "中山夏月姫｜公式ブログ",
+      "title": "✏️ちょっと長すぎる気も…？✏️",
       "description": "",
       "members": [
         "中山夏月姫"
       ],
       "source": "公式ブログ索引",
+      "topic": "✏️ちょっと長すぎる気も…？✏️",
+      "topic_source": "source_title",
       "author": "中山夏月姫",
       "lucky_items": []
     },
@@ -346,12 +403,14 @@
         "ochanorma"
       ],
       "category": "ブログ",
-      "title": "西﨑美空｜公式ブログ",
+      "title": "りはーー",
       "description": "",
       "members": [
         "西﨑美空"
       ],
       "source": "公式ブログ索引",
+      "topic": "りはーー",
+      "topic_source": "source_title",
       "author": "西﨑美空",
       "lucky_items": []
     },
@@ -363,12 +422,14 @@
         "ochanorma"
       ],
       "category": "ブログ",
-      "title": "斉藤円香｜公式ブログ",
+      "title": "ダークサイドさん@",
       "description": "",
       "members": [
         "斉藤円香"
       ],
       "source": "公式ブログ索引",
+      "topic": "ダークサイドさん@",
+      "topic_source": "source_title",
       "author": "斉藤円香",
       "lucky_items": []
     },
@@ -380,12 +441,14 @@
         "ochanorma"
       ],
       "category": "ブログ",
-      "title": "広本瑠璃｜公式ブログ",
+      "title": "リハ！！",
       "description": "",
       "members": [
         "広本瑠璃"
       ],
       "source": "公式ブログ索引",
+      "topic": "リハ！！",
+      "topic_source": "source_title",
       "author": "広本瑠璃",
       "lucky_items": []
     },
@@ -397,12 +460,14 @@
         "morningmusume"
       ],
       "category": "ブログ",
-      "title": "櫻井梨央｜公式ブログ",
+      "title": "一緒に過ごせる時間。",
       "description": "",
       "members": [
         "櫻井梨央"
       ],
       "source": "公式ブログ索引",
+      "topic": "一緒に過ごせる時間。",
+      "topic_source": "source_title",
       "author": "櫻井梨央",
       "lucky_items": []
     },
@@ -414,12 +479,14 @@
         "morningmusume"
       ],
       "category": "ブログ",
-      "title": "安田美結｜公式ブログ",
+      "title": "野中さん",
       "description": "",
       "members": [
         "安田美結"
       ],
       "source": "公式ブログ索引",
+      "topic": "野中さん",
+      "topic_source": "source_title",
       "author": "安田美結",
       "lucky_items": []
     },
@@ -431,12 +498,14 @@
         "morningmusume"
       ],
       "category": "ブログ",
-      "title": "杉原明紗｜公式ブログ",
+      "title": "のなかさん",
       "description": "",
       "members": [
         "杉原明紗"
       ],
       "source": "公式ブログ索引",
+      "topic": "のなかさん",
+      "topic_source": "source_title",
       "author": "杉原明紗",
       "lucky_items": []
     },
@@ -448,12 +517,14 @@
         "morningmusume"
       ],
       "category": "ブログ",
-      "title": "石川華望｜公式ブログ",
+      "title": "野中さん",
       "description": "",
       "members": [
         "石川華望"
       ],
       "source": "公式ブログ索引",
+      "topic": "野中さん",
+      "topic_source": "source_title",
       "author": "石川華望",
       "lucky_items": []
     },
@@ -465,12 +536,14 @@
         "morningmusume"
       ],
       "category": "ブログ",
-      "title": "鈴木もあ｜公式ブログ",
+      "title": "野中さん",
       "description": "",
       "members": [
         "鈴木もあ"
       ],
       "source": "公式ブログ索引",
+      "topic": "野中さん",
+      "topic_source": "source_title",
       "author": "鈴木もあ",
       "lucky_items": []
     },
@@ -482,12 +555,14 @@
         "morningmusume"
       ],
       "category": "ブログ",
-      "title": "井上春華｜公式ブログ",
+      "title": "野中さん。",
       "description": "",
       "members": [
         "井上春華"
       ],
       "source": "公式ブログ索引",
+      "topic": "野中さん。",
+      "topic_source": "source_title",
       "author": "井上春華",
       "lucky_items": []
     },
@@ -499,12 +574,14 @@
         "morningmusume"
       ],
       "category": "ブログ",
-      "title": "岡村ほまれ｜公式ブログ",
+      "title": "野中さん",
       "description": "",
       "members": [
         "岡村ほまれ"
       ],
       "source": "公式ブログ索引",
+      "topic": "野中さん",
+      "topic_source": "source_title",
       "author": "岡村ほまれ",
       "lucky_items": []
     },
@@ -516,12 +593,14 @@
         "morningmusume"
       ],
       "category": "ブログ",
-      "title": "山﨑愛生｜公式ブログ",
+      "title": "No.2372 野中さん",
       "description": "",
       "members": [
         "山﨑愛生"
       ],
       "source": "公式ブログ索引",
+      "topic": "No.2372 野中さん",
+      "topic_source": "source_title",
       "author": "山﨑愛生",
       "lucky_items": []
     },
@@ -533,10 +612,12 @@
         "morningmusume"
       ],
       "category": "ブログ",
-      "title": "モーニング娘。'26｜公式ブログ",
+      "title": "卒業に関するお知らせ",
       "description": "",
       "members": [],
       "source": "公式ブログ索引",
+      "topic": "卒業に関するお知らせ",
+      "topic_source": "source_title",
       "lucky_items": []
     },
     {
@@ -547,12 +628,14 @@
         "juicejuice"
       ],
       "category": "ブログ",
-      "title": "遠藤彩加里｜公式ブログ",
+      "title": "昨日のお話！",
       "description": "",
       "members": [
         "遠藤彩加里"
       ],
       "source": "公式ブログ索引",
+      "topic": "昨日のお話！",
+      "topic_source": "source_title",
       "author": "遠藤彩加里",
       "lucky_items": []
     },
@@ -564,12 +647,14 @@
         "juicejuice"
       ],
       "category": "ブログ",
-      "title": "段原瑠々｜公式ブログ",
+      "title": "ドキドキ",
       "description": "",
       "members": [
         "段原瑠々"
       ],
       "source": "公式ブログ索引",
+      "topic": "ドキドキ",
+      "topic_source": "source_title",
       "author": "段原瑠々",
       "lucky_items": []
     },
@@ -581,12 +666,14 @@
         "juicejuice"
       ],
       "category": "ブログ",
-      "title": "入江里咲｜公式ブログ",
+      "title": "ネイル♡",
       "description": "",
       "members": [
         "入江里咲"
       ],
       "source": "公式ブログ索引",
+      "topic": "ネイル♡",
+      "topic_source": "source_title",
       "author": "入江里咲",
       "lucky_items": []
     },
@@ -598,12 +685,14 @@
         "juicejuice"
       ],
       "category": "ブログ",
-      "title": "有澤一華｜公式ブログ",
+      "title": "低温火傷って？",
       "description": "",
       "members": [
         "有澤一華"
       ],
       "source": "公式ブログ索引",
+      "topic": "低温火傷って？",
+      "topic_source": "source_title",
       "author": "有澤一華",
       "lucky_items": []
     },
@@ -615,12 +704,14 @@
         "juicejuice"
       ],
       "category": "ブログ",
-      "title": "井上玲音｜公式ブログ",
+      "title": "2454 たこ",
       "description": "",
       "members": [
         "井上玲音"
       ],
       "source": "公式ブログ索引",
+      "topic": "2454 たこ",
+      "topic_source": "source_title",
       "author": "井上玲音",
       "lucky_items": []
     },
@@ -632,12 +723,14 @@
         "juicejuice"
       ],
       "category": "ブログ",
-      "title": "林仁愛｜公式ブログ",
+      "title": "自ら言うアイドル",
       "description": "",
       "members": [
         "林仁愛"
       ],
       "source": "公式ブログ索引",
+      "topic": "自ら言うアイドル",
+      "topic_source": "source_title",
       "author": "林仁愛",
       "lucky_items": []
     },
@@ -666,12 +759,14 @@
         "juicejuice"
       ],
       "category": "ブログ",
-      "title": "江端妃咲｜公式ブログ",
+      "title": "♡惚れ惚れ",
       "description": "",
       "members": [
         "江端妃咲"
       ],
       "source": "公式ブログ索引",
+      "topic": "♡惚れ惚れ",
+      "topic_source": "source_title",
       "author": "江端妃咲",
       "lucky_items": []
     },
@@ -683,12 +778,14 @@
         "beyooooonds"
       ],
       "category": "ブログ",
-      "title": "平井美葉｜公式ブログ",
+      "title": "IWA ROCK 最KOO！",
       "description": "",
       "members": [
         "平井美葉"
       ],
       "source": "公式ブログ索引",
+      "topic": "IWA ROCK 最KOO！",
+      "topic_source": "source_title",
       "author": "平井美葉",
       "lucky_items": []
     },
@@ -700,12 +797,14 @@
         "beyooooonds"
       ],
       "category": "ブログ",
-      "title": "里吉うたの｜公式ブログ",
+      "title": "2909＊IWAooOooさん！！！",
       "description": "",
       "members": [
         "里吉うたの"
       ],
       "source": "公式ブログ索引",
+      "topic": "2909＊IWAooOooさん！！！",
+      "topic_source": "source_title",
       "author": "里吉うたの",
       "lucky_items": []
     },
@@ -717,10 +816,15 @@
         "beyooooonds"
       ],
       "category": "ブログ",
-      "title": "BEYOOOOONDS｜公式ブログ",
+      "title": "☘️IWA ROCK！！",
       "description": "",
-      "members": [],
+      "members": [
+        "小林萌花"
+      ],
       "source": "公式ブログ索引",
+      "topic": "☘️IWA ROCK！！",
+      "topic_source": "source_title",
+      "author": "小林萌花",
       "lucky_items": []
     },
     {
@@ -731,12 +835,14 @@
         "beyooooonds"
       ],
       "category": "ブログ",
-      "title": "前田こころ｜公式ブログ",
+      "title": "#IWAROCK ロックかっこいい..... ʚ♡ɞ",
       "description": "",
       "members": [
         "前田こころ"
       ],
       "source": "公式ブログ索引",
+      "topic": "#IWAROCK ロックかっこいい..... ʚ♡ɞ",
+      "topic_source": "source_title",
       "author": "前田こころ",
       "lucky_items": []
     },
@@ -748,12 +854,14 @@
         "beyooooonds"
       ],
       "category": "ブログ",
-      "title": "岡村美波｜公式ブログ",
+      "title": "#IWAROCK 最KOO♡",
       "description": "",
       "members": [
         "岡村美波"
       ],
       "source": "公式ブログ索引",
+      "topic": "#IWAROCK 最KOO♡",
+      "topic_source": "source_title",
       "author": "岡村美波",
       "lucky_items": []
     },
@@ -765,12 +873,14 @@
         "beyooooonds"
       ],
       "category": "ブログ",
-      "title": "西田汐里｜公式ブログ",
+      "title": "IWA ROCK！",
       "description": "",
       "members": [
         "西田汐里"
       ],
       "source": "公式ブログ索引",
+      "topic": "IWA ROCK！",
+      "topic_source": "source_title",
       "author": "西田汐里",
       "lucky_items": []
     },
@@ -782,12 +892,14 @@
         "beyooooonds"
       ],
       "category": "ブログ",
-      "title": "江口紗耶｜公式ブログ",
+      "title": "IWA ROCK",
       "description": "",
       "members": [
         "江口紗耶"
       ],
       "source": "公式ブログ索引",
+      "topic": "IWA ROCK",
+      "topic_source": "source_title",
       "author": "江口紗耶",
       "lucky_items": []
     },
@@ -799,12 +911,14 @@
         "beyooooonds"
       ],
       "category": "ブログ",
-      "title": "杉山結菜｜公式ブログ",
+      "title": "あの振り付けでカスタネット握れちゃいました！",
       "description": "",
       "members": [
         "杉山結菜"
       ],
       "source": "公式ブログ索引",
+      "topic": "あの振り付けでカスタネット握れちゃいました！",
+      "topic_source": "source_title",
       "author": "杉山結菜",
       "lucky_items": []
     },
@@ -816,12 +930,14 @@
         "beyooooonds"
       ],
       "category": "ブログ",
-      "title": "小島はな｜公式ブログ",
+      "title": "IWA ROCK⭐︎",
       "description": "",
       "members": [
         "小島はな"
       ],
       "source": "公式ブログ索引",
+      "topic": "IWA ROCK⭐︎",
+      "topic_source": "source_title",
       "author": "小島はな",
       "lucky_items": []
     },
@@ -833,12 +949,14 @@
         "beyooooonds"
       ],
       "category": "ブログ",
-      "title": "大坪茉乃｜公式ブログ",
+      "title": "ROCKに夢中！",
       "description": "",
       "members": [
         "大坪茉乃"
       ],
       "source": "公式ブログ索引",
+      "topic": "ROCKに夢中！",
+      "topic_source": "source_title",
       "author": "大坪茉乃",
       "lucky_items": []
     },
@@ -999,12 +1117,14 @@
         "tsubakifactory"
       ],
       "category": "ブログ",
-      "title": "小野田紗栞｜公式ブログ",
+      "title": "感謝感激マジマンジ♪",
       "description": "",
       "members": [
         "小野田紗栞"
       ],
       "source": "公式ブログ索引",
+      "topic": "感謝感激マジマンジ♪",
+      "topic_source": "source_title",
       "author": "小野田紗栞",
       "lucky_items": []
     },
@@ -1016,12 +1136,14 @@
         "tsubakifactory"
       ],
       "category": "ブログ",
-      "title": "河西結心｜公式ブログ",
+      "title": "チェックしてね！",
       "description": "",
       "members": [
         "河西結心"
       ],
       "source": "公式ブログ索引",
+      "topic": "チェックしてね！",
+      "topic_source": "source_title",
       "author": "河西結心",
       "lucky_items": []
     },
@@ -1033,12 +1155,14 @@
         "tsubakifactory"
       ],
       "category": "ブログ",
-      "title": "石井泉羽｜公式ブログ",
+      "title": "小野田さんバーイベーとお知らせーな",
       "description": "",
       "members": [
         "石井泉羽"
       ],
       "source": "公式ブログ索引",
+      "topic": "小野田さんバーイベーとお知らせーな",
+      "topic_source": "source_title",
       "author": "石井泉羽",
       "lucky_items": []
     },
@@ -1050,12 +1174,14 @@
         "rosychronicle"
       ],
       "category": "ブログ",
-      "title": "相馬優芽｜公式ブログ",
+      "title": "クリスマス",
       "description": "",
       "members": [
         "相馬優芽"
       ],
       "source": "公式ブログ索引",
+      "topic": "クリスマス",
+      "topic_source": "source_title",
       "author": "相馬優芽",
       "lucky_items": []
     },
@@ -1067,12 +1193,14 @@
         "ochanorma"
       ],
       "category": "ブログ",
-      "title": "米村姫良々｜公式ブログ",
+      "title": "タイ料理✴︎",
       "description": "",
       "members": [
         "米村姫良々"
       ],
       "source": "公式ブログ索引",
+      "topic": "タイ料理✴︎",
+      "topic_source": "source_title",
       "author": "米村姫良々",
       "lucky_items": []
     },
@@ -1084,12 +1212,14 @@
         "ochanorma"
       ],
       "category": "ブログ",
-      "title": "窪田七海｜公式ブログ",
+      "title": "雪だァ⸜❤︎⸝",
       "description": "",
       "members": [
         "窪田七海"
       ],
       "source": "公式ブログ索引",
+      "topic": "雪だァ⸜❤︎⸝",
+      "topic_source": "source_title",
       "author": "窪田七海",
       "lucky_items": []
     },
@@ -1101,12 +1231,14 @@
         "ochanorma"
       ],
       "category": "ブログ",
-      "title": "北原もも｜公式ブログ",
+      "title": "絶賛迷い中の北原もも ☘️",
       "description": "",
       "members": [
         "北原もも"
       ],
       "source": "公式ブログ索引",
+      "topic": "絶賛迷い中の北原もも ☘️",
+      "topic_source": "source_title",
       "author": "北原もも",
       "lucky_items": []
     },
@@ -1118,12 +1250,14 @@
         "ochanorma"
       ],
       "category": "ブログ",
-      "title": "西﨑美空｜公式ブログ",
+      "title": "早起き！",
       "description": "",
       "members": [
         "西﨑美空"
       ],
       "source": "公式ブログ索引",
+      "topic": "早起き！",
+      "topic_source": "source_title",
       "author": "西﨑美空",
       "lucky_items": []
     },
@@ -1152,12 +1286,14 @@
         "juicejuice"
       ],
       "category": "ブログ",
-      "title": "井上玲音｜公式ブログ",
+      "title": "2453 1曲目",
       "description": "",
       "members": [
         "井上玲音"
       ],
       "source": "公式ブログ索引",
+      "topic": "2453 1曲目",
+      "topic_source": "source_title",
       "author": "井上玲音",
       "lucky_items": []
     },
@@ -1169,12 +1305,14 @@
         "juicejuice"
       ],
       "category": "ブログ",
-      "title": "工藤由愛｜公式ブログ",
+      "title": "いつもありがとうです♡",
       "description": "",
       "members": [
         "工藤由愛"
       ],
       "source": "公式ブログ索引",
+      "topic": "いつもありがとうです♡",
+      "topic_source": "source_title",
       "author": "工藤由愛",
       "lucky_items": []
     },
@@ -1224,13 +1362,13 @@
         "angerme"
       ],
       "category": "ブログ",
-      "title": "スペシャルなクリスマスイベント",
+      "title": "スペシャルなクリスマスイベント ♪",
       "description": "",
       "members": [
         "為永幸音"
       ],
       "source": "公式ブログ索引",
-      "topic": "スペシャルなクリスマスイベント",
+      "topic": "スペシャルなクリスマスイベント ♪",
       "topic_source": "source_title",
       "author": "為永幸音",
       "lucky_items": []
@@ -3443,11 +3581,12 @@
   "drafts": {
     "2026-12-20": "☀️アンジュルム＆桃羽NEWS｜12/20(日)\n\n公開ソース自動集計（前日〜当日）\n\n【ブログ｜12-19】\n川名凜｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12987955698.html\n\n【ブログ｜12-19】\n伊勢鈴蘭｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12987955023.html\n\n【ブログ｜12-19】\n後藤花｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12987949380.html\n\n【ブログ｜12-19】\n松本わかな｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12987947016.html\n\n未連携：X／締切日時の抽出。名前・愛称による分類は出演確認ではありません。 取得要確認：公式ブログ、YouTube、研修生リハーサル日記、Instagram、TikTok、ブログ過去記事\n\n#アンジュルム #ANGERME #長野桃羽"
   },
-  "checked_at": "2026-12-20T09:35:42+09:00",
+  "checked_at": "2026-12-20T12:03:36+09:00",
   "sources": {
     "公式サイト掲載ブログ": {
       "state": "ok",
-      "count": 10
+      "count": 10,
+      "title_count": 10
     },
     "公式ニュース": {
       "state": "ok",
@@ -3469,7 +3608,8 @@
     },
     "モーニング娘。'26公式ニュース掲載ブログ": {
       "state": "ok",
-      "count": 10
+      "count": 10,
+      "title_count": 10
     },
     "モーニング娘。'26公式ニュース": {
       "state": "ok",
@@ -3477,7 +3617,8 @@
     },
     "Juice=Juice公式ニュース掲載ブログ": {
       "state": "ok",
-      "count": 10
+      "count": 10,
+      "title_count": 9
     },
     "Juice=Juice公式ニュース": {
       "state": "ok",
@@ -3485,7 +3626,8 @@
     },
     "つばきファクトリー公式ニュース掲載ブログ": {
       "state": "ok",
-      "count": 10
+      "count": 10,
+      "title_count": 10
     },
     "つばきファクトリー公式ニュース": {
       "state": "ok",
@@ -3493,7 +3635,8 @@
     },
     "BEYOOOOONDS公式ニュース掲載ブログ": {
       "state": "ok",
-      "count": 10
+      "count": 10,
+      "title_count": 10
     },
     "BEYOOOOONDS公式ニュース": {
       "state": "ok",
@@ -3501,7 +3644,8 @@
     },
     "OCHA NORMA公式ニュース掲載ブログ": {
       "state": "ok",
-      "count": 10
+      "count": 10,
+      "title_count": 10
     },
     "OCHA NORMA公式ニュース": {
       "state": "ok",
@@ -3509,7 +3653,8 @@
     },
     "ロージークロニクル公式ニュース掲載ブログ": {
       "state": "ok",
-      "count": 10
+      "count": 10,
+      "title_count": 10
     },
     "ロージークロニクル公式ニュース": {
       "state": "ok",
@@ -3540,7 +3685,7 @@
       "state": "not_configured"
     }
   },
-  "last_success_at": "2026-12-20T09:35:42+09:00",
+  "last_success_at": "2026-12-20T12:03:36+09:00",
   "archive_coverage": {
     "state": "paused",
     "detail": "過去記事の自動取得停止中・手動確認で補完",
@@ -3696,7 +3841,7 @@
         "processed": 0,
         "review": 0,
         "list_complete": false,
-        "indexed": 121,
+        "indexed": 122,
         "lucky": 6
       }
     },
