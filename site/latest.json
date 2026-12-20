@@ -20,6 +20,25 @@
       "lucky_items": []
     },
     {
+      "id": "pub-82d22423828fce2ec26e",
+      "url": "https://ameblo.jp/morningmusume15ki/entry-12988031721.html",
+      "date": "2026-12-20",
+      "groups": [
+        "morningmusume"
+      ],
+      "category": "ブログ",
+      "title": "めいさ～",
+      "description": "",
+      "members": [
+        "岡村ほまれ"
+      ],
+      "source": "公式ブログ索引",
+      "topic": "めいさ～",
+      "topic_source": "source_title",
+      "author": "岡村ほまれ",
+      "lucky_items": []
+    },
+    {
       "id": "pub-5e9d7f63df13c567ee83",
       "title": "NEW モーニング娘。'26 野中美希の卒業に関するお知らせ モーニング娘。'26",
       "url": "https://helloproject.com/morningmusume/news/21434/",
@@ -3581,7 +3600,7 @@
   "drafts": {
     "2026-12-20": "☀️アンジュルム＆桃羽NEWS｜12/20(日)\n\n公開ソース自動集計（前日〜当日）\n\n【ブログ｜12-19】\n川名凜｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12987955698.html\n\n【ブログ｜12-19】\n伊勢鈴蘭｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12987955023.html\n\n【ブログ｜12-19】\n後藤花｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12987949380.html\n\n【ブログ｜12-19】\n松本わかな｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12987947016.html\n\n未連携：X／締切日時の抽出。名前・愛称による分類は出演確認ではありません。 取得要確認：公式ブログ、YouTube、研修生リハーサル日記、Instagram、TikTok、ブログ過去記事\n\n#アンジュルム #ANGERME #長野桃羽"
   },
-  "checked_at": "2026-12-20T17:16:19+09:00",
+  "checked_at": "2026-12-20T18:14:34+09:00",
   "sources": {
     "公式サイト掲載ブログ": {
       "state": "ok",
@@ -3685,7 +3704,7 @@
       "state": "not_configured"
     }
   },
-  "last_success_at": "2026-12-20T17:16:19+09:00",
+  "last_success_at": "2026-12-20T18:14:34+09:00",
   "archive_coverage": {
     "state": "paused",
     "detail": "過去記事の自動取得停止中・手動確認で補完",
@@ -3841,7 +3860,7 @@
         "processed": 0,
         "review": 0,
         "list_complete": false,
-        "indexed": 122,
+        "indexed": 123,
         "lucky": 6
       }
     },
