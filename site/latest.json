@@ -937,10 +937,44 @@
       "date": "2026-12-18",
       "category": "FC・チケット",
       "members": [],
-      "description": "FC公開情報の公開情報。詳細は出典へ。",
-      "source": "FC公開情報",
+      "description": "研修生FC公開情報の公開情報。詳細は出典へ。",
+      "source": "研修生FC公開情報",
       "groups": [],
       "common": true
+    },
+    {
+      "id": "diary-NF9qSHr0vq2ZuSS2",
+      "url": "https://www.upfc.jp/helloproject/artist/trcontents_detail.php?%40uid=NF9qSHr0vq2ZuSS2",
+      "date": "2026-12-18",
+      "groups": [
+        "helloprokenshusei"
+      ],
+      "category": "ブログ",
+      "title": "樋口愛海｜研修生リハーサル日記",
+      "description": "",
+      "members": [
+        "樋口愛海"
+      ],
+      "source": "公式研修生日記索引",
+      "author": "樋口愛海",
+      "lucky_items": []
+    },
+    {
+      "id": "diary-AjnpwmftIVGxUNaN",
+      "url": "https://www.upfc.jp/helloproject/artist/trcontents_detail.php?%40uid=AjnpwmftIVGxUNaN",
+      "date": "2026-12-18",
+      "groups": [
+        "helloprokenshusei"
+      ],
+      "category": "ブログ",
+      "title": "山本はな｜研修生リハーサル日記",
+      "description": "",
+      "members": [
+        "山本はな"
+      ],
+      "source": "公式研修生日記索引",
+      "author": "山本はな",
+      "lucky_items": []
     },
     {
       "id": "pub-9135b26614cdbee1bfd7",
@@ -1417,14 +1451,14 @@
       "lucky_items": []
     },
     {
-      "id": "pub-9e480f6f34591b0b452a",
+      "id": "pub-cf80cfb86867003e9190",
       "title": "12/21(月)新店舗「ハロー！プロジェクト オフィシャルショップ東京店」オープンのお知らせ HELLO! PROJECT",
       "url": "https://helloproject.com/angerme/news/21429/",
       "date": "2026-12-16",
       "category": "グループ",
       "members": [],
-      "description": "ロージークロニクル公式ニュースの公開情報。詳細は出典へ。",
-      "source": "ロージークロニクル公式ニュース",
+      "description": "ハロプロ研修生公式ニュースの公開情報。詳細は出典へ。",
+      "source": "ハロプロ研修生公式ニュース",
       "groups": [],
       "common": true
     },
@@ -1578,6 +1612,227 @@
       "topic": "断熱",
       "topic_source": "source_title",
       "author": "後藤花",
+      "lucky_items": []
+    },
+    {
+      "id": "diary-ztuIQYRgAusRNAP9",
+      "url": "https://www.upfc.jp/helloproject/artist/trcontents_detail.php?%40uid=ztuIQYRgAusRNAP9",
+      "date": "2026-12-15",
+      "groups": [
+        "helloprokenshusei"
+      ],
+      "category": "ブログ",
+      "title": "大野愛莉｜研修生リハーサル日記",
+      "description": "",
+      "members": [
+        "大野愛莉"
+      ],
+      "source": "公式研修生日記索引",
+      "author": "大野愛莉",
+      "lucky_items": []
+    },
+    {
+      "id": "diary-xZabasMe62W7f2Sq",
+      "url": "https://www.upfc.jp/helloproject/artist/trcontents_detail.php?%40uid=xZabasMe62W7f2Sq",
+      "date": "2026-12-15",
+      "groups": [
+        "helloprokenshusei"
+      ],
+      "category": "ブログ",
+      "title": "坂田しおり｜研修生リハーサル日記",
+      "description": "",
+      "members": [
+        "坂田しおり"
+      ],
+      "source": "公式研修生日記索引",
+      "author": "坂田しおり",
+      "lucky_items": []
+    },
+    {
+      "id": "diary-sJjnz15rdB2Erb6I",
+      "url": "https://www.upfc.jp/helloproject/artist/trcontents_detail.php?%40uid=sJjnz15rdB2Erb6I",
+      "date": "2026-12-15",
+      "groups": [
+        "helloprokenshusei"
+      ],
+      "category": "ブログ",
+      "title": "染谷彩良｜研修生リハーサル日記",
+      "description": "",
+      "members": [
+        "染谷彩良"
+      ],
+      "source": "公式研修生日記索引",
+      "author": "染谷彩良",
+      "lucky_items": []
+    },
+    {
+      "id": "diary-pkdvzEmNZHQLkd1E",
+      "url": "https://www.upfc.jp/helloproject/artist/trcontents_detail.php?%40uid=pkdvzEmNZHQLkd1E",
+      "date": "2026-12-15",
+      "groups": [
+        "helloprokenshusei"
+      ],
+      "category": "ブログ",
+      "title": "佐伯詩春｜研修生リハーサル日記",
+      "description": "",
+      "members": [
+        "佐伯詩春"
+      ],
+      "source": "公式研修生日記索引",
+      "author": "佐伯詩春",
+      "lucky_items": []
+    },
+    {
+      "id": "diary-nxGVLQPYsqT86336",
+      "url": "https://www.upfc.jp/helloproject/artist/trcontents_detail.php?%40uid=nxGVLQPYsqT86336",
+      "date": "2026-12-15",
+      "groups": [
+        "helloprokenshusei"
+      ],
+      "category": "ブログ",
+      "title": "根本花凛｜研修生リハーサル日記",
+      "description": "",
+      "members": [
+        "根本花凛"
+      ],
+      "source": "公式研修生日記索引",
+      "author": "根本花凛",
+      "lucky_items": []
+    },
+    {
+      "id": "diary-ksB255Gfyv1iyqkd",
+      "url": "https://www.upfc.jp/helloproject/artist/trcontents_detail.php?%40uid=ksB255Gfyv1iyqkd",
+      "date": "2026-12-15",
+      "groups": [
+        "helloprokenshusei"
+      ],
+      "category": "ブログ",
+      "title": "斎藤ゆり夏｜研修生リハーサル日記",
+      "description": "",
+      "members": [
+        "斎藤ゆり夏"
+      ],
+      "source": "公式研修生日記索引",
+      "author": "斎藤ゆり夏",
+      "lucky_items": []
+    },
+    {
+      "id": "diary-ex2be3hBawPMAhSt",
+      "url": "https://www.upfc.jp/helloproject/artist/trcontents_detail.php?%40uid=ex2be3hBawPMAhSt",
+      "date": "2026-12-15",
+      "groups": [
+        "helloprokenshusei"
+      ],
+      "category": "ブログ",
+      "title": "鈴木琴美｜研修生リハーサル日記",
+      "description": "",
+      "members": [
+        "鈴木琴美"
+      ],
+      "source": "公式研修生日記索引",
+      "author": "鈴木琴美",
+      "lucky_items": []
+    },
+    {
+      "id": "diary-UnhkByb9vpEju9H3",
+      "url": "https://www.upfc.jp/helloproject/artist/trcontents_detail.php?%40uid=UnhkByb9vpEju9H3",
+      "date": "2026-12-15",
+      "groups": [
+        "helloprokenshusei"
+      ],
+      "category": "ブログ",
+      "title": "岸田桃果｜研修生リハーサル日記",
+      "description": "",
+      "members": [
+        "岸田桃果"
+      ],
+      "source": "公式研修生日記索引",
+      "author": "岸田桃果",
+      "lucky_items": []
+    },
+    {
+      "id": "diary-SgB4Ahf00D7IeFJR",
+      "url": "https://www.upfc.jp/helloproject/artist/trcontents_detail.php?%40uid=SgB4Ahf00D7IeFJR",
+      "date": "2026-12-15",
+      "groups": [
+        "helloprokenshusei"
+      ],
+      "category": "ブログ",
+      "title": "苅部咲良｜研修生リハーサル日記",
+      "description": "",
+      "members": [
+        "苅部咲良"
+      ],
+      "source": "公式研修生日記索引",
+      "author": "苅部咲良",
+      "lucky_items": []
+    },
+    {
+      "id": "diary-KaTrP5uut0svg44y",
+      "url": "https://www.upfc.jp/helloproject/artist/trcontents_detail.php?%40uid=KaTrP5uut0svg44y",
+      "date": "2026-12-15",
+      "groups": [
+        "helloprokenshusei"
+      ],
+      "category": "ブログ",
+      "title": "宮﨑理帆｜研修生リハーサル日記",
+      "description": "",
+      "members": [
+        "宮﨑理帆"
+      ],
+      "source": "公式研修生日記索引",
+      "author": "宮﨑理帆",
+      "lucky_items": []
+    },
+    {
+      "id": "diary-IuQGFQmjFKuN8by8",
+      "url": "https://www.upfc.jp/helloproject/artist/trcontents_detail.php?%40uid=IuQGFQmjFKuN8by8",
+      "date": "2026-12-15",
+      "groups": [
+        "helloprokenshusei"
+      ],
+      "category": "ブログ",
+      "title": "長井莉依那｜研修生リハーサル日記",
+      "description": "",
+      "members": [
+        "長井莉依那"
+      ],
+      "source": "公式研修生日記索引",
+      "author": "長井莉依那",
+      "lucky_items": []
+    },
+    {
+      "id": "diary-7b7ab2NRgHTu8qVH",
+      "url": "https://www.upfc.jp/helloproject/artist/trcontents_detail.php?%40uid=7b7ab2NRgHTu8qVH",
+      "date": "2026-12-15",
+      "groups": [
+        "helloprokenshusei"
+      ],
+      "category": "ブログ",
+      "title": "佐藤絢音｜研修生リハーサル日記",
+      "description": "",
+      "members": [
+        "佐藤絢音"
+      ],
+      "source": "公式研修生日記索引",
+      "author": "佐藤絢音",
+      "lucky_items": []
+    },
+    {
+      "id": "diary-2iHE9qWVJSsBE6XH",
+      "url": "https://www.upfc.jp/helloproject/artist/trcontents_detail.php?%40uid=2iHE9qWVJSsBE6XH",
+      "date": "2026-12-15",
+      "groups": [
+        "helloprokenshusei"
+      ],
+      "category": "ブログ",
+      "title": "田村梛々｜研修生リハーサル日記",
+      "description": "",
+      "members": [
+        "田村梛々"
+      ],
+      "source": "公式研修生日記索引",
+      "author": "田村梛々",
       "lucky_items": []
     },
     {
@@ -1987,50 +2242,50 @@
       "groups": []
     },
     {
-      "id": "pub-aa1b37bbf4d8b1a76f36",
+      "id": "pub-de759481084ee4a528dd",
       "title": "【UF Goods Land】e-LineUP!Mallサービス再開に伴うグッズ事後通販のお知らせ HELLO! PROJECT",
       "url": "https://helloproject.com/angerme/news/21404/",
       "date": "2026-12-10",
       "category": "グッズ",
       "members": [],
-      "description": "ロージークロニクル公式ニュースの公開情報。詳細は出典へ。",
-      "source": "ロージークロニクル公式ニュース",
+      "description": "ハロプロ研修生公式ニュースの公開情報。詳細は出典へ。",
+      "source": "ハロプロ研修生公式ニュース",
       "groups": [],
       "common": true
     },
     {
-      "id": "pub-984540e2e20a0b7eef7c",
+      "id": "pub-75c082653fd5ecdcc8f4",
       "title": "【重要】e-LineUP!Mallリニューアル・ショップ移転のお知らせ HELLO! PROJECT",
       "url": "https://helloproject.com/angerme/news/21401/",
       "date": "2026-12-10",
       "category": "グッズ",
       "members": [],
-      "description": "ロージークロニクル公式ニュースの公開情報。詳細は出典へ。",
-      "source": "ロージークロニクル公式ニュース",
+      "description": "ハロプロ研修生公式ニュースの公開情報。詳細は出典へ。",
+      "source": "ハロプロ研修生公式ニュース",
       "groups": [],
       "common": true
     },
     {
-      "id": "pub-f479aba9d2ac65cc0817",
+      "id": "pub-20bb84a1cead93e9fc2b",
       "title": "【重要】e-LineUP!Mall再開・サービス終了のお知らせ HELLO! PROJECT",
       "url": "https://helloproject.com/angerme/news/21400/",
       "date": "2026-12-10",
       "category": "グッズ",
       "members": [],
-      "description": "公式ニュースの公開情報。詳細は出典へ。",
-      "source": "公式ニュース",
+      "description": "ハロプロ研修生公式ニュースの公開情報。詳細は出典へ。",
+      "source": "ハロプロ研修生公式ニュース",
       "groups": [],
       "common": true
     },
     {
-      "id": "pub-8f895b95a4c1c678a7fd",
+      "id": "pub-89de44e6a0fd9c659c65",
       "title": "ハロー！プロジェクト オフィシャルショップ WebStore ～移転のお知らせ～ HELLO! PROJECT",
       "url": "https://helloproject.com/angerme/news/21399/",
       "date": "2026-12-10",
       "category": "グッズ",
       "members": [],
-      "description": "ロージークロニクル公式ニュースの公開情報。詳細は出典へ。",
-      "source": "ロージークロニクル公式ニュース",
+      "description": "ハロプロ研修生公式ニュースの公開情報。詳細は出典へ。",
+      "source": "ハロプロ研修生公式ニュース",
       "groups": [],
       "common": true
     },
@@ -2107,6 +2362,19 @@
       ],
       "source": "過去記事・公式出典確認",
       "groups": []
+    },
+    {
+      "id": "hp-21360",
+      "url": "https://helloproject.com/helloprokenshusei/news/21360/",
+      "date": "2026-12-03",
+      "category": "グッズ",
+      "title": "研修生発表会2026年12月「光星」グッズ公開",
+      "description": "公式販売告知。商品・販売期間は公式ページをご確認ください。",
+      "members": [],
+      "groups": [
+        "helloprokenshusei"
+      ],
+      "source": "ハロプロ公式サイト"
     },
     {
       "id": "pub-6b1e7209e5d5415b3f17",
@@ -2425,6 +2693,18 @@
       "topic_source": "confirmed",
       "author": "伊勢鈴蘭",
       "lucky_items": []
+    },
+    {
+      "id": "pub-4b88f273c820ce80c5d5",
+      "title": "コンサート 『Hello! Project 2027 Winter 「Crossroads」』FC2次受付のお知らせ",
+      "url": "https://www.upfc.jp/helloproject/news_detail.php?@uid=iQmWjt2zEz9pq4uk",
+      "date": "2026-11-12",
+      "category": "FC・チケット",
+      "members": [],
+      "description": "研修生FC公開情報の公開情報。詳細は出典へ。",
+      "source": "研修生FC公開情報",
+      "groups": [],
+      "common": true
     },
     {
       "id": "pub-03ee3b365208a181397b",
@@ -3098,11 +3378,72 @@
       "lucky_items": []
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "id": "kenshusei-kosei-2026-12-05",
+      "date": "2026-12-05",
+      "category": "公演",
+      "title": "Hello! Project 研修生発表会 2026 12月 ～光星～",
+      "description": "Zepp Namba（大阪）／ゲスト：ロージークロニクル。詳細は公式へ。",
+      "url": "https://helloproject.com/helloprokenshusei/event/ce6d54103681d86dcb4cd6d349f38bed93fc8f3eeadc17757d29674c962db19c/",
+      "groups": [
+        "helloprokenshusei",
+        "rosychronicle"
+      ]
+    },
+    {
+      "id": "kenshusei-kosei-2026-12-12",
+      "date": "2026-12-12",
+      "category": "公演",
+      "title": "Hello! Project 研修生発表会 2026 12月 ～光星～",
+      "description": "Zepp DiverCity（東京）／ゲスト：ロージークロニクル。詳細は公式へ。",
+      "url": "https://helloproject.com/helloprokenshusei/event/ce6d54103681d86dcb4cd6d349f38bed93fc8f3eeadc17757d29674c962db19c/",
+      "groups": [
+        "helloprokenshusei",
+        "rosychronicle"
+      ]
+    },
+    {
+      "id": "kenshusei-kosei-2026-12-19",
+      "date": "2026-12-19",
+      "category": "公演",
+      "title": "Hello! Project 研修生発表会 2026 12月 ～光星～",
+      "description": "COMTEC PORTBASE（愛知）／ゲスト：ロージークロニクル。詳細は公式へ。",
+      "url": "https://helloproject.com/helloprokenshusei/event/ce6d54103681d86dcb4cd6d349f38bed93fc8f3eeadc17757d29674c962db19c/",
+      "groups": [
+        "helloprokenshusei",
+        "rosychronicle"
+      ]
+    },
+    {
+      "id": "hp-winter-2027",
+      "date": "2027-01-02",
+      "category": "公演",
+      "title": "Hello! Project 2027 Winter「Crossroads」",
+      "description": "1/2〜2/27。詳細は公式スケジュールへ。",
+      "url": "https://helloproject.com/angerme/event/0d81294bdcf927defc7b3bbbd0bab0089b6c9547fa847dd6ca184e66e0fc0c08/",
+      "common": true,
+      "groups": [
+        "helloprokenshusei"
+      ]
+    },
+    {
+      "id": "hp-sato-2027",
+      "date": "2027-03-27",
+      "category": "公演",
+      "title": "SATOYAMA & SATOUMI movement",
+      "description": "3/27〜28。詳細は公式へ。",
+      "url": "https://helloproject.com/angerme/event/362cb7ef8c20832e8b0462115ef809bd0a763ea4508b9b0831c9b1b0d3042e70/",
+      "common": true,
+      "groups": [
+        "helloprokenshusei"
+      ]
+    }
+  ],
   "drafts": {
-    "2026-12-20": "☀️アンジュルム＆桃羽NEWS｜12/20(日)\n\n公開ソース自動集計（前日〜当日）\n\n【ブログ｜12-19】\n川名凜｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12987955698.html\n\n【ブログ｜12-19】\n伊勢鈴蘭｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12987955023.html\n\n【ブログ｜12-19】\n後藤花｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12987949380.html\n\n【ブログ｜12-19】\n松本わかな｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12987947016.html\n\n未連携：X／締切日時の抽出。名前・愛称による分類は出演確認ではありません。 取得要確認：公式ブログ、YouTube、Instagram、TikTok、ブログ過去記事\n\n#アンジュルム #ANGERME #長野桃羽"
+    "2026-12-20": "☀️アンジュルム＆桃羽NEWS｜12/20(日)\n\n公開ソース自動集計（前日〜当日）\n\n【ブログ｜12-19】\n川名凜｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12987955698.html\n\n【ブログ｜12-19】\n伊勢鈴蘭｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12987955023.html\n\n【ブログ｜12-19】\n後藤花｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12987949380.html\n\n【ブログ｜12-19】\n松本わかな｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12987947016.html\n\n未連携：X／締切日時の抽出。名前・愛称による分類は出演確認ではありません。 取得要確認：公式ブログ、YouTube、研修生リハーサル日記、Instagram、TikTok、ブログ過去記事\n\n#アンジュルム #ANGERME #長野桃羽"
   },
-  "checked_at": "2026-12-20T09:09:28+09:00",
+  "checked_at": "2026-12-20T09:35:42+09:00",
   "sources": {
     "公式サイト掲載ブログ": {
       "state": "ok",
@@ -3174,6 +3515,21 @@
       "state": "ok",
       "count": 4
     },
+    "研修生公式公演一覧": {
+      "state": "ok",
+      "count": 2
+    },
+    "ハロプロ研修生公式ニュース": {
+      "state": "ok",
+      "count": 5
+    },
+    "研修生FC公開情報": {
+      "state": "ok",
+      "count": 2
+    },
+    "研修生リハーサル日記": {
+      "state": "error"
+    },
     "Instagram": {
       "state": "not_configured"
     },
@@ -3184,7 +3540,7 @@
       "state": "not_configured"
     }
   },
-  "last_success_at": "2026-12-20T09:09:28+09:00",
+  "last_success_at": "2026-12-20T09:35:42+09:00",
   "archive_coverage": {
     "state": "paused",
     "detail": "過去記事の自動取得停止中・手動確認で補完",
@@ -3340,7 +3696,7 @@
         "processed": 0,
         "review": 0,
         "list_complete": false,
-        "indexed": 106,
+        "indexed": 121,
         "lucky": 6
       }
     },
