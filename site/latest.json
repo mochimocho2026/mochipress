@@ -1,9 +1,854 @@
 {
   "news": [
     {
+      "id": "pub-5e9d7f63df13c567ee83",
+      "title": "NEW モーニング娘。'26 野中美希の卒業に関するお知らせ モーニング娘。'26",
+      "url": "https://helloproject.com/morningmusume/news/21434/",
+      "date": "2026-12-19",
+      "category": "グループ",
+      "members": [
+        "野中美希"
+      ],
+      "description": "モーニング娘。'26公式ニュースの公開情報。詳細は出典へ。",
+      "source": "モーニング娘。'26公式ニュース",
+      "groups": [
+        "morningmusume"
+      ]
+    },
+    {
+      "id": "pub-1a9f854907886f675b3f",
+      "url": "https://ameblo.jp/tsubaki-factory/entry-12987955849.html",
+      "date": "2026-12-19",
+      "groups": [
+        "tsubakifactory"
+      ],
+      "category": "ブログ",
+      "title": "小野田紗栞｜公式ブログ",
+      "description": "",
+      "members": [
+        "小野田紗栞"
+      ],
+      "source": "公式ブログ索引",
+      "author": "小野田紗栞",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-1dc01274b9fa4dab426d",
+      "url": "https://ameblo.jp/tsubaki-factory/entry-12987946360.html",
+      "date": "2026-12-19",
+      "groups": [
+        "tsubakifactory"
+      ],
+      "category": "ブログ",
+      "title": "小野瑞歩｜公式ブログ",
+      "description": "",
+      "members": [
+        "小野瑞歩"
+      ],
+      "source": "公式ブログ索引",
+      "author": "小野瑞歩",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-38ff5e01fb850f72720d",
+      "url": "https://ameblo.jp/tsubaki-factory/entry-12987944908.html",
+      "date": "2026-12-19",
+      "groups": [
+        "tsubakifactory"
+      ],
+      "category": "ブログ",
+      "title": "福田真琳｜公式ブログ",
+      "description": "",
+      "members": [
+        "福田真琳"
+      ],
+      "source": "公式ブログ索引",
+      "author": "福田真琳",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-d94da8dbea06984f4e7c",
+      "url": "https://ameblo.jp/tsubaki-factory/entry-12987926850.html",
+      "date": "2026-12-19",
+      "groups": [
+        "tsubakifactory"
+      ],
+      "category": "ブログ",
+      "title": "河西結心｜公式ブログ",
+      "description": "",
+      "members": [
+        "河西結心"
+      ],
+      "source": "公式ブログ索引",
+      "author": "河西結心",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-46af42ac4fab9c1a3448",
+      "url": "https://ameblo.jp/tsubaki-factory-new/entry-12987946837.html",
+      "date": "2026-12-19",
+      "groups": [
+        "tsubakifactory"
+      ],
+      "category": "ブログ",
+      "title": "土居楓奏｜公式ブログ",
+      "description": "",
+      "members": [
+        "土居楓奏"
+      ],
+      "source": "公式ブログ索引",
+      "author": "土居楓奏",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-acb337aa217798152f0a",
+      "url": "https://ameblo.jp/tsubaki-factory-new/entry-12987946734.html",
+      "date": "2026-12-19",
+      "groups": [
+        "tsubakifactory"
+      ],
+      "category": "ブログ",
+      "title": "村田結生｜公式ブログ",
+      "description": "",
+      "members": [
+        "村田結生"
+      ],
+      "source": "公式ブログ索引",
+      "author": "村田結生",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-b670fe0dd5e687809963",
+      "url": "https://ameblo.jp/tsubaki-factory-new/entry-12987944706.html",
+      "date": "2026-12-19",
+      "groups": [
+        "tsubakifactory"
+      ],
+      "category": "ブログ",
+      "title": "石井泉羽｜公式ブログ",
+      "description": "",
+      "members": [
+        "石井泉羽"
+      ],
+      "source": "公式ブログ索引",
+      "author": "石井泉羽",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-ded956588d94891591b9",
+      "url": "https://ameblo.jp/rosychronicle/entry-12987953039.html",
+      "date": "2026-12-19",
+      "groups": [
+        "rosychronicle"
+      ],
+      "category": "ブログ",
+      "title": "小野田華凜｜公式ブログ",
+      "description": "",
+      "members": [
+        "小野田華凜"
+      ],
+      "source": "公式ブログ索引",
+      "author": "小野田華凜",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-51112bb8f4e7a1634710",
+      "url": "https://ameblo.jp/rosychronicle/entry-12987952716.html",
+      "date": "2026-12-19",
+      "groups": [
+        "rosychronicle"
+      ],
+      "category": "ブログ",
+      "title": "植村葉純｜公式ブログ",
+      "description": "",
+      "members": [
+        "植村葉純"
+      ],
+      "source": "公式ブログ索引",
+      "author": "植村葉純",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-14eb55c112342158fa67",
+      "url": "https://ameblo.jp/rosychronicle/entry-12987951856.html",
+      "date": "2026-12-19",
+      "groups": [
+        "rosychronicle"
+      ],
+      "category": "ブログ",
+      "title": "相馬優芽｜公式ブログ",
+      "description": "",
+      "members": [
+        "相馬優芽"
+      ],
+      "source": "公式ブログ索引",
+      "author": "相馬優芽",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-becc6bb6243d81fe86eb",
+      "url": "https://ameblo.jp/rosychronicle/entry-12987950753.html",
+      "date": "2026-12-19",
+      "groups": [
+        "rosychronicle"
+      ],
+      "category": "ブログ",
+      "title": "島川波菜｜公式ブログ",
+      "description": "",
+      "members": [
+        "島川波菜"
+      ],
+      "source": "公式ブログ索引",
+      "author": "島川波菜",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-74c6eb631396444b63d6",
+      "url": "https://ameblo.jp/rosychronicle/entry-12987947481.html",
+      "date": "2026-12-19",
+      "groups": [
+        "rosychronicle"
+      ],
+      "category": "ブログ",
+      "title": "上村麗菜｜公式ブログ",
+      "description": "",
+      "members": [
+        "上村麗菜"
+      ],
+      "source": "公式ブログ索引",
+      "author": "上村麗菜",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-3552f697bf828461a42b",
+      "url": "https://ameblo.jp/rosychronicle/entry-12987927235.html",
+      "date": "2026-12-19",
+      "groups": [
+        "rosychronicle"
+      ],
+      "category": "ブログ",
+      "title": "村越彩菜｜公式ブログ",
+      "description": "",
+      "members": [
+        "村越彩菜"
+      ],
+      "source": "公式ブログ索引",
+      "author": "村越彩菜",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-39d87de382fab487b21a",
+      "url": "https://ameblo.jp/rosychronicle/entry-12987913178.html",
+      "date": "2026-12-19",
+      "groups": [
+        "rosychronicle"
+      ],
+      "category": "ブログ",
+      "title": "松原ユリヤ｜公式ブログ",
+      "description": "",
+      "members": [
+        "松原ユリヤ"
+      ],
+      "source": "公式ブログ索引",
+      "author": "松原ユリヤ",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-9780b64caa7a004bd21e",
+      "url": "https://ameblo.jp/rosychronicle/entry-12987886869.html",
+      "date": "2026-12-19",
+      "groups": [
+        "rosychronicle"
+      ],
+      "category": "ブログ",
+      "title": "吉田姫杷｜公式ブログ",
+      "description": "",
+      "members": [
+        "吉田姫杷"
+      ],
+      "source": "公式ブログ索引",
+      "author": "吉田姫杷",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-9236a72a1e434e6ebe61",
+      "url": "https://ameblo.jp/rosychronicle/entry-12987869605.html",
+      "date": "2026-12-19",
+      "groups": [
+        "rosychronicle"
+      ],
+      "category": "ブログ",
+      "title": "橋田歩果｜公式ブログ",
+      "description": "",
+      "members": [
+        "橋田歩果"
+      ],
+      "source": "公式ブログ索引",
+      "author": "橋田歩果",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-712c0d9e6fb71457ac88",
+      "url": "https://ameblo.jp/ocha-norma/entry-12987954808.html",
+      "date": "2026-12-19",
+      "groups": [
+        "ochanorma"
+      ],
+      "category": "ブログ",
+      "title": "窪田七海｜公式ブログ",
+      "description": "",
+      "members": [
+        "窪田七海"
+      ],
+      "source": "公式ブログ索引",
+      "author": "窪田七海",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-fc9630e6fecb429551f2",
+      "url": "https://ameblo.jp/ocha-norma/entry-12987946400.html",
+      "date": "2026-12-19",
+      "groups": [
+        "ochanorma"
+      ],
+      "category": "ブログ",
+      "title": "北原もも｜公式ブログ",
+      "description": "",
+      "members": [
+        "北原もも"
+      ],
+      "source": "公式ブログ索引",
+      "author": "北原もも",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-37420dea6edf8246ca13",
+      "url": "https://ameblo.jp/ocha-norma/entry-12987945000.html",
+      "date": "2026-12-19",
+      "groups": [
+        "ochanorma"
+      ],
+      "category": "ブログ",
+      "title": "中山夏月姫｜公式ブログ",
+      "description": "",
+      "members": [
+        "中山夏月姫"
+      ],
+      "source": "公式ブログ索引",
+      "author": "中山夏月姫",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-3c75ea05249ec89d9275",
+      "url": "https://ameblo.jp/ocha-norma/entry-12987932247.html",
+      "date": "2026-12-19",
+      "groups": [
+        "ochanorma"
+      ],
+      "category": "ブログ",
+      "title": "西﨑美空｜公式ブログ",
+      "description": "",
+      "members": [
+        "西﨑美空"
+      ],
+      "source": "公式ブログ索引",
+      "author": "西﨑美空",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-1d9622974cd04db18db7",
+      "url": "https://ameblo.jp/ocha-norma/entry-12987929776.html",
+      "date": "2026-12-19",
+      "groups": [
+        "ochanorma"
+      ],
+      "category": "ブログ",
+      "title": "斉藤円香｜公式ブログ",
+      "description": "",
+      "members": [
+        "斉藤円香"
+      ],
+      "source": "公式ブログ索引",
+      "author": "斉藤円香",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-50d0e8d01bf1e18edf19",
+      "url": "https://ameblo.jp/ocha-norma/entry-12987861815.html",
+      "date": "2026-12-19",
+      "groups": [
+        "ochanorma"
+      ],
+      "category": "ブログ",
+      "title": "広本瑠璃｜公式ブログ",
+      "description": "",
+      "members": [
+        "広本瑠璃"
+      ],
+      "source": "公式ブログ索引",
+      "author": "広本瑠璃",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-4c65ef7cc95aa6ba0c22",
+      "url": "https://ameblo.jp/morningmusume16ki/entry-12987954484.html",
+      "date": "2026-12-19",
+      "groups": [
+        "morningmusume"
+      ],
+      "category": "ブログ",
+      "title": "櫻井梨央｜公式ブログ",
+      "description": "",
+      "members": [
+        "櫻井梨央"
+      ],
+      "source": "公式ブログ索引",
+      "author": "櫻井梨央",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-754dda34ebd169b0da93",
+      "url": "https://ameblo.jp/morningmusume16ki/entry-12987953455.html",
+      "date": "2026-12-19",
+      "groups": [
+        "morningmusume"
+      ],
+      "category": "ブログ",
+      "title": "安田美結｜公式ブログ",
+      "description": "",
+      "members": [
+        "安田美結"
+      ],
+      "source": "公式ブログ索引",
+      "author": "安田美結",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-ff9ea1d0c5370974da00",
+      "url": "https://ameblo.jp/morningmusume16ki/entry-12987951511.html",
+      "date": "2026-12-19",
+      "groups": [
+        "morningmusume"
+      ],
+      "category": "ブログ",
+      "title": "杉原明紗｜公式ブログ",
+      "description": "",
+      "members": [
+        "杉原明紗"
+      ],
+      "source": "公式ブログ索引",
+      "author": "杉原明紗",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-7be08911303eeeed8567",
+      "url": "https://ameblo.jp/morningmusume16ki/entry-12987947231.html",
+      "date": "2026-12-19",
+      "groups": [
+        "morningmusume"
+      ],
+      "category": "ブログ",
+      "title": "石川華望｜公式ブログ",
+      "description": "",
+      "members": [
+        "石川華望"
+      ],
+      "source": "公式ブログ索引",
+      "author": "石川華望",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-98b91e10932c8adcedaf",
+      "url": "https://ameblo.jp/morningmusume16ki/entry-12987938755.html",
+      "date": "2026-12-19",
+      "groups": [
+        "morningmusume"
+      ],
+      "category": "ブログ",
+      "title": "鈴木もあ｜公式ブログ",
+      "description": "",
+      "members": [
+        "鈴木もあ"
+      ],
+      "source": "公式ブログ索引",
+      "author": "鈴木もあ",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-faf41980ebec5749830f",
+      "url": "https://ameblo.jp/morningmusume16ki/entry-12987914334.html",
+      "date": "2026-12-19",
+      "groups": [
+        "morningmusume"
+      ],
+      "category": "ブログ",
+      "title": "井上春華｜公式ブログ",
+      "description": "",
+      "members": [
+        "井上春華"
+      ],
+      "source": "公式ブログ索引",
+      "author": "井上春華",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-1cf4fc4aab2049230990",
+      "url": "https://ameblo.jp/morningmusume15ki/entry-12987956190.html",
+      "date": "2026-12-19",
+      "groups": [
+        "morningmusume"
+      ],
+      "category": "ブログ",
+      "title": "岡村ほまれ｜公式ブログ",
+      "description": "",
+      "members": [
+        "岡村ほまれ"
+      ],
+      "source": "公式ブログ索引",
+      "author": "岡村ほまれ",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-e8d54c43e53f6ab3a0e3",
+      "url": "https://ameblo.jp/morningmusume15ki/entry-12987955117.html",
+      "date": "2026-12-19",
+      "groups": [
+        "morningmusume"
+      ],
+      "category": "ブログ",
+      "title": "山﨑愛生｜公式ブログ",
+      "description": "",
+      "members": [
+        "山﨑愛生"
+      ],
+      "source": "公式ブログ索引",
+      "author": "山﨑愛生",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-d11a2936921359919d1b",
+      "url": "https://ameblo.jp/mm-12ki/entry-12987898394.html",
+      "date": "2026-12-19",
+      "groups": [
+        "morningmusume"
+      ],
+      "category": "ブログ",
+      "title": "モーニング娘。'26｜公式ブログ",
+      "description": "",
+      "members": [],
+      "source": "公式ブログ索引",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-8691b4655c7816f108f6",
+      "url": "https://ameblo.jp/juicejuice-official/entry-12987956482.html",
+      "date": "2026-12-19",
+      "groups": [
+        "juicejuice"
+      ],
+      "category": "ブログ",
+      "title": "遠藤彩加里｜公式ブログ",
+      "description": "",
+      "members": [
+        "遠藤彩加里"
+      ],
+      "source": "公式ブログ索引",
+      "author": "遠藤彩加里",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-3704ea2b3cee0b33d19f",
+      "url": "https://ameblo.jp/juicejuice-official/entry-12987955212.html",
+      "date": "2026-12-19",
+      "groups": [
+        "juicejuice"
+      ],
+      "category": "ブログ",
+      "title": "段原瑠々｜公式ブログ",
+      "description": "",
+      "members": [
+        "段原瑠々"
+      ],
+      "source": "公式ブログ索引",
+      "author": "段原瑠々",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-7af375a5bcc13af0a4fa",
+      "url": "https://ameblo.jp/juicejuice-official/entry-12987955021.html",
+      "date": "2026-12-19",
+      "groups": [
+        "juicejuice"
+      ],
+      "category": "ブログ",
+      "title": "入江里咲｜公式ブログ",
+      "description": "",
+      "members": [
+        "入江里咲"
+      ],
+      "source": "公式ブログ索引",
+      "author": "入江里咲",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-2c992aa18cb9508c736f",
+      "url": "https://ameblo.jp/juicejuice-official/entry-12987952588.html",
+      "date": "2026-12-19",
+      "groups": [
+        "juicejuice"
+      ],
+      "category": "ブログ",
+      "title": "有澤一華｜公式ブログ",
+      "description": "",
+      "members": [
+        "有澤一華"
+      ],
+      "source": "公式ブログ索引",
+      "author": "有澤一華",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-78cc2f3a6ad7f94aeade",
+      "url": "https://ameblo.jp/juicejuice-official/entry-12987952349.html",
+      "date": "2026-12-19",
+      "groups": [
+        "juicejuice"
+      ],
+      "category": "ブログ",
+      "title": "井上玲音｜公式ブログ",
+      "description": "",
+      "members": [
+        "井上玲音"
+      ],
+      "source": "公式ブログ索引",
+      "author": "井上玲音",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-5c710729affc57dc0153",
+      "url": "https://ameblo.jp/juicejuice-official/entry-12987952309.html",
+      "date": "2026-12-19",
+      "groups": [
+        "juicejuice"
+      ],
+      "category": "ブログ",
+      "title": "林仁愛｜公式ブログ",
+      "description": "",
+      "members": [
+        "林仁愛"
+      ],
+      "source": "公式ブログ索引",
+      "author": "林仁愛",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-aa83b28fed0c710a2053",
+      "url": "https://ameblo.jp/juicejuice-official/entry-12987938176.html",
+      "date": "2026-12-19",
+      "groups": [
+        "juicejuice"
+      ],
+      "category": "ブログ",
+      "title": "川嶋美楓｜公式ブログ",
+      "description": "",
+      "members": [
+        "川嶋美楓"
+      ],
+      "source": "公式ブログ索引",
+      "author": "川嶋美楓",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-bcf5c27c627e18788f07",
+      "url": "https://ameblo.jp/juicejuice-official/entry-12987933232.html",
+      "date": "2026-12-19",
+      "groups": [
+        "juicejuice"
+      ],
+      "category": "ブログ",
+      "title": "江端妃咲｜公式ブログ",
+      "description": "",
+      "members": [
+        "江端妃咲"
+      ],
+      "source": "公式ブログ索引",
+      "author": "江端妃咲",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-78ebe15905f05e0dba6e",
+      "url": "https://ameblo.jp/beyooooonds/entry-12987957165.html",
+      "date": "2026-12-19",
+      "groups": [
+        "beyooooonds"
+      ],
+      "category": "ブログ",
+      "title": "平井美葉｜公式ブログ",
+      "description": "",
+      "members": [
+        "平井美葉"
+      ],
+      "source": "公式ブログ索引",
+      "author": "平井美葉",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-4fe2609422dc69208c49",
+      "url": "https://ameblo.jp/beyooooonds/entry-12987956623.html",
+      "date": "2026-12-19",
+      "groups": [
+        "beyooooonds"
+      ],
+      "category": "ブログ",
+      "title": "里吉うたの｜公式ブログ",
+      "description": "",
+      "members": [
+        "里吉うたの"
+      ],
+      "source": "公式ブログ索引",
+      "author": "里吉うたの",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-97579aedab1280265b1e",
+      "url": "https://ameblo.jp/beyooooonds/entry-12987953797.html",
+      "date": "2026-12-19",
+      "groups": [
+        "beyooooonds"
+      ],
+      "category": "ブログ",
+      "title": "BEYOOOOONDS｜公式ブログ",
+      "description": "",
+      "members": [],
+      "source": "公式ブログ索引",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-7309e2f968ca9c474cca",
+      "url": "https://ameblo.jp/beyooooonds-rfro/entry-12987961416.html",
+      "date": "2026-12-19",
+      "groups": [
+        "beyooooonds"
+      ],
+      "category": "ブログ",
+      "title": "前田こころ｜公式ブログ",
+      "description": "",
+      "members": [
+        "前田こころ"
+      ],
+      "source": "公式ブログ索引",
+      "author": "前田こころ",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-8692410a6db1560f2f48",
+      "url": "https://ameblo.jp/beyooooonds-rfro/entry-12987954899.html",
+      "date": "2026-12-19",
+      "groups": [
+        "beyooooonds"
+      ],
+      "category": "ブログ",
+      "title": "岡村美波｜公式ブログ",
+      "description": "",
+      "members": [
+        "岡村美波"
+      ],
+      "source": "公式ブログ索引",
+      "author": "岡村美波",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-deca29a1b14ba69a2c6b",
+      "url": "https://ameblo.jp/beyooooonds-chicatetsu/entry-12987957498.html",
+      "date": "2026-12-19",
+      "groups": [
+        "beyooooonds"
+      ],
+      "category": "ブログ",
+      "title": "西田汐里｜公式ブログ",
+      "description": "",
+      "members": [
+        "西田汐里"
+      ],
+      "source": "公式ブログ索引",
+      "author": "西田汐里",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-ddf42f7b1c7e5846c18b",
+      "url": "https://ameblo.jp/beyooooonds-chicatetsu/entry-12987956829.html",
+      "date": "2026-12-19",
+      "groups": [
+        "beyooooonds"
+      ],
+      "category": "ブログ",
+      "title": "江口紗耶｜公式ブログ",
+      "description": "",
+      "members": [
+        "江口紗耶"
+      ],
+      "source": "公式ブログ索引",
+      "author": "江口紗耶",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-b8b08a05f3d7610814c9",
+      "url": "https://ameblo.jp/beyooooonds-blog/entry-12987952026.html",
+      "date": "2026-12-19",
+      "groups": [
+        "beyooooonds"
+      ],
+      "category": "ブログ",
+      "title": "杉山結菜｜公式ブログ",
+      "description": "",
+      "members": [
+        "杉山結菜"
+      ],
+      "source": "公式ブログ索引",
+      "author": "杉山結菜",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-42f37d3ad248bea96a37",
+      "url": "https://ameblo.jp/beyooooonds-blog/entry-12987895244.html",
+      "date": "2026-12-19",
+      "groups": [
+        "beyooooonds"
+      ],
+      "category": "ブログ",
+      "title": "小島はな｜公式ブログ",
+      "description": "",
+      "members": [
+        "小島はな"
+      ],
+      "source": "公式ブログ索引",
+      "author": "小島はな",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-da161bf909259ebc99d6",
+      "url": "https://ameblo.jp/beyooooonds-blog/entry-12987894344.html",
+      "date": "2026-12-19",
+      "groups": [
+        "beyooooonds"
+      ],
+      "category": "ブログ",
+      "title": "大坪茉乃｜公式ブログ",
+      "description": "",
+      "members": [
+        "大坪茉乃"
+      ],
+      "source": "公式ブログ索引",
+      "author": "大坪茉乃",
+      "lucky_items": []
+    },
+    {
       "id": "pub-b3e2616296415be7fcf7",
       "url": "https://ameblo.jp/angerme-new/entry-12987955698.html",
       "date": "2026-12-19",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "なんで！？",
       "description": "",
@@ -20,6 +865,9 @@
       "id": "pub-e754dd7f05a69df9dc99",
       "url": "https://ameblo.jp/angerme-new/entry-12987955023.html",
       "date": "2026-12-19",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "楽しい、",
       "description": "",
@@ -36,6 +884,9 @@
       "id": "pub-20a039e874f67d5da354",
       "url": "https://ameblo.jp/angerme-new/entry-12987949380.html",
       "date": "2026-12-19",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "すべては厄年のせいだ",
       "description": "",
@@ -52,6 +903,9 @@
       "id": "pub-f8b60ac6c3ee601a01d8",
       "url": "https://ameblo.jp/angerme-new/entry-12987947016.html",
       "date": "2026-12-19",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "ののかまるさんと握手してきた",
       "description": "",
@@ -72,7 +926,9 @@
       "category": "FC・チケット",
       "members": [],
       "description": "FC公開情報の公開情報。詳細は出典へ。",
-      "source": "FC公開情報"
+      "source": "FC公開情報",
+      "groups": [],
+      "common": true
     },
     {
       "id": "pub-9538b12be5b22f4349fe",
@@ -82,12 +938,219 @@
       "category": "FC・チケット",
       "members": [],
       "description": "FC公開情報の公開情報。詳細は出典へ。",
-      "source": "FC公開情報"
+      "source": "FC公開情報",
+      "groups": [],
+      "common": true
+    },
+    {
+      "id": "pub-9135b26614cdbee1bfd7",
+      "title": "つばきファクトリー石井泉羽写真集「mihane」発売決定 つばきファクトリー",
+      "url": "https://helloproject.com/tsubakifactory/news/21432/",
+      "date": "2026-12-18",
+      "category": "グループ",
+      "members": [
+        "石井泉羽"
+      ],
+      "description": "つばきファクトリー公式ニュースの公開情報。詳細は出典へ。",
+      "source": "つばきファクトリー公式ニュース",
+      "groups": [
+        "tsubakifactory"
+      ]
+    },
+    {
+      "id": "pub-b547654b911fd02df64c",
+      "url": "https://ameblo.jp/tsubaki-factory/entry-12987869772.html",
+      "date": "2026-12-18",
+      "groups": [
+        "tsubakifactory"
+      ],
+      "category": "ブログ",
+      "title": "小野田紗栞｜公式ブログ",
+      "description": "",
+      "members": [
+        "小野田紗栞"
+      ],
+      "source": "公式ブログ索引",
+      "author": "小野田紗栞",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-dafb14f4e57b57327d19",
+      "url": "https://ameblo.jp/tsubaki-factory/entry-12987864104.html",
+      "date": "2026-12-18",
+      "groups": [
+        "tsubakifactory"
+      ],
+      "category": "ブログ",
+      "title": "河西結心｜公式ブログ",
+      "description": "",
+      "members": [
+        "河西結心"
+      ],
+      "source": "公式ブログ索引",
+      "author": "河西結心",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-faf93d7e6f4840d24e6e",
+      "url": "https://ameblo.jp/tsubaki-factory-new/entry-12987862429.html",
+      "date": "2026-12-18",
+      "groups": [
+        "tsubakifactory"
+      ],
+      "category": "ブログ",
+      "title": "石井泉羽｜公式ブログ",
+      "description": "",
+      "members": [
+        "石井泉羽"
+      ],
+      "source": "公式ブログ索引",
+      "author": "石井泉羽",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-b69a07b1b0c88f3a0b76",
+      "url": "https://ameblo.jp/rosychronicle/entry-12987813826.html",
+      "date": "2026-12-18",
+      "groups": [
+        "rosychronicle"
+      ],
+      "category": "ブログ",
+      "title": "相馬優芽｜公式ブログ",
+      "description": "",
+      "members": [
+        "相馬優芽"
+      ],
+      "source": "公式ブログ索引",
+      "author": "相馬優芽",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-3ca2280a2e0ab2b1a0d8",
+      "url": "https://ameblo.jp/ocha-norma/entry-12987861635.html",
+      "date": "2026-12-18",
+      "groups": [
+        "ochanorma"
+      ],
+      "category": "ブログ",
+      "title": "米村姫良々｜公式ブログ",
+      "description": "",
+      "members": [
+        "米村姫良々"
+      ],
+      "source": "公式ブログ索引",
+      "author": "米村姫良々",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-8c1b7b33961c27d5f86b",
+      "url": "https://ameblo.jp/ocha-norma/entry-12987856245.html",
+      "date": "2026-12-18",
+      "groups": [
+        "ochanorma"
+      ],
+      "category": "ブログ",
+      "title": "窪田七海｜公式ブログ",
+      "description": "",
+      "members": [
+        "窪田七海"
+      ],
+      "source": "公式ブログ索引",
+      "author": "窪田七海",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-47357c924121bdb03d6e",
+      "url": "https://ameblo.jp/ocha-norma/entry-12987849737.html",
+      "date": "2026-12-18",
+      "groups": [
+        "ochanorma"
+      ],
+      "category": "ブログ",
+      "title": "北原もも｜公式ブログ",
+      "description": "",
+      "members": [
+        "北原もも"
+      ],
+      "source": "公式ブログ索引",
+      "author": "北原もも",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-b2e0578935116607d6bc",
+      "url": "https://ameblo.jp/ocha-norma/entry-12987838112.html",
+      "date": "2026-12-18",
+      "groups": [
+        "ochanorma"
+      ],
+      "category": "ブログ",
+      "title": "西﨑美空｜公式ブログ",
+      "description": "",
+      "members": [
+        "西﨑美空"
+      ],
+      "source": "公式ブログ索引",
+      "author": "西﨑美空",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-df4502803127ff6a23fc",
+      "url": "https://ameblo.jp/morningmusume16ki/entry-12987821370.html",
+      "date": "2026-12-18",
+      "groups": [
+        "morningmusume"
+      ],
+      "category": "ブログ",
+      "title": "弓桁朱琴｜公式ブログ",
+      "description": "",
+      "members": [
+        "弓桁朱琴"
+      ],
+      "source": "公式ブログ索引",
+      "author": "弓桁朱琴",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-dff745f225c1c7f1404b",
+      "url": "https://ameblo.jp/juicejuice-official/entry-12987869236.html",
+      "date": "2026-12-18",
+      "groups": [
+        "juicejuice"
+      ],
+      "category": "ブログ",
+      "title": "井上玲音｜公式ブログ",
+      "description": "",
+      "members": [
+        "井上玲音"
+      ],
+      "source": "公式ブログ索引",
+      "author": "井上玲音",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-f620959c17e6a600d9a3",
+      "url": "https://ameblo.jp/juicejuice-official/entry-12987867606.html",
+      "date": "2026-12-18",
+      "groups": [
+        "juicejuice"
+      ],
+      "category": "ブログ",
+      "title": "工藤由愛｜公式ブログ",
+      "description": "",
+      "members": [
+        "工藤由愛"
+      ],
+      "source": "公式ブログ索引",
+      "author": "工藤由愛",
+      "lucky_items": []
     },
     {
       "id": "pub-783feb469eeaba974846",
       "url": "https://ameblo.jp/angerme-new/entry-12987870531.html",
       "date": "2026-12-18",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "情報過多かも",
       "description": "",
@@ -104,6 +1167,9 @@
       "id": "pub-c4cf1a489bd148aa7809",
       "url": "https://ameblo.jp/angerme-new/entry-12987868601.html",
       "date": "2026-12-18",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "冷水洗顔ルーティン",
       "description": "",
@@ -120,6 +1186,9 @@
       "id": "pub-915a4d189c40f6460bed",
       "url": "https://ameblo.jp/angerme-new/entry-12987865286.html",
       "date": "2026-12-18",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "スペシャルなクリスマスイベント",
       "description": "",
@@ -136,6 +1205,9 @@
       "id": "pub-0f7e7e2e4ac9e9349091",
       "url": "https://ameblo.jp/angerme-new/entry-12987862295.html",
       "date": "2026-12-18",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "(泣)",
       "description": "",
@@ -152,6 +1224,9 @@
       "id": "pub-8a9a49878f622cf5d75e",
       "url": "https://ameblo.jp/angerme-new/entry-12987861541.html",
       "date": "2026-12-18",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "クリスマスイベント",
       "description": "",
@@ -168,6 +1243,9 @@
       "id": "pub-4943e12480ac6de9dded",
       "url": "https://ameblo.jp/angerme-new/entry-12987860967.html",
       "date": "2026-12-18",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "もしも…",
       "description": "",
@@ -184,6 +1262,9 @@
       "id": "pub-c3d1026921c45e9df68e",
       "url": "https://ameblo.jp/angerme-new/entry-12987849888.html",
       "date": "2026-12-18",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "前髪",
       "description": "",
@@ -200,6 +1281,9 @@
       "id": "pub-4c3b175de8c68c945eb6",
       "url": "https://ameblo.jp/angerme-new/entry-12987836182.html",
       "date": "2026-12-18",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "クリスマスイベント",
       "description": "",
@@ -220,12 +1304,30 @@
       "category": "FC・チケット",
       "members": [],
       "description": "FC公開情報の公開情報。詳細は出典へ。",
-      "source": "FC公開情報"
+      "source": "FC公開情報",
+      "groups": [],
+      "common": true
+    },
+    {
+      "id": "pub-845776ff3e5960d218f7",
+      "title": "モーニング娘。'26 小田さくらの電子版写真集をワニブックスから12月にリリース！ モーニング娘。'26",
+      "url": "https://helloproject.com/morningmusume/news/21426/",
+      "date": "2026-12-17",
+      "category": "グループ",
+      "members": [],
+      "description": "モーニング娘。'26公式ニュースの公開情報。詳細は出典へ。",
+      "source": "モーニング娘。'26公式ニュース",
+      "groups": [
+        "morningmusume"
+      ]
     },
     {
       "id": "pub-538b5926690da97e6e2c",
       "url": "https://ameblo.jp/angerme-new/entry-12987780469.html",
       "date": "2026-12-17",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "クリスマスイベントありがとう",
       "description": "",
@@ -242,6 +1344,9 @@
       "id": "pub-5e2cdb2c4ae49b48947c",
       "url": "https://ameblo.jp/angerme-new/entry-12987778773.html",
       "date": "2026-12-17",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "クリスマスイベント",
       "description": "",
@@ -258,6 +1363,9 @@
       "id": "pub-966095b577c4f9b14dfd",
       "url": "https://ameblo.jp/angerme-new/entry-12987778273.html",
       "date": "2026-12-17",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "贅沢すぎるクリイベ",
       "description": "",
@@ -274,6 +1382,9 @@
       "id": "pub-a6dfec046338036007f5",
       "url": "https://ameblo.jp/angerme-new/entry-12987776399.html",
       "date": "2026-12-17",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "幸せな日。",
       "description": "",
@@ -290,6 +1401,9 @@
       "id": "pub-cdd13b27ee331eb056ad",
       "url": "https://ameblo.jp/angerme-new/entry-12987776275.html",
       "date": "2026-12-17",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "鈴が鳴るぅぅ",
       "description": "",
@@ -303,19 +1417,24 @@
       "lucky_items": []
     },
     {
-      "id": "pub-e74beb84918dc56ff769",
+      "id": "pub-9e480f6f34591b0b452a",
       "title": "12/21(月)新店舗「ハロー！プロジェクト オフィシャルショップ東京店」オープンのお知らせ HELLO! PROJECT",
       "url": "https://helloproject.com/angerme/news/21429/",
       "date": "2026-12-16",
       "category": "グループ",
       "members": [],
-      "description": "公式ニュースの公開情報。詳細は出典へ。",
-      "source": "公式ニュース"
+      "description": "ロージークロニクル公式ニュースの公開情報。詳細は出典へ。",
+      "source": "ロージークロニクル公式ニュース",
+      "groups": [],
+      "common": true
     },
     {
       "id": "pub-baad408de50c1caafab9",
       "url": "https://ameblo.jp/angerme-new/entry-12987684561.html",
       "date": "2026-12-16",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "明日〜",
       "description": "",
@@ -332,6 +1451,9 @@
       "id": "pub-9a573a5877099c343f20",
       "url": "https://ameblo.jp/angerme-new/entry-12987682581.html",
       "date": "2026-12-16",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "わびさび…",
       "description": "",
@@ -348,6 +1470,9 @@
       "id": "pub-485e38730ee5d901b4b4",
       "url": "https://ameblo.jp/angerme-new/entry-12987681666.html",
       "date": "2026-12-16",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "明日はクリスマスイベント",
       "description": "",
@@ -364,6 +1489,9 @@
       "id": "pub-05a3c0a6c7e57bd81c48",
       "url": "https://ameblo.jp/angerme-new/entry-12987680746.html",
       "date": "2026-12-16",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "明日楽しみだね",
       "description": "",
@@ -380,6 +1508,9 @@
       "id": "pub-3c800ed6ada918464671",
       "url": "https://ameblo.jp/angerme-new/entry-12987678029.html",
       "date": "2026-12-16",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "喉が痛いよ",
       "description": "",
@@ -396,6 +1527,9 @@
       "id": "pub-6834678977e2c76856f6",
       "url": "https://ameblo.jp/angerme-new/entry-12987671088.html",
       "date": "2026-12-16",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "ネイル",
       "description": "",
@@ -412,6 +1546,9 @@
       "id": "pub-703cc6154b72e8016986",
       "url": "https://ameblo.jp/angerme-new/entry-12987669377.html",
       "date": "2026-12-16",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "私のドラマライフ",
       "description": "",
@@ -428,6 +1565,9 @@
       "id": "pub-f309fa7c0c8d0c092ae0",
       "url": "https://ameblo.jp/angerme-new/entry-12987661127.html",
       "date": "2026-12-16",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "断熱",
       "description": "",
@@ -444,6 +1584,9 @@
       "id": "pub-a2c65c3bd6affdbc537a",
       "url": "https://ameblo.jp/angerme-new/entry-12987593161.html",
       "date": "2026-12-15",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "60TRY部での共演と次回出演のお知らせ",
       "description": "",
@@ -460,6 +1603,9 @@
       "id": "pub-895216416b3d88390546",
       "url": "https://ameblo.jp/angerme-new/entry-12987591775.html",
       "date": "2026-12-15",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "川名凜・為永幸音と麻辣湯へ",
       "description": "",
@@ -478,6 +1624,9 @@
       "id": "pub-0b05b9fcd4b10e1ad8f5",
       "url": "https://ameblo.jp/angerme-new/entry-12987591033.html",
       "date": "2026-12-15",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "ぴあアリーナ公演に合わせた赤髪",
       "description": "",
@@ -497,6 +1646,9 @@
       "id": "pub-b2a8465ea6ebd5d8fc14",
       "url": "https://ameblo.jp/angerme-new/entry-12987588073.html",
       "date": "2026-12-15",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "メンバーと初めてのディズニーシー",
       "description": "",
@@ -522,6 +1674,9 @@
       "id": "pub-8364c4b359eacab8279c",
       "url": "https://ameblo.jp/angerme-new/entry-12987584163.html",
       "date": "2026-12-15",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "形状記憶の折りたたみ傘と衣装の話",
       "description": "",
@@ -540,6 +1695,9 @@
       "id": "pub-59b2d4b3be3085ad83bc",
       "url": "https://ameblo.jp/angerme-new/entry-12987581674.html",
       "date": "2026-12-15",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "ディズニーシーで購入した記念写真",
       "description": "",
@@ -556,6 +1714,9 @@
       "id": "pub-3401345080102b8c1511",
       "url": "https://ameblo.jp/angerme-new/entry-12987500280.html",
       "date": "2026-12-14",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "お決まり",
       "description": "",
@@ -572,6 +1733,9 @@
       "id": "pub-36afc9901533ea5d3c50",
       "url": "https://ameblo.jp/angerme-new/entry-12987500101.html",
       "date": "2026-12-14",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "おやすみモード",
       "description": "",
@@ -588,6 +1752,9 @@
       "id": "pub-64e72912062fdae9c060",
       "url": "https://ameblo.jp/angerme-new/entry-12987499862.html",
       "date": "2026-12-14",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "林仁愛（Juice=Juice）とカフェへ",
       "description": "",
@@ -613,6 +1780,9 @@
       "id": "pub-790c8bf3964be8ec33bb",
       "url": "https://ameblo.jp/angerme-new/entry-12987498805.html",
       "date": "2026-12-14",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "味噌ラーメンとコーン・陶芸",
       "description": "",
@@ -630,6 +1800,9 @@
       "id": "seed-wakana",
       "url": "https://ameblo.jp/angerme-new/entry-12987488426.html",
       "date": "2026-12-14",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "後藤花とクリスマスマーケット",
       "description": "",
@@ -647,6 +1820,9 @@
       "id": "seed-ise",
       "url": "https://ameblo.jp/angerme-new/entry-12987406741.html",
       "date": "2026-12-13",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "ディズニーシーの思い出と新曲のコール",
       "description": "",
@@ -664,6 +1840,9 @@
       "id": "archive-e7a889788af3a5e5fb83",
       "url": "https://ameblo.jp/angerme-new/entry-12987406642.html",
       "date": "2026-12-13",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "みふたんの誕生日をお祝い",
       "description": "",
@@ -680,6 +1859,9 @@
       "id": "archive-e1b52446b1d97f78ee87",
       "url": "https://ameblo.jp/angerme-new/entry-12987405737.html",
       "date": "2026-12-13",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "冬のイルミネーションと最近聴く音楽",
       "description": "",
@@ -696,6 +1878,9 @@
       "id": "archive-92d2d178907124a306be",
       "url": "https://ameblo.jp/angerme-new/entry-12987396922.html",
       "date": "2026-12-13",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "下井谷幸穂と映画鑑賞",
       "description": "",
@@ -722,6 +1907,9 @@
       "id": "pub-8e22e6a9d6f617dfa960",
       "url": "https://ameblo.jp/angerme-new/entry-12987392688.html",
       "date": "2026-12-13",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "松本わかな｜公式ブログ",
       "description": "",
@@ -736,6 +1924,9 @@
       "id": "pub-69860ea903a86c0dc70e",
       "url": "https://ameblo.jp/angerme-new/entry-12987273286.html",
       "date": "2026-12-12",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "小田さくらの話題",
       "description": "",
@@ -756,7 +1947,10 @@
       "category": "FC・チケット",
       "members": [],
       "description": "FC公開情報の公開情報。詳細は出典へ。",
-      "source": "FC公開情報"
+      "source": "FC公開情報",
+      "groups": [
+        "angerme"
+      ]
     },
     {
       "id": "pub-966087e21b3a92fa445d",
@@ -776,7 +1970,10 @@
       "category": "FC・チケット",
       "members": [],
       "description": "FC公開情報の公開情報。詳細は出典へ。",
-      "source": "FC公開情報"
+      "source": "FC公開情報",
+      "groups": [
+        "angerme"
+      ]
     },
     {
       "id": "pub-0d061675c7d1482ae006",
@@ -786,27 +1983,32 @@
       "category": "グッズ",
       "members": [],
       "description": "FCグッズ公開告知の公開情報。詳細は出典へ。",
-      "source": "FCグッズ公開告知"
+      "source": "FCグッズ公開告知",
+      "groups": []
     },
     {
-      "id": "pub-73d10b22f571d0d45811",
+      "id": "pub-aa1b37bbf4d8b1a76f36",
       "title": "【UF Goods Land】e-LineUP!Mallサービス再開に伴うグッズ事後通販のお知らせ HELLO! PROJECT",
       "url": "https://helloproject.com/angerme/news/21404/",
       "date": "2026-12-10",
       "category": "グッズ",
       "members": [],
-      "description": "公式ニュースの公開情報。詳細は出典へ。",
-      "source": "公式ニュース"
+      "description": "ロージークロニクル公式ニュースの公開情報。詳細は出典へ。",
+      "source": "ロージークロニクル公式ニュース",
+      "groups": [],
+      "common": true
     },
     {
-      "id": "pub-f75229c49dd2fc528fae",
+      "id": "pub-984540e2e20a0b7eef7c",
       "title": "【重要】e-LineUP!Mallリニューアル・ショップ移転のお知らせ HELLO! PROJECT",
       "url": "https://helloproject.com/angerme/news/21401/",
       "date": "2026-12-10",
       "category": "グッズ",
       "members": [],
-      "description": "公式ニュースの公開情報。詳細は出典へ。",
-      "source": "公式ニュース"
+      "description": "ロージークロニクル公式ニュースの公開情報。詳細は出典へ。",
+      "source": "ロージークロニクル公式ニュース",
+      "groups": [],
+      "common": true
     },
     {
       "id": "pub-f479aba9d2ac65cc0817",
@@ -816,17 +2018,21 @@
       "category": "グッズ",
       "members": [],
       "description": "公式ニュースの公開情報。詳細は出典へ。",
-      "source": "公式ニュース"
+      "source": "公式ニュース",
+      "groups": [],
+      "common": true
     },
     {
-      "id": "pub-2734b3cdc8703b1ec0ed",
+      "id": "pub-8f895b95a4c1c678a7fd",
       "title": "ハロー！プロジェクト オフィシャルショップ WebStore ～移転のお知らせ～ HELLO! PROJECT",
       "url": "https://helloproject.com/angerme/news/21399/",
       "date": "2026-12-10",
       "category": "グッズ",
       "members": [],
-      "description": "公式ニュースの公開情報。詳細は出典へ。",
-      "source": "公式ニュース"
+      "description": "ロージークロニクル公式ニュースの公開情報。詳細は出典へ。",
+      "source": "ロージークロニクル公式ニュース",
+      "groups": [],
+      "common": true
     },
     {
       "id": "pub-b71992e746fd7fa86d32",
@@ -838,7 +2044,10 @@
         "川名凜"
       ],
       "description": "FCグッズ公開告知の公開情報。詳細は出典へ。",
-      "source": "FCグッズ公開告知"
+      "source": "FCグッズ公開告知",
+      "groups": [
+        "angerme"
+      ]
     },
     {
       "id": "pub-9fe4a114f1aad36b5ba8",
@@ -850,12 +2059,18 @@
         "橋迫鈴"
       ],
       "description": "FCグッズ公開告知の公開情報。詳細は出典へ。",
-      "source": "FCグッズ公開告知"
+      "source": "FCグッズ公開告知",
+      "groups": [
+        "angerme"
+      ]
     },
     {
       "id": "pub-4aba51ae834ae7646b97",
       "url": "https://ameblo.jp/angerme-new/entry-12986740329.html",
       "date": "2026-12-06",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "川名凜の誕生日をお祝い",
       "description": "",
@@ -877,7 +2092,8 @@
       "category": "グッズ",
       "members": [],
       "description": "FCグッズ公開告知の公開情報。詳細は出典へ。",
-      "source": "FCグッズ公開告知"
+      "source": "FCグッズ公開告知",
+      "groups": []
     },
     {
       "id": "archive-e53db41987455916ccfd",
@@ -889,12 +2105,16 @@
       "members": [
         "川名凜"
       ],
-      "source": "過去記事・公式出典確認"
+      "source": "過去記事・公式出典確認",
+      "groups": []
     },
     {
       "id": "pub-6b1e7209e5d5415b3f17",
       "url": "https://ameblo.jp/angerme-new/entry-12986429163.html",
       "date": "2026-12-03",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "メロジョイの話題",
       "description": "",
@@ -913,6 +2133,9 @@
       "id": "pub-a9b35f80e860cce72473",
       "url": "https://ameblo.jp/angerme-new/entry-12986423333.html",
       "date": "2026-12-03",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "ぴあアリーナ公演とダンスの振り返り",
       "description": "",
@@ -935,7 +2158,8 @@
       "members": [
         "川名凜"
       ],
-      "source": "過去記事・公式出典確認"
+      "source": "過去記事・公式出典確認",
+      "groups": []
     },
     {
       "id": "pub-7dd7a8e74df124000cc0",
@@ -948,12 +2172,18 @@
         "坂本葵花"
       ],
       "description": "公式ニュースの公開情報。詳細は出典へ。",
-      "source": "公式ニュース"
+      "source": "公式ニュース",
+      "groups": [
+        "angerme"
+      ]
     },
     {
       "id": "archive-97c42d7a5b694e780960",
       "url": "https://ameblo.jp/angerme-new/entry-12986356379.html",
       "date": "2026-12-02",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "風林火山・極 公演",
       "description": "",
@@ -978,7 +2208,8 @@
       "members": [
         "為永幸音"
       ],
-      "source": "過去記事・公式出典確認"
+      "source": "過去記事・公式出典確認",
+      "groups": []
     },
     {
       "id": "archive-2f0a5a3c5cffa1021232",
@@ -988,7 +2219,8 @@
       "title": "クリスマスFCイベント 当日券予約",
       "description": "12月17日の公演の予約販売に関する過去の案内。",
       "members": [],
-      "source": "過去記事・公式出典確認"
+      "source": "過去記事・公式出典確認",
+      "groups": []
     },
     {
       "id": "pub-e15f871b9672e25f18b5",
@@ -998,7 +2230,8 @@
       "category": "グループ",
       "members": [],
       "description": "公式ニュースの公開情報。詳細は出典へ。",
-      "source": "公式ニュース"
+      "source": "公式ニュース",
+      "groups": []
     },
     {
       "id": "archive-b43fad52ad611329e6af",
@@ -1008,7 +2241,8 @@
       "title": "秋ツアーファイナル「風林火山・極」グッズ情報",
       "description": "12月2日の公演のグッズを案内。",
       "members": [],
-      "source": "過去記事・公式出典確認"
+      "source": "過去記事・公式出典確認",
+      "groups": []
     },
     {
       "id": "archive-ed18d2ad1bc3f069cf59",
@@ -1018,7 +2252,8 @@
       "title": "「陰と陽 DUALITY」ライブ音源配信へ",
       "description": "12月2日からライブ音源を配信するとの発表。",
       "members": [],
-      "source": "過去記事・公式出典確認"
+      "source": "過去記事・公式出典確認",
+      "groups": []
     },
     {
       "id": "pub-bdf1e731c48e342fbdac",
@@ -1030,12 +2265,18 @@
         "為永幸音"
       ],
       "description": "FCグッズ公開告知の公開情報。詳細は出典へ。",
-      "source": "FCグッズ公開告知"
+      "source": "FCグッズ公開告知",
+      "groups": [
+        "angerme"
+      ]
     },
     {
       "id": "archive-83c95e7e3b4a74035cf6",
       "url": "https://ameblo.jp/angerme-new/entry-12985443447.html",
       "date": "2026-11-23",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "ツインテール",
       "description": "",
@@ -1065,7 +2306,8 @@
       "title": "風林火山・極 公式リセール出品案内",
       "description": "公演終了済みの過去の案内。",
       "members": [],
-      "source": "過去記事・公式出典確認"
+      "source": "過去記事・公式出典確認",
+      "groups": []
     },
     {
       "id": "archive-9dbf06cdb11173ff82fd",
@@ -1077,7 +2319,8 @@
       "members": [
         "橋迫鈴"
       ],
-      "source": "過去記事・公式出典確認"
+      "source": "過去記事・公式出典確認",
+      "groups": []
     },
     {
       "id": "archive-f8d9754997fe7c7977d7",
@@ -1087,7 +2330,8 @@
       "title": "風林火山・極 公式リセール購入案内",
       "description": "申込期間は11月20日〜24日（終了）。",
       "members": [],
-      "source": "過去記事・公式出典確認"
+      "source": "過去記事・公式出典確認",
+      "groups": []
     },
     {
       "id": "archive-3a36cc99bb9846150725",
@@ -1099,7 +2343,8 @@
       "members": [
         "川名凜"
       ],
-      "source": "過去記事・公式出典確認"
+      "source": "過去記事・公式出典確認",
+      "groups": []
     },
     {
       "id": "archive-0df93d88daee4322de72",
@@ -1112,12 +2357,16 @@
         "伊勢鈴蘭",
         "川名凜"
       ],
-      "source": "過去記事・公式出典確認"
+      "source": "過去記事・公式出典確認",
+      "groups": []
     },
     {
       "id": "archive-70bde461d75f369e2c81",
       "url": "https://ameblo.jp/angerme-new/entry-12984799189.html",
       "date": "2026-11-17",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "読書の話題",
       "description": "",
@@ -1143,6 +2392,9 @@
       "id": "archive-db05fa1b0079c40dc1bb",
       "url": "https://ameblo.jp/angerme-new/entry-12984610033.html",
       "date": "2026-11-15",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "公演の振り返り",
       "description": "",
@@ -1159,6 +2411,9 @@
       "id": "archive-e7222df2cded03b275f9",
       "url": "https://ameblo.jp/angerme-new/entry-12984514368.html",
       "date": "2026-11-14",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "翌日の公演に向けて",
       "description": "",
@@ -1175,6 +2430,9 @@
       "id": "pub-03ee3b365208a181397b",
       "url": "https://ameblo.jp/angerme-new/entry-12984333906.html",
       "date": "2026-11-12",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "新メンバー加入",
       "description": "",
@@ -1200,6 +2458,9 @@
       "id": "pub-5ed7019b0ee18138c7ad",
       "url": "https://ameblo.jp/angerme-new/entry-12984332520.html",
       "date": "2026-11-12",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "新メンバー加入",
       "description": "",
@@ -1216,6 +2477,9 @@
       "id": "pub-e66fb1bb4c6e83227b87",
       "url": "https://ameblo.jp/angerme-new/entry-12984330201.html",
       "date": "2026-11-12",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "新メンバー加入",
       "description": "",
@@ -1236,7 +2500,8 @@
       "category": "グッズ",
       "members": [],
       "description": "FCグッズ公開告知の公開情報。詳細は出典へ。",
-      "source": "FCグッズ公開告知"
+      "source": "FCグッズ公開告知",
+      "groups": []
     },
     {
       "id": "goods-bd",
@@ -1246,7 +2511,8 @@
       "category": "グッズ",
       "description": "12月2日発売。店舗別の先着特典。",
       "source": "公式発表（手動確認）",
-      "members": []
+      "members": [],
+      "groups": []
     },
     {
       "id": "pub-a120d3f76618c0d4cfac",
@@ -1258,7 +2524,10 @@
         "伊勢鈴蘭"
       ],
       "description": "FCグッズ公開告知の公開情報。詳細は出典へ。",
-      "source": "FCグッズ公開告知"
+      "source": "FCグッズ公開告知",
+      "groups": [
+        "angerme"
+      ]
     },
     {
       "id": "pub-847997489d437b608b84",
@@ -1268,7 +2537,8 @@
       "category": "グッズ",
       "members": [],
       "description": "FCグッズ公開告知の公開情報。詳細は出典へ。",
-      "source": "FCグッズ公開告知"
+      "source": "FCグッズ公開告知",
+      "groups": []
     },
     {
       "id": "pub-d88dab72d685213f7855",
@@ -1278,7 +2548,10 @@
       "category": "グッズ",
       "members": [],
       "description": "FCグッズ公開告知の公開情報。詳細は出典へ。",
-      "source": "FCグッズ公開告知"
+      "source": "FCグッズ公開告知",
+      "groups": [
+        "angerme"
+      ]
     },
     {
       "id": "pub-488eeb57fe48adff3d69",
@@ -1290,7 +2563,10 @@
         "松本わかな"
       ],
       "description": "FCグッズ公開告知の公開情報。詳細は出典へ。",
-      "source": "FCグッズ公開告知"
+      "source": "FCグッズ公開告知",
+      "groups": [
+        "angerme"
+      ]
     },
     {
       "id": "goods-autumn",
@@ -1300,7 +2576,8 @@
       "category": "グッズ",
       "description": "公式グッズ案内。",
       "source": "公式発表（手動確認）",
-      "members": []
+      "members": [],
+      "groups": []
     },
     {
       "id": "pub-a053e437d109de1dba19",
@@ -1310,7 +2587,8 @@
       "category": "グッズ",
       "members": [],
       "description": "FCグッズ公開告知の公開情報。詳細は出典へ。",
-      "source": "FCグッズ公開告知"
+      "source": "FCグッズ公開告知",
+      "groups": []
     },
     {
       "id": "pub-478b69e2e61f4384686a",
@@ -1322,7 +2600,10 @@
         "下井谷幸穂"
       ],
       "description": "FCグッズ公開告知の公開情報。詳細は出典へ。",
-      "source": "FCグッズ公開告知"
+      "source": "FCグッズ公開告知",
+      "groups": [
+        "angerme"
+      ]
     },
     {
       "id": "pub-b4efc32fc76a2359e37a",
@@ -1332,7 +2613,8 @@
       "category": "グッズ",
       "members": [],
       "description": "FCグッズ公開告知の公開情報。詳細は出典へ。",
-      "source": "FCグッズ公開告知"
+      "source": "FCグッズ公開告知",
+      "groups": []
     },
     {
       "id": "pub-c3ebcd2d45e7baec81de",
@@ -1344,12 +2626,18 @@
         "平山遊季"
       ],
       "description": "FCグッズ公開告知の公開情報。詳細は出典へ。",
-      "source": "FCグッズ公開告知"
+      "source": "FCグッズ公開告知",
+      "groups": [
+        "angerme"
+      ]
     },
     {
       "id": "pub-0fa1490570e009a3cff0",
       "url": "https://ameblo.jp/angerme-new/entry-12970604427.html",
       "date": "2026-06-23",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "日本武道館公演",
       "description": "",
@@ -1375,6 +2663,9 @@
       "id": "pub-f57f2037c05e07c5551a",
       "url": "https://ameblo.jp/angerme-new/entry-12964686624.html",
       "date": "2026-04-30",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "メンバー5人でアイス万博へ",
       "description": "",
@@ -1395,6 +2686,9 @@
       "id": "pub-205a4029b7761e848ed5",
       "url": "https://ameblo.jp/angerme-new/entry-12964154352.html",
       "date": "2026-04-25",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "春ツアー群馬公演と福岡公演への期待",
       "description": "",
@@ -1411,6 +2705,9 @@
       "id": "pub-ecb917ca8b49126c8901",
       "url": "https://ameblo.jp/angerme-new/entry-12963535801.html",
       "date": "2026-04-19",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "春ツアー埼玉公演",
       "description": "",
@@ -1427,6 +2724,9 @@
       "id": "pub-54ff1c46a788520e7247",
       "url": "https://ameblo.jp/angerme-new/entry-12962502644.html",
       "date": "2026-04-09",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "プレバトで1位・特待生に",
       "description": "",
@@ -1452,6 +2752,9 @@
       "id": "pub-4656ba143db28006902b",
       "url": "https://ameblo.jp/angerme-new/entry-12952029021.html",
       "date": "2026-01-01",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "お正月",
       "description": "",
@@ -1478,6 +2781,9 @@
       "id": "pub-5aa0495126e43184bd2d",
       "url": "https://ameblo.jp/angerme-new/entry-12951901236.html",
       "date": "2025-12-31",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "年末の挨拶",
       "description": "",
@@ -1504,6 +2810,9 @@
       "id": "pub-4dd5aceb2033cf958a21",
       "url": "https://ameblo.jp/angerme-new/entry-12947573589.html",
       "date": "2025-11-21",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "海外映画と武道館公演のリハーサル",
       "description": "",
@@ -1529,6 +2838,9 @@
       "id": "pub-40e3b653b146f786fb90",
       "url": "https://ameblo.jp/angerme-new/entry-12933628395.html",
       "date": "2025-09-26",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "MotoGPステージ欠席と秋ツアーのお知らせ",
       "description": "",
@@ -1554,6 +2866,9 @@
       "id": "pub-11eff2cd75b8d5f94259",
       "url": "https://ameblo.jp/angerme-new/entry-12931785171.html",
       "date": "2025-09-20",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "遠征先の差し入れ・ずんだシェイク",
       "description": "",
@@ -1580,6 +2895,9 @@
       "id": "pub-2afae0b63ad3b09ed780",
       "url": "https://ameblo.jp/angerme-new/entry-12929138950.html",
       "date": "2025-09-10",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "北海道の話題",
       "description": "",
@@ -1606,6 +2924,9 @@
       "id": "pub-0ad1378124623ae903e1",
       "url": "https://ameblo.jp/angerme-new/entry-12928640703.html",
       "date": "2025-09-08",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "寝落ちの話題",
       "description": "",
@@ -1627,6 +2948,9 @@
       "id": "pub-14969d6d9ea736f5ae3d",
       "url": "https://ameblo.jp/angerme-new/entry-12927114948.html",
       "date": "2025-09-02",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "黄色のもっちもの",
       "description": "",
@@ -1652,6 +2976,9 @@
       "id": "pub-3569a030e22c8d85e58f",
       "url": "https://ameblo.jp/angerme-new/entry-12926868379.html",
       "date": "2025-09-01",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "初ブログ・自己紹介",
       "description": "",
@@ -1674,6 +3001,9 @@
       "id": "pub-1dcd796f9d0c538be13e",
       "url": "https://ameblo.jp/angerme-new/entry-12923503517.html",
       "date": "2025-08-16",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "長野桃羽の加入",
       "description": "",
@@ -1691,6 +3021,9 @@
       "id": "pub-c59381a2fa92504ec551",
       "url": "https://ameblo.jp/angerme-new/entry-12923502308.html",
       "date": "2025-08-16",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "長野桃羽の加入",
       "description": "",
@@ -1708,6 +3041,9 @@
       "id": "pub-7efa87bd8e0fd5a18786",
       "url": "https://ameblo.jp/angerme-new/entry-12923501974.html",
       "date": "2025-08-16",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "長野桃羽の加入",
       "description": "",
@@ -1725,6 +3061,9 @@
       "id": "pub-2ec13859e96f57c734ba",
       "url": "https://ameblo.jp/angerme-new/entry-12923501215.html",
       "date": "2025-08-16",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "新メンバー加入",
       "description": "",
@@ -1742,6 +3081,9 @@
       "id": "pub-5794d65aeb5734aba7f6",
       "url": "https://ameblo.jp/angerme-new/entry-12923501015.html",
       "date": "2025-08-16",
+      "groups": [
+        "angerme"
+      ],
       "category": "ブログ",
       "title": "長野桃羽の加入",
       "description": "",
@@ -1760,7 +3102,7 @@
   "drafts": {
     "2026-12-20": "☀️アンジュルム＆桃羽NEWS｜12/20(日)\n\n公開ソース自動集計（前日〜当日）\n\n【ブログ｜12-19】\n川名凜｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12987955698.html\n\n【ブログ｜12-19】\n伊勢鈴蘭｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12987955023.html\n\n【ブログ｜12-19】\n後藤花｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12987949380.html\n\n【ブログ｜12-19】\n松本わかな｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12987947016.html\n\n未連携：X／締切日時の抽出。名前・愛称による分類は出演確認ではありません。 取得要確認：公式ブログ、YouTube、Instagram、TikTok、ブログ過去記事\n\n#アンジュルム #ANGERME #長野桃羽"
   },
-  "checked_at": "2026-12-20T08:59:21+09:00",
+  "checked_at": "2026-12-20T09:09:28+09:00",
   "sources": {
     "公式サイト掲載ブログ": {
       "state": "ok",
@@ -1784,6 +3126,54 @@
     "YouTube": {
       "state": "error"
     },
+    "モーニング娘。'26公式ニュース掲載ブログ": {
+      "state": "ok",
+      "count": 10
+    },
+    "モーニング娘。'26公式ニュース": {
+      "state": "ok",
+      "count": 7
+    },
+    "Juice=Juice公式ニュース掲載ブログ": {
+      "state": "ok",
+      "count": 10
+    },
+    "Juice=Juice公式ニュース": {
+      "state": "ok",
+      "count": 3
+    },
+    "つばきファクトリー公式ニュース掲載ブログ": {
+      "state": "ok",
+      "count": 10
+    },
+    "つばきファクトリー公式ニュース": {
+      "state": "ok",
+      "count": 2
+    },
+    "BEYOOOOONDS公式ニュース掲載ブログ": {
+      "state": "ok",
+      "count": 10
+    },
+    "BEYOOOOONDS公式ニュース": {
+      "state": "ok",
+      "count": 2
+    },
+    "OCHA NORMA公式ニュース掲載ブログ": {
+      "state": "ok",
+      "count": 10
+    },
+    "OCHA NORMA公式ニュース": {
+      "state": "ok",
+      "count": 4
+    },
+    "ロージークロニクル公式ニュース掲載ブログ": {
+      "state": "ok",
+      "count": 10
+    },
+    "ロージークロニクル公式ニュース": {
+      "state": "ok",
+      "count": 4
+    },
     "Instagram": {
       "state": "not_configured"
     },
@@ -1794,7 +3184,7 @@
       "state": "not_configured"
     }
   },
-  "last_success_at": "2026-12-20T08:59:21+09:00",
+  "last_success_at": "2026-12-20T09:09:28+09:00",
   "archive_coverage": {
     "state": "paused",
     "detail": "過去記事の自動取得停止中・手動確認で補完",
@@ -1950,7 +3340,7 @@
         "processed": 0,
         "review": 0,
         "list_complete": false,
-        "indexed": 46,
+        "indexed": 106,
         "lucky": 6
       }
     },

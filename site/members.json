@@ -8,7 +8,8 @@
       "れらぴ",
       "れらたん",
       "鈴蘭さん"
-    ]
+    ],
+    "group": "angerme"
   },
   {
     "name": "為永幸音",
@@ -17,7 +18,8 @@
     "aliases": [
       "為永さん",
       "しおんぬ"
-    ]
+    ],
+    "group": "angerme"
   },
   {
     "name": "橋迫鈴",
@@ -27,7 +29,8 @@
       "橋迫さん",
       "鈴ちゃん",
       "りんちゃん"
-    ]
+    ],
+    "group": "angerme"
   },
   {
     "name": "川名凜",
@@ -38,7 +41,8 @@
       "川名凛",
       "ケロンヌ",
       "ケロちゃん"
-    ]
+    ],
+    "group": "angerme"
   },
   {
     "name": "松本わかな",
@@ -48,7 +52,8 @@
       "松本さん",
       "わかにゃ",
       "わかなちゃん"
-    ]
+    ],
+    "group": "angerme"
   },
   {
     "name": "平山遊季",
@@ -58,7 +63,8 @@
       "平山さん",
       "ぺいぺい",
       "遊季ちゃん"
-    ]
+    ],
+    "group": "angerme"
   },
   {
     "name": "下井谷幸穂",
@@ -68,7 +74,8 @@
       "下井谷さん",
       "ゆっぴょん",
       "幸穂ちゃん"
-    ]
+    ],
+    "group": "angerme"
   },
   {
     "name": "後藤花",
@@ -79,7 +86,8 @@
       "はなちゃん",
       "ごっちん",
       "ごはな"
-    ]
+    ],
+    "group": "angerme"
   },
   {
     "name": "長野桃羽",
@@ -91,7 +99,8 @@
       "桃羽さん",
       "もっち",
       "もち山もちこ"
-    ]
+    ],
+    "group": "angerme"
   },
   {
     "name": "吉田光里",
@@ -100,7 +109,8 @@
     "aliases": [
       "吉田さん",
       "光里ちゃん"
-    ]
+    ],
+    "group": "angerme"
   },
   {
     "name": "坂本葵花",
@@ -109,6 +119,479 @@
     "aliases": [
       "坂本さん",
       "葵花ちゃん"
-    ]
+    ],
+    "group": "angerme"
+  },
+  {
+    "name": "野中美希",
+    "color": "パープル",
+    "hex": "#ad8bdc",
+    "aliases": [],
+    "group": "morningmusume",
+    "status": "active"
+  },
+  {
+    "name": "岡村ほまれ",
+    "color": "デイジー",
+    "hex": "#f7c64c",
+    "aliases": [],
+    "group": "morningmusume",
+    "status": "active"
+  },
+  {
+    "name": "山﨑愛生",
+    "color": "ブルー",
+    "hex": "#799cf4",
+    "aliases": [],
+    "group": "morningmusume",
+    "status": "active"
+  },
+  {
+    "name": "櫻井梨央",
+    "color": "ミルクティー",
+    "hex": "#e3c9a9",
+    "aliases": [],
+    "group": "morningmusume",
+    "status": "active"
+  },
+  {
+    "name": "井上春華",
+    "color": "ミントグリーン",
+    "hex": "#8dddc5",
+    "aliases": [],
+    "group": "morningmusume",
+    "status": "active"
+  },
+  {
+    "name": "弓桁朱琴",
+    "color": "ピュアレッド",
+    "hex": "#f27d80",
+    "aliases": [],
+    "group": "morningmusume",
+    "status": "active"
+  },
+  {
+    "name": "杉原明紗",
+    "color": "ライトブルー",
+    "hex": "#a1d6f6",
+    "aliases": [],
+    "group": "morningmusume",
+    "status": "active"
+  },
+  {
+    "name": "安田美結",
+    "color": "グリーン",
+    "hex": "#72c890",
+    "aliases": [],
+    "group": "morningmusume",
+    "status": "active"
+  },
+  {
+    "name": "鈴木もあ",
+    "color": "ホットピンク",
+    "hex": "#f28ab9",
+    "aliases": [],
+    "group": "morningmusume",
+    "status": "active"
+  },
+  {
+    "name": "石川華望",
+    "color": "オレンジ",
+    "hex": "#f6a45d",
+    "aliases": [],
+    "group": "morningmusume",
+    "status": "active"
+  },
+  {
+    "name": "段原瑠々",
+    "color": "オレンジ",
+    "hex": "#f6a45d",
+    "aliases": [],
+    "group": "juicejuice",
+    "status": "active"
+  },
+  {
+    "name": "井上玲音",
+    "color": "ホワイト",
+    "hex": "#ffffff",
+    "aliases": [],
+    "group": "juicejuice",
+    "status": "active"
+  },
+  {
+    "name": "工藤由愛",
+    "color": "ピンク",
+    "hex": "#f6afcf",
+    "aliases": [],
+    "group": "juicejuice",
+    "status": "active"
+  },
+  {
+    "name": "松永里愛",
+    "color": "ロイヤルブルー",
+    "hex": "#6588d9",
+    "aliases": [],
+    "group": "juicejuice",
+    "status": "active"
+  },
+  {
+    "name": "有澤一華",
+    "color": "ライトブルー",
+    "hex": "#a1d6f6",
+    "aliases": [],
+    "group": "juicejuice",
+    "status": "active"
+  },
+  {
+    "name": "入江里咲",
+    "color": "ライトパープル",
+    "hex": "#d7b9f3",
+    "aliases": [],
+    "group": "juicejuice",
+    "status": "active"
+  },
+  {
+    "name": "江端妃咲",
+    "color": "デイジー",
+    "hex": "#f7c64c",
+    "aliases": [],
+    "group": "juicejuice",
+    "status": "active"
+  },
+  {
+    "name": "石山咲良",
+    "color": "パープル",
+    "hex": "#ad8bdc",
+    "aliases": [],
+    "group": "juicejuice",
+    "status": "active"
+  },
+  {
+    "name": "遠藤彩加里",
+    "color": "ミントグリーン",
+    "hex": "#8dddc5",
+    "aliases": [],
+    "group": "juicejuice",
+    "status": "active"
+  },
+  {
+    "name": "川嶋美楓",
+    "color": "ピュアレッド",
+    "hex": "#f27d80",
+    "aliases": [],
+    "group": "juicejuice",
+    "status": "active"
+  },
+  {
+    "name": "林仁愛",
+    "color": "ブライトグリーン",
+    "hex": "#99d95d",
+    "aliases": [],
+    "group": "juicejuice",
+    "status": "active"
+  },
+  {
+    "name": "谷本安美",
+    "color": "ライトパープル",
+    "hex": "#d7b9f3",
+    "aliases": [],
+    "group": "tsubakifactory",
+    "status": "active"
+  },
+  {
+    "name": "小野瑞歩",
+    "color": "エメラルドグリーン",
+    "hex": "#54cbb1",
+    "aliases": [],
+    "group": "tsubakifactory",
+    "status": "active"
+  },
+  {
+    "name": "小野田紗栞",
+    "color": "ピーチ",
+    "hex": "#f6b29b",
+    "aliases": [],
+    "group": "tsubakifactory",
+    "status": "active"
+  },
+  {
+    "name": "河西結心",
+    "color": "パープル",
+    "hex": "#ad8bdc",
+    "aliases": [],
+    "group": "tsubakifactory",
+    "status": "active"
+  },
+  {
+    "name": "福田真琳",
+    "color": "ロイヤルブルー",
+    "hex": "#6588d9",
+    "aliases": [],
+    "group": "tsubakifactory",
+    "status": "active"
+  },
+  {
+    "name": "豫風瑠乃",
+    "color": "マスタード",
+    "hex": "#d9b54d",
+    "aliases": [],
+    "group": "tsubakifactory",
+    "status": "active"
+  },
+  {
+    "name": "石井泉羽",
+    "color": "ホワイト",
+    "hex": "#ffffff",
+    "aliases": [],
+    "group": "tsubakifactory",
+    "status": "active"
+  },
+  {
+    "name": "村田結生",
+    "color": "ライトピンク",
+    "hex": "#fbd0de",
+    "aliases": [],
+    "group": "tsubakifactory",
+    "status": "active"
+  },
+  {
+    "name": "土居楓奏",
+    "color": "ブライトグリーン",
+    "hex": "#99d95d",
+    "aliases": [],
+    "group": "tsubakifactory",
+    "status": "active"
+  },
+  {
+    "name": "西村乙輝",
+    "color": "イエロー",
+    "hex": "#f9dc59",
+    "aliases": [],
+    "group": "tsubakifactory",
+    "status": "active"
+  },
+  {
+    "name": "西田汐里",
+    "color": "ホットピンク",
+    "hex": "#f28ab9",
+    "aliases": [],
+    "group": "beyooooonds",
+    "status": "active"
+  },
+  {
+    "name": "江口紗耶",
+    "color": "デイジー",
+    "hex": "#f7c64c",
+    "aliases": [],
+    "group": "beyooooonds",
+    "status": "active"
+  },
+  {
+    "name": "大坪茉乃",
+    "color": "ライトグリーン",
+    "hex": "#c1e57f",
+    "aliases": [],
+    "group": "beyooooonds",
+    "status": "active"
+  },
+  {
+    "name": "杉山結菜",
+    "color": "レッド",
+    "hex": "#e66b74",
+    "aliases": [],
+    "group": "beyooooonds",
+    "status": "active"
+  },
+  {
+    "name": "前田こころ",
+    "color": "シーブルー",
+    "hex": "#80d5e6",
+    "aliases": [],
+    "group": "beyooooonds",
+    "status": "active"
+  },
+  {
+    "name": "岡村美波",
+    "color": "ピンク",
+    "hex": "#f6afcf",
+    "aliases": [],
+    "group": "beyooooonds",
+    "status": "active"
+  },
+  {
+    "name": "清野桃々姫",
+    "color": "オレンジ",
+    "hex": "#f6a45d",
+    "aliases": [],
+    "group": "beyooooonds",
+    "status": "active"
+  },
+  {
+    "name": "小島はな",
+    "color": "ホワイト",
+    "hex": "#ffffff",
+    "aliases": [],
+    "group": "beyooooonds",
+    "status": "active"
+  },
+  {
+    "name": "平井美葉",
+    "color": "パープル",
+    "hex": "#ad8bdc",
+    "aliases": [],
+    "group": "beyooooonds",
+    "status": "active"
+  },
+  {
+    "name": "小林萌花",
+    "color": "グリーン",
+    "hex": "#72c890",
+    "aliases": [],
+    "group": "beyooooonds",
+    "status": "active"
+  },
+  {
+    "name": "里吉うたの",
+    "color": "ミディアムブルー",
+    "hex": "#76a0db",
+    "aliases": [],
+    "group": "beyooooonds",
+    "status": "active"
+  },
+  {
+    "name": "斉藤円香",
+    "color": "シーブルー",
+    "hex": "#80d5e6",
+    "aliases": [],
+    "group": "ochanorma",
+    "status": "active"
+  },
+  {
+    "name": "広本瑠璃",
+    "color": "イエロー",
+    "hex": "#f9dc59",
+    "aliases": [],
+    "group": "ochanorma",
+    "status": "active"
+  },
+  {
+    "name": "米村姫良々",
+    "color": "イタリアンレッド",
+    "hex": "#e46765",
+    "aliases": [],
+    "group": "ochanorma",
+    "status": "active"
+  },
+  {
+    "name": "窪田七海",
+    "color": "ピンク",
+    "hex": "#f6afcf",
+    "aliases": [],
+    "group": "ochanorma",
+    "status": "active"
+  },
+  {
+    "name": "中山夏月姫",
+    "color": "ホワイト",
+    "hex": "#ffffff",
+    "aliases": [],
+    "group": "ochanorma",
+    "status": "active"
+  },
+  {
+    "name": "西﨑美空",
+    "color": "パープル",
+    "hex": "#ad8bdc",
+    "aliases": [],
+    "group": "ochanorma",
+    "status": "active"
+  },
+  {
+    "name": "北原もも",
+    "color": "ライトグリーン",
+    "hex": "#c1e57f",
+    "aliases": [],
+    "group": "ochanorma",
+    "status": "active"
+  },
+  {
+    "name": "筒井澪心",
+    "color": "ロイヤルブルー",
+    "hex": "#6588d9",
+    "aliases": [],
+    "group": "ochanorma",
+    "status": "active"
+  },
+  {
+    "name": "橋田歩果",
+    "color": "ホワイト",
+    "hex": "#ffffff",
+    "aliases": [],
+    "group": "rosychronicle",
+    "status": "active"
+  },
+  {
+    "name": "吉田姫杷",
+    "color": "ピュアレッド",
+    "hex": "#f27d80",
+    "aliases": [],
+    "group": "rosychronicle",
+    "status": "active"
+  },
+  {
+    "name": "小野田華凜",
+    "color": "ピンク",
+    "hex": "#f6afcf",
+    "aliases": [],
+    "group": "rosychronicle",
+    "status": "active"
+  },
+  {
+    "name": "村越彩菜",
+    "color": "ライトパープル",
+    "hex": "#d7b9f3",
+    "aliases": [],
+    "group": "rosychronicle",
+    "status": "active"
+  },
+  {
+    "name": "植村葉純",
+    "color": "オレンジ",
+    "hex": "#f6a45d",
+    "aliases": [],
+    "group": "rosychronicle",
+    "status": "active"
+  },
+  {
+    "name": "松原ユリヤ",
+    "color": "ライトブルー",
+    "hex": "#a1d6f6",
+    "aliases": [],
+    "group": "rosychronicle",
+    "status": "active"
+  },
+  {
+    "name": "島川波菜",
+    "color": "ブライトグリーン",
+    "hex": "#99d95d",
+    "aliases": [],
+    "group": "rosychronicle",
+    "status": "active"
+  },
+  {
+    "name": "上村麗菜",
+    "color": "イエロー",
+    "hex": "#f9dc59",
+    "aliases": [],
+    "group": "rosychronicle",
+    "status": "active"
+  },
+  {
+    "name": "相馬優芽",
+    "color": "ブルー",
+    "hex": "#799cf4",
+    "aliases": [],
+    "group": "rosychronicle",
+    "status": "active"
   }
 ]
