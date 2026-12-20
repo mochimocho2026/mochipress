@@ -1,6 +1,98 @@
 {
   "news": [
     {
+      "id": "pub-e1945e92949dec19bda5",
+      "url": "https://ameblo.jp/tsubaki-factory/entry-12988033908.html",
+      "date": "2026-12-20",
+      "groups": [
+        "tsubakifactory"
+      ],
+      "category": "ブログ",
+      "title": "がんばるのー！",
+      "description": "",
+      "members": [
+        "河西結心"
+      ],
+      "source": "公式ブログ索引",
+      "topic": "がんばるのー！",
+      "topic_source": "source_title",
+      "author": "河西結心",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-c144c9b35b5b8a215a00",
+      "url": "https://ameblo.jp/tsubaki-factory-new/entry-12988033912.html",
+      "date": "2026-12-20",
+      "groups": [
+        "tsubakifactory"
+      ],
+      "category": "ブログ",
+      "title": "いろんな人おめでとうどうも西村乙輝です",
+      "description": "",
+      "members": [],
+      "source": "公式ブログ索引",
+      "topic": "いろんな人おめでとうどうも西村乙輝です",
+      "topic_source": "source_title",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-27512abc4a7d202dc5ba",
+      "url": "https://ameblo.jp/ocha-norma/entry-12988024761.html",
+      "date": "2026-12-20",
+      "groups": [
+        "ochanorma"
+      ],
+      "category": "ブログ",
+      "title": "さむすんぎ",
+      "description": "",
+      "members": [
+        "西﨑美空"
+      ],
+      "source": "公式ブログ索引",
+      "topic": "さむすんぎ",
+      "topic_source": "source_title",
+      "author": "西﨑美空",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-3bbd35ce5135a31749f1",
+      "url": "https://ameblo.jp/morningmusume16ki/entry-12988040287.html",
+      "date": "2026-12-20",
+      "groups": [
+        "morningmusume"
+      ],
+      "category": "ブログ",
+      "title": "めいさのはっぴーばーすでー！",
+      "description": "",
+      "members": [
+        "石川華望"
+      ],
+      "source": "公式ブログ索引",
+      "topic": "めいさのはっぴーばーすでー！",
+      "topic_source": "source_title",
+      "author": "石川華望",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-70bffe8cd7ee72f47e9d",
+      "url": "https://ameblo.jp/morningmusume16ki/entry-12988033813.html",
+      "date": "2026-12-20",
+      "groups": [
+        "morningmusume"
+      ],
+      "category": "ブログ",
+      "title": "15さい♪",
+      "description": "",
+      "members": [
+        "杉原明紗"
+      ],
+      "source": "公式ブログ索引",
+      "topic": "15さい♪",
+      "topic_source": "source_title",
+      "author": "杉原明紗",
+      "lucky_items": []
+    },
+    {
       "id": "pub-bbd409e658c66ef89878",
       "url": "https://ameblo.jp/morningmusume16ki/entry-12987973042.html",
       "date": "2026-12-20",
@@ -3600,7 +3692,7 @@
   "drafts": {
     "2026-12-20": "☀️アンジュルム＆桃羽NEWS｜12/20(日)\n\n公開ソース自動集計（前日〜当日）\n\n【ブログ｜12-19】\n川名凜｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12987955698.html\n\n【ブログ｜12-19】\n伊勢鈴蘭｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12987955023.html\n\n【ブログ｜12-19】\n後藤花｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12987949380.html\n\n【ブログ｜12-19】\n松本わかな｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12987947016.html\n\n未連携：X／締切日時の抽出。名前・愛称による分類は出演確認ではありません。 取得要確認：公式ブログ、YouTube、研修生リハーサル日記、Instagram、TikTok、ブログ過去記事\n\n#アンジュルム #ANGERME #長野桃羽"
   },
-  "checked_at": "2026-12-20T18:14:34+09:00",
+  "checked_at": "2026-12-20T21:06:48+09:00",
   "sources": {
     "公式サイト掲載ブログ": {
       "state": "ok",
@@ -3704,7 +3796,7 @@
       "state": "not_configured"
     }
   },
-  "last_success_at": "2026-12-20T18:14:34+09:00",
+  "last_success_at": "2026-12-20T21:06:48+09:00",
   "archive_coverage": {
     "state": "paused",
     "detail": "過去記事の自動取得停止中・手動確認で補完",
@@ -3860,7 +3952,7 @@
         "processed": 0,
         "review": 0,
         "list_complete": false,
-        "indexed": 123,
+        "indexed": 128,
         "lucky": 6
       }
     },
