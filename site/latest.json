@@ -1,6 +1,57 @@
 {
   "news": [
     {
+      "id": "pub-c6c300ab450ce134af11",
+      "title": "「Hello! Project 研修生発表会 2026 12月 ～光星～」配信決定！",
+      "url": "https://www.upfc.jp/helloproject/news_detail.php?@uid=2qXzr2MJtwy41r3z",
+      "date": "2026-12-21",
+      "category": "FC・チケット",
+      "members": [],
+      "description": "研修生FC公開情報の公開情報。詳細は出典へ。",
+      "source": "研修生FC公開情報",
+      "groups": [
+        "helloprokenshusei"
+      ]
+    },
+    {
+      "id": "pub-8ed5c4cfc323bda14cb4",
+      "url": "https://ameblo.jp/juicejuice-official/entry-12988128537.html",
+      "date": "2026-12-21",
+      "groups": [
+        "juicejuice"
+      ],
+      "category": "ブログ",
+      "title": "このあと！",
+      "description": "",
+      "members": [
+        "入江里咲"
+      ],
+      "source": "公式ブログ索引",
+      "topic": "このあと！",
+      "topic_source": "source_title",
+      "author": "入江里咲",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-be20c1c17d47738c9600",
+      "url": "https://ameblo.jp/angerme-new/entry-12988123554.html",
+      "date": "2026-12-21",
+      "groups": [
+        "angerme"
+      ],
+      "category": "ブログ",
+      "title": "寒い",
+      "description": "",
+      "members": [
+        "橋迫鈴"
+      ],
+      "source": "公式ブログ索引",
+      "topic": "寒い",
+      "topic_source": "source_title",
+      "author": "橋迫鈴",
+      "lucky_items": []
+    },
+    {
       "id": "pub-2d7c2285bf218df69ab1",
       "url": "https://ameblo.jp/tsubaki-factory/entry-12988054639.html",
       "date": "2026-12-20",
@@ -4656,9 +4707,9 @@
     }
   ],
   "drafts": {
-    "2026-12-21": "☀️アンジュルム＆桃羽NEWS｜12/21(月)\n\n公開ソース自動集計（前日〜当日）\n\n【ブログ｜12-20】\n川名凜｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988056513.html\n\n【ブログ｜12-20】\n伊勢鈴蘭｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988054773.html\n\n【ブログ｜12-20】\n平山遊季｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988052850.html\n\n【ブログ｜12-20】\n松本わかな｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988049606.html\n\n【ブログ｜12-20】\n後藤花｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988046213.html\n\n未連携：X／締切日時の抽出。名前・愛称による分類は出演確認ではありません。 取得要確認：公式ブログ、YouTube、研修生リハーサル日記、Instagram、TikTok、ブログ過去記事\n\n#アンジュルム #ANGERME #長野桃羽"
+    "2026-12-21": "☀️アンジュルム＆桃羽NEWS｜12/21(月)\n\n公開ソース自動集計（前日〜当日）\n\n【ブログ｜12-21】\n橋迫鈴｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988123554.html\n\n【ブログ｜12-20】\n川名凜｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988056513.html\n\n【ブログ｜12-20】\n伊勢鈴蘭｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988054773.html\n\n【ブログ｜12-20】\n平山遊季｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988052850.html\n\n【ブログ｜12-20】\n松本わかな｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988049606.html\n\n【ブログ｜12-20】\n後藤花｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988046213.html\n\n未連携：X／締切日時の抽出。名前・愛称による分類は出演確認ではありません。 取得要確認：公式ブログ、YouTube、研修生リハーサル日記、Instagram、TikTok、ブログ過去記事\n\n#アンジュルム #ANGERME #長野桃羽"
   },
-  "checked_at": "2026-12-21T15:35:33+09:00",
+  "checked_at": "2026-12-21T18:36:13+09:00",
   "sources": {
     "公式サイト掲載ブログ": {
       "state": "ok",
@@ -4690,7 +4741,7 @@
     },
     "モーニング娘。'26公式ニュース": {
       "state": "ok",
-      "count": 7
+      "count": 6
     },
     "Juice=Juice公式ニュース掲載ブログ": {
       "state": "ok",
@@ -4735,7 +4786,7 @@
     },
     "ロージークロニクル公式ニュース": {
       "state": "ok",
-      "count": 4
+      "count": 3
     },
     "研修生公式公演一覧": {
       "state": "ok",
@@ -4762,7 +4813,7 @@
       "state": "not_configured"
     }
   },
-  "last_success_at": "2026-12-21T15:35:33+09:00",
+  "last_success_at": "2026-12-21T18:36:13+09:00",
   "archive_coverage": {
     "state": "paused",
     "detail": "過去記事の自動取得停止中・手動確認で補完",
@@ -4918,7 +4969,7 @@
         "processed": 0,
         "review": 0,
         "list_complete": false,
-        "indexed": 179,
+        "indexed": 181,
         "lucky": 6
       }
     },
