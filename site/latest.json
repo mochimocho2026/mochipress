@@ -1,6 +1,98 @@
 {
   "news": [
     {
+      "id": "pub-25dadba5530c7273d116",
+      "url": "https://ameblo.jp/ocha-norma/entry-12988231020.html",
+      "date": "2026-12-22",
+      "groups": [
+        "ochanorma"
+      ],
+      "category": "ブログ",
+      "title": "✏️ヘアアレ動画、過去一の出来です！✏️",
+      "description": "",
+      "members": [
+        "中山夏月姫"
+      ],
+      "source": "公式ブログ索引",
+      "topic": "✏️ヘアアレ動画、過去一の出来です！✏️",
+      "topic_source": "source_title",
+      "author": "中山夏月姫",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-c2754ee1d2ee4600a4c7",
+      "url": "https://ameblo.jp/morningmusume16ki/entry-12988235381.html",
+      "date": "2026-12-22",
+      "groups": [
+        "morningmusume"
+      ],
+      "category": "ブログ",
+      "title": "クッキー楽しみ",
+      "description": "",
+      "members": [
+        "石川華望"
+      ],
+      "source": "公式ブログ索引",
+      "topic": "クッキー楽しみ",
+      "topic_source": "source_title",
+      "author": "石川華望",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-54d8eaf6c1344f9d11e1",
+      "url": "https://ameblo.jp/morningmusume15ki/entry-12988236151.html",
+      "date": "2026-12-22",
+      "groups": [
+        "morningmusume"
+      ],
+      "category": "ブログ",
+      "title": "京都楽しかった！",
+      "description": "",
+      "members": [
+        "岡村ほまれ"
+      ],
+      "source": "公式ブログ索引",
+      "topic": "京都楽しかった！",
+      "topic_source": "source_title",
+      "author": "岡村ほまれ",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-7499e46e2d1bb726d9a8",
+      "url": "https://ameblo.jp/mm-12ki/entry-12988134335.html",
+      "date": "2026-12-22",
+      "groups": [
+        "morningmusume"
+      ],
+      "category": "ブログ",
+      "title": "2026事件簿 スマホ含む全ガジェット初期化の巻",
+      "description": "",
+      "members": [],
+      "source": "公式ブログ索引",
+      "topic": "2026事件簿 スマホ含む全ガジェット初期化の巻",
+      "topic_source": "source_title",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-a2dd8f7142d593216266",
+      "url": "https://ameblo.jp/beyooooonds/entry-12988229723.html",
+      "date": "2026-12-22",
+      "groups": [
+        "beyooooonds"
+      ],
+      "category": "ブログ",
+      "title": "岩のように。",
+      "description": "",
+      "members": [
+        "平井美葉"
+      ],
+      "source": "公式ブログ索引",
+      "topic": "岩のように。",
+      "topic_source": "source_title",
+      "author": "平井美葉",
+      "lucky_items": []
+    },
+    {
       "id": "pub-05874a7c6d578c0e0f3b",
       "url": "https://ameblo.jp/angerme-new/entry-12988228212.html",
       "date": "2026-12-22",
@@ -5637,7 +5729,7 @@
   "drafts": {
     "2026-12-22": "☀️アンジュルム＆桃羽NEWS｜12/22(火)\n\n公開ソース自動集計（前日〜当日）\n\n【ブログ｜12-22】\n後藤花｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988228212.html\n\n【ブログ｜12-21】\n長野桃羽｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988156750.html\n\n【ブログ｜12-21】\n伊勢鈴蘭｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988153561.html\n\n【ブログ｜12-21】\n川名凜｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988153385.html\n\n【ブログ｜12-21】\n松本わかな｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988148793.html\n\n【ブログ｜12-21】\n平山遊季｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988145834.html\n\n【ブログ｜12-21】\n橋迫鈴｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988123554.html\n\n未連携：X／締切日時の抽出。名前・愛称による分類は出演確認ではありません。 取得要確認：公式ブログ、YouTube、研修生リハーサル日記、Instagram、TikTok、ブログ過去記事\n\n#アンジュルム #ANGERME #長野桃羽"
   },
-  "checked_at": "2026-12-22T19:21:58+09:00",
+  "checked_at": "2026-12-22T21:20:36+09:00",
   "sources": {
     "公式サイト掲載ブログ": {
       "state": "ok",
@@ -5744,7 +5836,7 @@
       "state": "not_configured"
     }
   },
-  "last_success_at": "2026-12-22T19:21:58+09:00",
+  "last_success_at": "2026-12-22T21:20:36+09:00",
   "archive_coverage": {
     "state": "paused",
     "detail": "過去記事の自動取得停止中・手動確認で補完",
@@ -5900,7 +5992,7 @@
         "processed": 0,
         "review": 0,
         "list_complete": false,
-        "indexed": 230,
+        "indexed": 235,
         "lucky": 6
       }
     },
