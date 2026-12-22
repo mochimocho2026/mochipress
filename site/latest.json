@@ -1,6 +1,25 @@
 {
   "news": [
     {
+      "id": "pub-05874a7c6d578c0e0f3b",
+      "url": "https://ameblo.jp/angerme-new/entry-12988228212.html",
+      "date": "2026-12-22",
+      "groups": [
+        "angerme"
+      ],
+      "category": "ブログ",
+      "title": "寒いね",
+      "description": "",
+      "members": [
+        "後藤花"
+      ],
+      "source": "公式ブログ索引",
+      "topic": "寒いね",
+      "topic_source": "source_title",
+      "author": "後藤花",
+      "lucky_items": []
+    },
+    {
       "id": "pub-c6c300ab450ce134af11",
       "title": "「Hello! Project 研修生発表会 2026 12月 ～光星～」配信決定！",
       "url": "https://www.upfc.jp/helloproject/news_detail.php?@uid=2qXzr2MJtwy41r3z",
@@ -5616,9 +5635,9 @@
     }
   ],
   "drafts": {
-    "2026-12-22": "☀️アンジュルム＆桃羽NEWS｜12/22(火)\n\n公開ソース自動集計（前日〜当日）\n\n【ブログ｜12-21】\n長野桃羽｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988156750.html\n\n【ブログ｜12-21】\n伊勢鈴蘭｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988153561.html\n\n【ブログ｜12-21】\n川名凜｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988153385.html\n\n【ブログ｜12-21】\n松本わかな｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988148793.html\n\n【ブログ｜12-21】\n平山遊季｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988145834.html\n\n【ブログ｜12-21】\n橋迫鈴｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988123554.html\n\n未連携：X／締切日時の抽出。名前・愛称による分類は出演確認ではありません。 取得要確認：公式ブログ、YouTube、研修生リハーサル日記、Instagram、TikTok、ブログ過去記事\n\n#アンジュルム #ANGERME #長野桃羽"
+    "2026-12-22": "☀️アンジュルム＆桃羽NEWS｜12/22(火)\n\n公開ソース自動集計（前日〜当日）\n\n【ブログ｜12-22】\n後藤花｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988228212.html\n\n【ブログ｜12-21】\n長野桃羽｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988156750.html\n\n【ブログ｜12-21】\n伊勢鈴蘭｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988153561.html\n\n【ブログ｜12-21】\n川名凜｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988153385.html\n\n【ブログ｜12-21】\n松本わかな｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988148793.html\n\n【ブログ｜12-21】\n平山遊季｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988145834.html\n\n【ブログ｜12-21】\n橋迫鈴｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988123554.html\n\n未連携：X／締切日時の抽出。名前・愛称による分類は出演確認ではありません。 取得要確認：公式ブログ、YouTube、研修生リハーサル日記、Instagram、TikTok、ブログ過去記事\n\n#アンジュルム #ANGERME #長野桃羽"
   },
-  "checked_at": "2026-12-22T19:08:30+09:00",
+  "checked_at": "2026-12-22T19:21:58+09:00",
   "sources": {
     "公式サイト掲載ブログ": {
       "state": "ok",
@@ -5638,10 +5657,12 @@
       "count": 18
     },
     "公式ブログ": {
-      "state": "error"
+      "state": "skipped",
+      "reason": "取得ルールを確認できません・403"
     },
     "YouTube": {
-      "state": "error"
+      "state": "skipped",
+      "reason": "対象URLの自動取得不可"
     },
     "モーニング娘。'26公式ニュース掲載ブログ": {
       "state": "ok",
@@ -5710,7 +5731,8 @@
       "count": 2
     },
     "研修生リハーサル日記": {
-      "state": "error"
+      "state": "skipped",
+      "reason": "取得ルールが見つかりません・404"
     },
     "Instagram": {
       "state": "not_configured"
@@ -5722,7 +5744,7 @@
       "state": "not_configured"
     }
   },
-  "last_success_at": "2026-12-22T19:08:30+09:00",
+  "last_success_at": "2026-12-22T19:21:58+09:00",
   "archive_coverage": {
     "state": "paused",
     "detail": "過去記事の自動取得停止中・手動確認で補完",
@@ -5878,7 +5900,7 @@
         "processed": 0,
         "review": 0,
         "list_complete": false,
-        "indexed": 229,
+        "indexed": 230,
         "lucky": 6
       }
     },
