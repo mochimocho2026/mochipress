@@ -32,7 +32,8 @@
       "end": "2027-02-02",
       "artist": "Juice=Juice",
       "url": "https://helloproject.com/juicejuice/event/5c60b63582760eaf6ad72c8ff16f39467c0982324fff535b76118085d4287f06/",
-      "seen": "2026-12-23"
+      "seen": "2026-12-23",
+      "checked": "2026-12-23"
     },
     {
       "title": "Juice=Juice『第59回 NHK福祉大相撲』出演決定！ Juice=Juice",
@@ -65,7 +66,8 @@
       "end": "2027-02-17",
       "artist": "つばきファクトリー",
       "url": "https://helloproject.com/tsubakifactory/event/9e7621dd4d7fee1ed578a1aaabddd23eb2c9bf35631dbc305722fc1af861dd9c/",
-      "seen": "2026-12-23"
+      "seen": "2026-12-23",
+      "checked": "2026-12-23"
     },
     {
       "title": "つばきファクトリー BAND LIVE 2027 SPRING「Blaze Up」 つばきファクトリー",
@@ -99,7 +101,8 @@
       "end": "2027-01-11",
       "artist": "BEYOOOOONDS",
       "url": "https://helloproject.com/beyooooonds/event/069a5ee813b618cd97118749c5bb075b37473af75b0a4fcbd091807b0ac93fee/",
-      "seen": "2026-12-23"
+      "seen": "2026-12-23",
+      "checked": "2026-12-23"
     },
     {
       "title": "billboard classics BEYOOOOOPHONIC Ⅳ BEYOOOOONDS",
@@ -123,7 +126,8 @@
       "end": "2027-01-06",
       "artist": "OCHA NORMA",
       "url": "https://helloproject.com/ochanorma/event/1021fd971a30baf5ddc3a93e91c976a12f1005846d9ed020c41d44e8c5df9092/",
-      "seen": "2026-12-23"
+      "seen": "2026-12-23",
+      "checked": "2026-12-23"
     },
     {
       "title": "OCHA NORMA「SPARK 2026 年末SPECIAL」出演！ OCHA NORMA",
@@ -140,7 +144,8 @@
       "end": "2027-01-07",
       "artist": "ロージークロニクル",
       "url": "https://helloproject.com/rosychronicle/event/603fccb379bf2c215982dbd34c52a9b9364a1347514f761b46992b2b05eda5ae/",
-      "seen": "2026-12-23"
+      "seen": "2026-12-23",
+      "checked": "2026-12-23"
     },
     {
       "title": "ロージークロニクル「GiRLS POWER LiVE supported by STARIGHT」出演！ ロージークロニクル",
@@ -148,7 +153,8 @@
       "end": "2027-01-19",
       "artist": "ロージークロニクル",
       "url": "https://helloproject.com/rosychronicle/event/3bbfd0efacf488518d0e07ac7e129a2722b008f3034a4eae72ad1c44b1748b3f/",
-      "seen": "2026-12-23"
+      "seen": "2026-12-23",
+      "checked": "2026-12-23"
     }
   ],
   "news": [
@@ -6869,7 +6875,7 @@
   "drafts": {
     "2026-12-23": "☀️アンジュルム＆桃羽NEWS｜12/23(水)\n\n公開ソース自動集計（前日〜当日）\n\n【ブログ｜12-22】\n川名凜｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988246555.html\n\n【ブログ｜12-22】\n為永幸音｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988245769.html\n\n【ブログ｜12-22】\n伊勢鈴蘭｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988244594.html\n\n【ブログ｜12-22】\n長野桃羽｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988242205.html\n\n【ブログ｜12-22】\n松本わかな｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988241540.html\n\n【ブログ｜12-22】\n平山遊季｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988240483.html\n\n【ブログ｜12-22】\n後藤花｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988228212.html\n\n未連携：X／締切日時の抽出。名前・愛称による分類は出演確認ではありません。 取得要確認：公式ブログ、YouTube、研修生リハーサル日記、Instagram、TikTok、ブログ過去記事\n\n#アンジュルム #ANGERME #長野桃羽"
   },
-  "checked_at": "2026-12-23T01:05:09+09:00",
+  "checked_at": "2026-12-23T03:19:38+09:00",
   "sources": {
     "公式サイト掲載ブログ": {
       "state": "ok",
@@ -6976,7 +6982,7 @@
       "state": "not_configured"
     }
   },
-  "last_success_at": "2026-12-23T01:05:09+09:00",
+  "last_success_at": "2026-12-23T03:19:38+09:00",
   "archive_coverage": {
     "state": "paused",
     "detail": "過去記事の自動取得停止中・手動確認で補完",
