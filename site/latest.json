@@ -165,6 +165,21 @@
   ],
   "news": [
     {
+      "id": "pub-3cc64132c6be0bf8feb2",
+      "title": "NEW つばきファクトリー 小野瑞歩の卒業に関するお知らせ つばきファクトリー",
+      "url": "https://helloproject.com/tsubakifactory/news/21450/",
+      "date": "2026-12-23",
+      "category": "グループ",
+      "members": [
+        "小野瑞歩"
+      ],
+      "description": "つばきファクトリー公式ニュースの公開情報。詳細は出典へ。",
+      "source": "つばきファクトリー公式ニュース",
+      "groups": [
+        "tsubakifactory"
+      ]
+    },
+    {
       "id": "pub-a7e5f17211848e53ee88",
       "title": "NEW オンラインストア「e-LineUP!」プレオープンのお知らせ HELLO! PROJECT",
       "url": "https://helloproject.com/angerme/news/21448/",
@@ -175,6 +190,212 @@
       "source": "ハロプロ研修生公式ニュース",
       "groups": [],
       "common": true
+    },
+    {
+      "id": "pub-569bd627273b002e387c",
+      "url": "https://ameblo.jp/rosychronicle/entry-12988272925.html",
+      "date": "2026-12-23",
+      "groups": [
+        "rosychronicle"
+      ],
+      "category": "ブログ",
+      "title": "バーイベグッズ公開",
+      "description": "",
+      "members": [
+        "松原ユリヤ"
+      ],
+      "source": "公式ブログ索引",
+      "topic": "バーイベグッズ公開",
+      "topic_source": "source_title",
+      "author": "松原ユリヤ",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-0e848e2b08230db719be",
+      "url": "https://ameblo.jp/ocha-norma/entry-12988317749.html",
+      "date": "2026-12-23",
+      "groups": [
+        "ochanorma"
+      ],
+      "category": "ブログ",
+      "title": "リハ！！",
+      "description": "",
+      "members": [
+        "広本瑠璃"
+      ],
+      "source": "公式ブログ索引",
+      "topic": "リハ！！",
+      "topic_source": "source_title",
+      "author": "広本瑠璃",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-fbf96ab19b62f2000894",
+      "url": "https://ameblo.jp/ocha-norma/entry-12988297348.html",
+      "date": "2026-12-23",
+      "groups": [
+        "ochanorma"
+      ],
+      "category": "ブログ",
+      "title": "りはぁ！",
+      "description": "",
+      "members": [
+        "西﨑美空"
+      ],
+      "source": "公式ブログ索引",
+      "topic": "りはぁ！",
+      "topic_source": "source_title",
+      "author": "西﨑美空",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-fc62f2ae96670ecbb7b1",
+      "url": "https://ameblo.jp/morningmusume16ki/entry-12988322424.html",
+      "date": "2026-12-23",
+      "groups": [
+        "morningmusume"
+      ],
+      "category": "ブログ",
+      "title": "夢みたいな1日。",
+      "description": "",
+      "members": [
+        "弓桁朱琴"
+      ],
+      "source": "公式ブログ索引",
+      "topic": "夢みたいな1日。",
+      "topic_source": "source_title",
+      "author": "弓桁朱琴",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-fee2cbd6788592a03970",
+      "url": "https://ameblo.jp/mm-12ki/entry-12988238870.html",
+      "date": "2026-12-23",
+      "groups": [
+        "morningmusume"
+      ],
+      "category": "ブログ",
+      "title": "#30BookChallenge と、自然発生的なエネルギーの連続",
+      "description": "",
+      "members": [],
+      "source": "公式ブログ索引",
+      "topic": "#30BookChallenge と、自然発生的なエネルギーの連続",
+      "topic_source": "source_title",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-2488d832870a2240ecda",
+      "url": "https://ameblo.jp/juicejuice-official/entry-12988327781.html",
+      "date": "2026-12-23",
+      "groups": [
+        "juicejuice"
+      ],
+      "category": "ブログ",
+      "title": "2458 ラブレター",
+      "description": "",
+      "members": [
+        "井上玲音"
+      ],
+      "source": "公式ブログ索引",
+      "topic": "2458 ラブレター",
+      "topic_source": "source_title",
+      "author": "井上玲音",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-03facec982c08ae734a4",
+      "url": "https://ameblo.jp/juicejuice-official/entry-12988325940.html",
+      "date": "2026-12-23",
+      "groups": [
+        "juicejuice"
+      ],
+      "category": "ブログ",
+      "title": "有澤さん！",
+      "description": "",
+      "members": [
+        "林仁愛"
+      ],
+      "source": "公式ブログ索引",
+      "topic": "有澤さん！",
+      "topic_source": "source_title",
+      "author": "林仁愛",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-9a27f6adfb80532abab9",
+      "url": "https://ameblo.jp/beyooooonds/entry-12988324542.html",
+      "date": "2026-12-23",
+      "groups": [
+        "beyooooonds"
+      ],
+      "category": "ブログ",
+      "title": "圧倒的。",
+      "description": "",
+      "members": [
+        "平井美葉"
+      ],
+      "source": "公式ブログ索引",
+      "topic": "圧倒的。",
+      "topic_source": "source_title",
+      "author": "平井美葉",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-d95ef56e95de8282eb14",
+      "url": "https://ameblo.jp/beyooooonds-rfro/entry-12988319844.html",
+      "date": "2026-12-23",
+      "groups": [
+        "beyooooonds"
+      ],
+      "category": "ブログ",
+      "title": "明日スーパームーンだって！ ʚ♡ɞ",
+      "description": "",
+      "members": [
+        "前田こころ"
+      ],
+      "source": "公式ブログ索引",
+      "topic": "明日スーパームーンだって！ ʚ♡ɞ",
+      "topic_source": "source_title",
+      "author": "前田こころ",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-d8e8c1675a1de7635593",
+      "url": "https://ameblo.jp/beyooooonds-blog/entry-12988327811.html",
+      "date": "2026-12-23",
+      "groups": [
+        "beyooooonds"
+      ],
+      "category": "ブログ",
+      "title": "最近の給食中！！",
+      "description": "",
+      "members": [
+        "杉山結菜"
+      ],
+      "source": "公式ブログ索引",
+      "topic": "最近の給食中！！",
+      "topic_source": "source_title",
+      "author": "杉山結菜",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-d5948c97620b2a926bc2",
+      "url": "https://ameblo.jp/beyooooonds-blog/entry-12988320211.html",
+      "date": "2026-12-23",
+      "groups": [
+        "beyooooonds"
+      ],
+      "category": "ブログ",
+      "title": "｢びよっち｣に命名",
+      "description": "",
+      "members": [
+        "大坪茉乃"
+      ],
+      "source": "公式ブログ索引",
+      "topic": "｢びよっち｣に命名",
+      "topic_source": "source_title",
+      "author": "大坪茉乃",
+      "lucky_items": []
     },
     {
       "id": "pub-e8f384a57d8d3355ac14",
@@ -6893,7 +7114,7 @@
   "drafts": {
     "2026-12-23": "☀️アンジュルム＆桃羽NEWS｜12/23(水)\n\n公開ソース自動集計（前日〜当日）\n\n【グループ｜12-23】\nNEW オンラインストア「e-LineUP!」プレオープンのお知らせ HELLO! PROJECT\n🔗https://helloproject.com/angerme/news/21448/\n\n【ブログ｜12-22】\n川名凜｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988246555.html\n\n【ブログ｜12-22】\n為永幸音｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988245769.html\n\n【ブログ｜12-22】\n伊勢鈴蘭｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988244594.html\n\n【ブログ｜12-22】\n長野桃羽｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988242205.html\n\n【ブログ｜12-22】\n松本わかな｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988241540.html\n\n【ブログ｜12-22】\n平山遊季｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988240483.html\n\n【ブログ｜12-22】\n後藤花｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988228212.html\n\n未連携：X／締切日時の抽出。名前・愛称による分類は出演確認ではありません。 取得要確認：公式ブログ、YouTube、研修生リハーサル日記、Instagram、TikTok、ブログ過去記事\n\n#アンジュルム #ANGERME #長野桃羽"
   },
-  "checked_at": "2026-12-23T18:28:38+09:00",
+  "checked_at": "2026-12-23T21:20:15+09:00",
   "sources": {
     "公式サイト掲載ブログ": {
       "state": "ok",
@@ -6945,7 +7166,7 @@
     },
     "つばきファクトリー公式ニュース": {
       "state": "ok",
-      "count": 3
+      "count": 6
     },
     "BEYOOOOONDS公式ニュース掲載ブログ": {
       "state": "ok",
@@ -7000,7 +7221,7 @@
       "state": "not_configured"
     }
   },
-  "last_success_at": "2026-12-23T18:28:38+09:00",
+  "last_success_at": "2026-12-23T21:20:15+09:00",
   "archive_coverage": {
     "state": "paused",
     "detail": "過去記事の自動取得停止中・手動確認で補完",
@@ -7156,7 +7377,7 @@
         "processed": 0,
         "review": 0,
         "list_complete": false,
-        "indexed": 287,
+        "indexed": 298,
         "lucky": 6
       }
     },
