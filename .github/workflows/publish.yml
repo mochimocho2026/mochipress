@@ -1,145 +1,170 @@
-// もっちPRESS V16.0 ｜ Cloudflare Workers 貼り付け用
-// Bindings で D1 を DB に設定。初回アクセス時に必要な表を作成。
-const ORIGIN = "https://mochimocho2026.github.io";
-const ENABLE_FRIENDS = true; // ハロ友掲載 ON
-const members=[["野中美希", "モーニング娘。'26", "#ad8bdc"], ["岡村ほまれ", "モーニング娘。'26", "#f7c64c"], ["山﨑愛生", "モーニング娘。'26", "#799cf4"], ["櫻井梨央", "モーニング娘。'26", "#e3c9a9"], ["井上春華", "モーニング娘。'26", "#8dddc5"], ["弓桁朱琴", "モーニング娘。'26", "#f27d80"], ["杉原明紗", "モーニング娘。'26", "#a1d6f6"], ["安田美結", "モーニング娘。'26", "#72c890"], ["鈴木もあ", "モーニング娘。'26", "#f28ab9"], ["石川華望", "モーニング娘。'26", "#f6a45d"], ["伊勢鈴蘭", "アンジュルム", "#f6a45d"], ["為永幸音", "アンジュルム", "#f6afcf"], ["橋迫鈴", "アンジュルム", "#f27d80"], ["川名凜", "アンジュルム", "#72c890"], ["松本わかな", "アンジュルム", "#ffffff"], ["平山遊季", "アンジュルム", "#c1e57f"], ["下井谷幸穂", "アンジュルム", "#f28ab9"], ["後藤花", "アンジュルム", "#80d5e6"], ["長野桃羽", "アンジュルム", "#f9dc59"], ["吉田光里", "アンジュルム", "#8daaf6"], ["坂本葵花", "アンジュルム", "#c3a7ec"], ["段原瑠々", "Juice=Juice", "#f6a45d"], ["井上玲音", "Juice=Juice", "#ffffff"], ["工藤由愛", "Juice=Juice", "#f6afcf"], ["松永里愛", "Juice=Juice", "#6588d9"], ["有澤一華", "Juice=Juice", "#a1d6f6"], ["入江里咲", "Juice=Juice", "#d7b9f3"], ["江端妃咲", "Juice=Juice", "#f7c64c"], ["石山咲良", "Juice=Juice", "#ad8bdc"], ["遠藤彩加里", "Juice=Juice", "#8dddc5"], ["川嶋美楓", "Juice=Juice", "#f27d80"], ["林仁愛", "Juice=Juice", "#99d95d"], ["谷本安美", "つばきファクトリー", "#d7b9f3"], ["小野瑞歩", "つばきファクトリー", "#54cbb1"], ["小野田紗栞", "つばきファクトリー", "#f6b29b"], ["河西結心", "つばきファクトリー", "#ad8bdc"], ["福田真琳", "つばきファクトリー", "#6588d9"], ["豫風瑠乃", "つばきファクトリー", "#d9b54d"], ["石井泉羽", "つばきファクトリー", "#ffffff"], ["村田結生", "つばきファクトリー", "#fbd0de"], ["土居楓奏", "つばきファクトリー", "#99d95d"], ["西村乙輝", "つばきファクトリー", "#f9dc59"], ["西田汐里", "BEYOOOOONDS", "#f28ab9"], ["江口紗耶", "BEYOOOOONDS", "#f7c64c"], ["大坪茉乃", "BEYOOOOONDS", "#c1e57f"], ["杉山結菜", "BEYOOOOONDS", "#e66b74"], ["前田こころ", "BEYOOOOONDS", "#80d5e6"], ["岡村美波", "BEYOOOOONDS", "#f6afcf"], ["清野桃々姫", "BEYOOOOONDS", "#f6a45d"], ["小島はな", "BEYOOOOONDS", "#ffffff"], ["平井美葉", "BEYOOOOONDS", "#ad8bdc"], ["小林萌花", "BEYOOOOONDS", "#72c890"], ["里吉うたの", "BEYOOOOONDS", "#76a0db"], ["斉藤円香", "OCHA NORMA", "#80d5e6"], ["広本瑠璃", "OCHA NORMA", "#f9dc59"], ["米村姫良々", "OCHA NORMA", "#e46765"], ["窪田七海", "OCHA NORMA", "#f6afcf"], ["中山夏月姫", "OCHA NORMA", "#ffffff"], ["西﨑美空", "OCHA NORMA", "#ad8bdc"], ["北原もも", "OCHA NORMA", "#c1e57f"], ["筒井澪心", "OCHA NORMA", "#6588d9"], ["橋田歩果", "ロージークロニクル", "#ffffff"], ["吉田姫杷", "ロージークロニクル", "#f27d80"], ["小野田華凜", "ロージークロニクル", "#f6afcf"], ["村越彩菜", "ロージークロニクル", "#d7b9f3"], ["植村葉純", "ロージークロニクル", "#f6a45d"], ["松原ユリヤ", "ロージークロニクル", "#a1d6f6"], ["島川波菜", "ロージークロニクル", "#99d95d"], ["上村麗菜", "ロージークロニクル", "#f9dc59"], ["相馬優芽", "ロージークロニクル", "#799cf4"], ["服部琉愛", "ハロプロ研修生", "#c7c7c7"], ["青木優奈", "ハロプロ研修生", "#c7c7c7"], ["根本花凛", "ハロプロ研修生", "#c7c7c7"], ["宮﨑理帆", "ハロプロ研修生", "#c7c7c7"], ["大野愛莉", "ハロプロ研修生", "#c7c7c7"], ["樋口愛海", "ハロプロ研修生", "#c7c7c7"], ["染谷彩良", "ハロプロ研修生", "#c7c7c7"], ["鈴木琴美", "ハロプロ研修生", "#c7c7c7"], ["斎藤ゆり夏", "ハロプロ研修生", "#c7c7c7"], ["山本はな", "ハロプロ研修生", "#c7c7c7"], ["岸田桃果", "ハロプロ研修生", "#c7c7c7"], ["田村梛々", "ハロプロ研修生", "#c7c7c7"], ["長井莉依那", "ハロプロ研修生", "#c7c7c7"], ["坂田しおり", "ハロプロ研修生", "#c7c7c7"], ["佐藤絢音", "ハロプロ研修生", "#c7c7c7"], ["苅部咲良", "ハロプロ研修生", "#c7c7c7"], ["佐伯詩春", "ハロプロ研修生", "#c7c7c7"]], songs=["乙女の逆襲 ／ アンジュルム", "愛のため今日まで進化してきた人間 愛のためすべて退化してきた人間 ／ アンジュルム", "私を創るのは私 ／ アンジュルム", "Celebrate! Celebrate! ／ アンジュルム", "初恋、花冷え ／ アンジュルム", "おいないさ、伊勢 ／ アンジュルム", "帰りたくないな。 ／ アンジュルム", "うわさのナルシー ／ アンジュルム", "君だけじゃないさ…friends ／ アンジュルム", "右ななめ後ろから ／ アンジュルム", "ええか!? ／ アンジュルム", "○○ がんばらなくてもええねんで!! ／ アンジュルム", "ヤッタルチャン ／ アンジュルム", "私、ちょいとカワイイ裏番長 ／ アンジュルム", "汗かいてカルナバル ／ アンジュルム", "BaBaBa Burning Love！ ／ アンジュルム", "次々続々 ／ アンジュルム", "泣けないぜ・・・共感詐欺 ／ アンジュルム", "美々たる一撃 ／ アンジュルム", "Piece of Peace～しあわせのパズル～ ／ アンジュルム", "プリズンブレイカー ／ アンジュルム", "愛すべきべき Human Life ／ アンジュルム", "ドンデンガエシ ／ アンジュルム", "大器晩成 ／ アンジュルム", "RED LINE ／ アンジュルム", "赤いイヤホン ／ アンジュルム", "嗚呼、友情 ／ アンジュルム", "Forever Friend ／ アンジュルム", "Uraha=Lover ／ アンジュルム", "黄色い自転車とサンドウィッチ ／ アンジュルム", "自転車チリリン ／ アンジュルム", "私の心 ／ アンジュルム", "新・日本のすすめ！ ／ アンジュルム", "愛が愛のままでいられますように ／ アンジュルム", "夏将軍 ／ アンジュルム", "46億年LOVE ／ アンジュルム", "ドットビキニ ／ アンジュルム", "有頂天LOVE ／ アンジュルム", "人生、すなわちパンタ・レイ ／ アンジュルム", "マナーモード ／ アンジュルム", "愛されルート A or B？ ／ アンジュルム", "全然起き上がれないSUNDAY ／ アンジュルム", "限りあるMoment ／ アンジュルム", "出すぎた杭は打たれない ／ アンジュルム", "愛さえあればなんにもいらない ／ アンジュルム", "ミラー・ミラー ／ アンジュルム", "泳げないMermaid ／ アンジュルム", "カクゴして！ ／ アンジュルム", "上手く言えない ／ アンジュルム", "悠々閑々 gonna be alright!! ／ アンジュルム", "ハデにやっちゃいな！ ／ アンジュルム", "トラブルメーカー ／ アンジュルム", "アイノケダモノ ／ アンジュルム", "ライフ イズ ビューティフル！ ／ アンジュルム", "悔しいわ ／ アンジュルム", "THANK YOU, HELLO GOOD BYE ／ アンジュルム", "光のうた ／ アンジュルム", "愛されルート A or B? ／ アンジュルム", "臥薪嘗胆 ／ アンジュルム", "FAST PASS ／ アンジュルム", "明晩、ギャラクシー劇場で ／ アンジュルム", "ぶっ壊したい ／ アンジュルム", "寒いね。 ／ アンジュルム", "プリーズ ミニスカ ポストウーマン！ ／ アンジュルム", "Survive～生きてく為に夢を見んだ ／ アンジュルム", "限りある Moment ／ アンジュルム", "友よ ／ アンジュルム", "スキちゃん ／ アンジュルム", "セクシーキャットの演説 ／ モーニング娘。", "好きで×5 ／ モーニング娘。", "女と男のララバイゲーム ／ モーニング娘。", "ロマンスに目覚める妄想女子の歌 ／ モーニング娘。", "YesかNoか私か ／ モーニング娘。", "笑顔YESヌード ／ モーニング娘。", "I surrender 愛されど愛 ／ モーニング娘。", "好きな先輩 ／ モーニング娘。", "SONGS ／ モーニング娘。", "ペッパー警部 ／ モーニング娘。", "ファインエモーション！ ／ モーニング娘。", "悲しみトワイライト ／ モーニング娘。", "愛の園〜Touch My Heart!〜 ／ モーニング娘。おとめ組", "「恋人」 ／ モーニング娘。", "坊や ／ モーニング娘。", "リゾナント ブルー ／ モーニング娘。", "Help me!!(updated) ／ モーニング娘。", "愛の軍団 ／ モーニング娘。", "恋愛Destiny～本音を論じたい～ ／ モーニング娘。", "スカッとMy Heart ／ モーニング娘。", "インスピレーション！ ／ モーニング娘。", "ジェラシー ジェラシー(23 Ver.) ／ モーニング娘。", "青春Night(23 Ver.) ／ モーニング娘。", "すっごいFEVER！ ／ モーニング娘。", "The 摩天楼ショー ／ モーニング娘。", "光の彼方に ／ モーニング娘。", "負ける気しない 今夜の勝負 ／ モーニング娘。", "気になるその気の歌 ／ モーニング娘。", "わがまま 気のまま 愛のジョーク ／ モーニング娘。", "Lonely…But not Alone ／ モーニング娘。", "Be Alive ／ モーニング娘。", "すべては愛の力 ／ モーニング娘。", "Happy大作戦 ／ モーニング娘。", "ギラめきな！ ／ Juice=Juice", "甘えんな ／ Juice=Juice", "イニミニマニモ～恋のライバル宣言～ ／ Juice=Juice", "アレコレしたい！ ／ Juice=Juice", "POPPIN’ LOVE ／ Juice=Juice", "チクタク 私の旬 ／ Juice=Juice", "ポツリと ／ Juice=Juice", "微炭酸 ／ Juice=Juice", "初恋の亡霊 ／ Juice=Juice", "シンクロ。 ／ Juice=Juice", "SEXY SEXY ／ Juice=Juice", "全部賭けてGO!! ／ Juice=Juice", "四の五の言わず颯と別れてあげた ／ Juice=Juice", "プラスティック・ラブ ／ Juice=Juice", "ノクチルカ ／ Juice=Juice", "TOKYOグライダー ／ Juice=Juice", "BLOODY BULLET ／ Juice=Juice", "Borderline ／ Juice=Juice", "結論から言ってちょうだい ／ Juice=Juice", "KEEP ON 上昇志向!! ／ Juice=Juice", "あばれてっか?! ハヴァグッタイ ／ Juice=Juice", "ナイモノラブ ／ Juice=Juice", "CHOICE & CHANCE ／ Juice=Juice", "プライド・ブライト ／ Juice=Juice", "華麗なるリベンジャー ／ Juice=Juice", "Goal～明日はあっちだよ～ ／ Juice=Juice", "クラクラ☆クライマックス ／ Juice=Juice", "盛れ！ミ・アモーレ ／ Juice=Juice", "Do-Did-Done ／ BEYOOOOONDS", "ハイ！テンション ／ BEYOOOOONDS", "勝利のセンタク ／ BEYOOOOONDS", "自己☆SHOW☆TIME ／ BEYOOOOONDS", "恋する私は無重力 ／ BEYOOOOONDS", "都営大江戸線の六本木駅で抱きしめて ／ CHICA#TETSU", "笑止千万 ／ BEYOOOOONDS", "GIRL ZONE ／ 雨ノ森 川海", "That’s LIFE! ／ BEYOOOOONDS", "Get Back！ビニール傘の大冒険 ／ SeasoningS", "眼鏡の男の子 ／ BEYOOOOONDS", "Hey！ビヨンダ ／ BEYOOOOONDS", "虎視タンタ・ターン ／ BEYOOOOONDS", "涙のカスタネット ／ BEYOOOOONDS", "Go Waist ／ BEYOOOOONDS", "夢さえ描けない夜空には ／ BEYOOOOONDS", "ビタミンME ／ BEYOOOOONDS", "あゝ君に転生 ／ BEYOOOOONDS", "ポジティブプログラム ／ BEYOOOOONDS", "灰toダイヤモンド ／ BEYOOOOONDS", "アツイ！ ／ BEYOOOOONDS", "ニッポンノD・N・A！ ／ BEYOOOOONDS", "Power Flower ～今こそ一丸となれ～ ／ つばきファクトリー", "ハナモヨウ ／ つばきファクトリー", "アドレナリン・ダメ ／ つばきファクトリー", "今夜だけ浮かれたかった ／ つばきファクトリー", "愛＝運+縁+恩 ／ つばきファクトリー", "三回目のデート神話 ／ つばきファクトリー", "まっぴらだってば！ ／ つばきファクトリー", "純愛クラッシャー ／ つばきファクトリー", "低温火傷 ／ つばきファクトリー", "雪のプラネタリウム ／ つばきファクトリー", "ふわり、恋時計 ／ つばきファクトリー", "初恋サンライズ ／ つばきファクトリー", "妄想だけならフリーダム ／ つばきファクトリー", "鼓動 OK？ ／ つばきファクトリー", "うるわしのカメリア ／ つばきファクトリー", "FireWorks ／ つばきファクトリー", "君と僕の絆 ／ つばきファクトリー", "涙のヒロイン降板劇 ／ つばきファクトリー", "月夜のパ・ド・ドゥ ／ つばきファクトリー", "弱さじゃないよ、恋は ／ つばきファクトリー", "でも…いいよ ／ つばきファクトリー", "I Need You ～夜空の観覧車～ ／ つばきファクトリー", "断捨 ISM ／ つばきファクトリー", "マサユメ ／ つばきファクトリー", "大好きなのに、大好きだから ／ つばきファクトリー", "My Darling ～ Do you love me ?～ ／ つばきファクトリー", "足りないもの埋めてゆく旅 ／ つばきファクトリー", "ゼロからのうた ／ つばきファクトリー", "帰ろう レッツゴー！ ／ つばきファクトリー", "お祭りデビューだぜ！ ／ OCHA NORMA", "ヨリドリ ME DREAM ／ OCHA NORMA", "ウチらの地元は地球じゃん！ ／ OCHA NORMA", "学校では教えてくれないこと ／ OCHA NORMA", "ちょっと情緒不安定？…夏 ／ OCHA NORMA", "わかってるっつーの！ ／ OCHA NORMA", "ウットーシー！ ／ OCHA NORMA", "黙ってついてこい！ ／ OCHA NORMA", "イージーイージー ／ OCHA NORMA", "1/2 ／ OCHA NORMA", "Peek a Boo ／ OCHA NORMA", "ミステイク ／ OCHA NORMA", "デート前夜狂想曲 ／ OCHA NORMA", "素肌は熱帯夜 ／ OCHA NORMA", "Super Duper Sugar Power ／ OCHA NORMA", "Hello! 生まれた意味がきっとある ／ OCHA NORMA", "友達天体図 ／ OCHA NORMA", "女の愛想は武器じゃない ／ OCHA NORMA", "ちはやぶる ／ OCHA NORMA", "ラヴィ・ダヴィ ／ OCHA NORMA", "想定内！ ／ OCHA NORMA", "宇宙規模でダイスキ宣言！ ／ OCHA NORMA", "Good Luckの胸騒ぎ ／ OCHA NORMA", "恋のクラウチングスタート ／ OCHA NORMA", "今日を胸に飾って ／ OCHA NORMA", "シェケナーレ ／ OCHA NORMA", "8bit片想い ／ ロージークロニクル", "CHOちょこっとロッケンロール ／ ロージークロニクル", "ガオガオガオ ／ ロージークロニクル", "バラ色アンソロージー ／ ロージークロニクル", "Pi-Pi-Pit-a-pat! ／ ロージークロニクル", "バッターズボックスはどこ? ／ ロージークロニクル", "未来ハジマリ ／ ロージークロニクル", "ダイスキだけど付き合えない ／ ロージークロニクル", "女で地球は回ってる ／ ロージークロニクル", "なじられたって泣けない 愛されたって泣かない ／ ロージークロニクル", "ウブとズル ／ ロージークロニクル", "薔薇より美しい人生 ／ ロージークロニクル", "だって大凶じゃん☆ ／ ロージークロニクル", "へいらっしゃい！～ニッポンで会いましょう～ ／ ロージークロニクル", "夏のイナズマ ／ ロージークロニクル", "Misery～愛の天秤～ ／ ロージークロニクル", "記念日未満 ／ ロージークロニクル", "なんとかなるでしょ ／ ロージークロニクル", "春恋歌 ／ つばきファクトリー", "七分咲きのつづき ／ つばきファクトリー", "きみの登場 ／ ハロプロ研修生", "バブってらんない夢がある！ ／ ハロプロ研修生", "ライアーライナー ／ OCHA NORMA", "Good Boy Bad Girl ／ カントリー・ガールズ", "プラトニック・プラネット ／ Juice=Juice", "Rockの定義 ／ 田中れいな", "ワッチャ☆フューチャー ／ DECA!BEAT", "桜ナイトフィーバー ／ こぶしファクトリー", "てか HAPPYのHAPPY！ ／ モーニング娘。", "明るく良い子 ／ モーニング娘。", "ベイビースパイダー ／ つばきファクトリー", "断捨ISM ／ つばきファクトリー", "激辛LOVE ／ BEYOOOOONDS", "ガラクタDIAMOND ／ つばきファクトリー", "フレフレ・エブリデイ ／ BEYOOOOONDS", "ありがとビート ／ BEYOOOOONDS", "Go City Go ／ BEYOOOOONDS", "That’s LIFE！ ／ BEYOOOOONDS", "最KOO DE DANCE ／ BEYOOOOONDS", "ニッポンノD・N・A! ／ BEYOOOOONDS", "人生はSTEP！ ／ ℃-ute", "ムキダシで向き合って ／ モーニング娘。", "ミニモニ。テレフォン！リンリンリン ／ ミニモニ。", "魔女っ子メグちゃん ／ アンジュルム", "運命 CHACHACHACHA～N ／ OCHA NORMA", "有頂天LOVE ／ スマイレージ", "天まで登れ！ ／ ハロプロ研修生 feat. Juice=Juice", "彼女になりたいっ！！！ ／ ハロプロ研修生", "リアル☆リトル☆ガール ／ ハロプロ研修生", "青春Beatは16 ／ ハロプロ研修生", "色とりどり伸びよ！！ ／ ハロプロ研修生", "Misery ～愛の天秤～ ／ ロージークロニクル", "ハルウララ ／ こぶしファクトリー", "絶対解ける問題X=♡ ／ 松浦亜弥", "Give me 愛 ／ モーニング娘。", "Va-Va-Voom ／ Juice=Juice", "Happy birthday to Me！ ／ モーニング娘。", "やっちゃえ！GO！GO！ ／ ハロプロ研修生", "女の園 ／ ハロプロ研修生", "純情エビデンス ／ モーニング娘。", "浪漫～MY DEAR BOY～ ／ モーニング娘。", "ENDLESS SKY ／ モーニング娘。", "Wake-up Call～目覚めるとき～ ／ モーニング娘。", "What is LOVE? ／ モーニング娘。", "ラミンタッチオーネ(Lamentazione) ／ モーニング娘。", "君の代わりは居やしない ／ モーニング娘。", "泡沫サタデーナイト！ ／ モーニング娘。", "Go Girl 〜恋のヴィクトリー〜 ／ モーニング娘。", "あるべきキミであれ ／ ハロプロ研修生", "Crying ／ ハロプロ研修生", "好きよ、純情反抗期。 ／ スマイレージ", "好きすぎて バカみたい ／ DEF.DIVA", "This is 運命 ／ メロン記念日", "みかん ／ モーニング娘。", "ムカ好き！ ／ モーニング娘。", "好きって言ってよ ／ Juice=Juice", "イジワルしないで 抱きしめてよ ／ Juice=Juice", "「ひとりで生きられそう」って それってねえ、褒めているの？ ／ Juice=Juice", "ハッピーサマーウェディング ／ モーニング娘。", "ダントツで愛して ／ OCHA NORMA", "ニンミンフレンズ ／ ConChu!", "革命道中 – On The Way ／ アイナ・ジ・エンド", "最上級にかわいいの！ ／ 超ときめき♡宣伝部", "夢幻クライマックス ／ ℃-ute", "バラライカ ／ 久住小春", "Yeah! めっちゃホリディ ／ 松浦亜弥", "本気ボンバー!! ／ Berryz工房", "ロマンティック 浮かれモード ／ 藤本美貴", "Say! Hello! ／ ハロプロ研修生", "彼と一緒にお店がしたい！ ／ モーニング娘。", "恋愛レボリューション21 ／ モーニング娘。", "また、あなたに恋焦がれているんだ ／ ビリー・バンバン", "Pi-Pi-Pit-a-pat！ ／ ロージークロニクル", "自由な国だから ／ モーニング娘。", "会いにいこう ／ BEYOOOOONDS", "ハロー！ヒストリー ／ ハロプロ・オールスターズ", "鼓動OK？ ／ つばきファクトリー", "青春コレクション ／ モーニング娘。", "悪いヒト ／ ハロプロ研修生", "最KIYOU ／ モーニング娘。", "丸い太陽 -winter ver.- ／ 太陽とシスコムーン", "チョコレート魂 ／ 松浦亜弥", "ロマンスを語って ／ Berryz工房", "君は自転車 私は電車で帰宅 ／ ℃-ute", "-Winter Story- ／ Buono!", "悲しき雨降り ／ ℃-ute", "念には念 ／ こぶしファクトリー", "Ambitious!野心的でいいじゃん ／ モーニング娘。", "「ひとりで生きられそう」ってそれってねえ、褒めているの？ ／ Juice=Juice", "白いTOKYO ／ ZYX", "私のラミンタッチオーネ（Lamentazione） ／ モーニング娘。", "午後3時スクランブル ／ アンジュルム", "オトナになるって難しい!!! ／ スマイレージ", "トウキョウ・ブラー ／ Juice=Juice", "泡沫サタデーナイト! ／ モーニング娘。", "ボーイフレンド ／ 藤本美貴", "愛の弾丸 ／ Berryz工房", "寒いね。 ／ スマイレージ", "カタオモイ。 ／ Buono!", "かわいい彼 ／ メロン記念日", "FOREVER LOVE ／ ℃-ute", "一丁目ロック! ／ Berryz工房", "求めよ…運命の旅人算 ／ BEYOOOOONDS", "可能性のコンチェルト ／ つばきファクトリー", "銀色のテレパシー ／ Juice=Juice", "FUNKY FLUSHIN’ ／ Juice=Juice", "Fiesta! Fiesta! ／ Juice=Juice", "シークレットサマー ／ つばきファクトリー", "サマー・チャレンジャー ／ つばきファクトリー", "ハッピークラッカー ／ つばきファクトリー", "Survive〜生きてく為に夢を見んだ ／ アンジュルム", "ミニモニ。ひなまつり！ ／ ミニモニ。", "My Days for You ／ 真野恵里菜", "へいらっしゃい！〜ニッポンで会いましょう〜 ／ ロージークロニクル", "わかってるっつーの ／ OCHA NORMA", "Kiss! Kiss! Kiss! ／ Buono!", "なんちゃって恋愛 ／ モーニング娘。", "LOVE涙色 ／ 松浦亜弥", "ワタシ・プレミアム ／ GOODM!X PREMIUM", "香水 ／ メロン記念日", "お願い魅惑のターゲット ／ メロン記念日", "アンドロイドは夢を見るか？ ／ アンジュルム", "勇敢なダンス ／ モーニング娘。", "恋愛Destiny〜本音を論じたい〜 ／ モーニング娘。", "スキップ・スキップ・スキップ ／ つばきファクトリー", "地団駄ダンス ／ Juice=Juice", "Magic of Love ／ 太陽とシスコムーン", "Wonderful World ／ Juice=Juice", "I 無双 Strong! ／ アンジュルム", "泣けないぜ…共感詐欺 ／ アンジュルム", "都会っ子 純情 ／ ℃-ute", "ミステリーナイト！ ／ スマイレージ", "赤いフリージア ／ メロン記念日", "メロンティー ／ メロン記念日", "My Darling ～Do you love me?～ ／ つばきファクトリー", "旅立ちの春が来た ／ スマイレージ", "スキちゃん ／ スマイレージ", "お祭りデビューだぜ! ／ OCHA NORMA", "cha cha SING ／ Berryz工房", "G.O.A.T. ／ Juice=Juice", "GIRLS BE AMBITIOUS! ／ Juice=Juice", "わたし ／ 福田花音", "Be 元気<成せば成るっ！> ／ Berryz工房", "Crazy 完全な大人 ／ ℃-ute", "泣いちゃうかも ／ モーニング娘。", "シャボン玉 ／ モーニング娘。", "青春Night ／ モーニング娘。", "オチャノマ マホロバ イコイノバ ～昭和も令和もワッチャワチャ～ ／ OCHA NORMA", "恋愛奉行 ／ BEYOOOOONDS", "ファイティングポーズはダテじゃない! ／ Berryz工房", "チョット愚直に!猪突猛進 ／ こぶしファクトリー", "ガタメキラ ／ 太陽とシスコムーン", "大・人生 Never Been Better! ／ モーニング娘。", "SEXY BOY～そよ風に寄り添って～ ／ モーニング娘。", "ワクテカ Take a chance ／ モーニング娘。", "I WISH ／ モーニング娘。", "One・Two・Three ／ モーニング娘。", "ここにいるぜぇ！ ／ モーニング娘。", "Say Yeah! –もっとミラクルナイト– ／ モーニング娘。"];
-const regions=['非公開','北海道','東北','関東','中部','関西','中国','四国','九州・沖縄','海外'],groups=[...new Set(members.map(m=>m[1]))];
-function insights(me,rows,day){
- const count=(ids,limit=10)=>{let c=new Map;for(let i of ids)c.set(i,(c.get(i)||0)+1);return [...c].sort((a,b)=>b[1]-a[1]||a[0]-b[0]).slice(0,limit)};
- const same=rows.filter(x=>x.member===me.member),local=rows.filter(x=>x.area&&x.area===me.area);
- const friends=rows.filter(x=>x.tag!==me.tag).map(x=>{
- let hits=me.favs.filter(i=>x.favs.includes(i)),sameArea=!!me.area&&me.area===x.area;
- let score=(x.member===me.member?40:members[x.member][1]===members[me.member][1]?20:0)+Math.round(60*hits.length/Math.max(1,x.favs.length,me.favs.length));
- return {...x,hits,sameArea,score}
- }).sort((a,b)=>b.score-a.score||Number(b.sameArea)-Number(a.sameArea)||a.tag.localeCompare(b.tag)).slice(0,12);
- const selected=Array.from({length:Math.min(3,friends.length)},(_,i)=>friends[(day+i)%friends.length]).sort((a,b)=>b.score-a.score);
- const combo=rows.filter(x=>me.favs.length===3&&me.favs.every(i=>x.favs.includes(i))).length;
- const rank=r=>count(r.flatMap(x=>x.favs));
- const recent=rows.filter(x=>x.since>=day-6),prev=rows.filter(x=>x.since<day-6&&x.since>=day-13);
- const rise=rank(recent).map(([i,n])=>[i,n-prev.filter(x=>x.favs.includes(i)).length]).filter(x=>x[1]>0).sort((a,b)=>b[1]-a[1]);
- return {total:rows.length,selected,combo,same:same.length,local:local.length,oshi:count(rows.map(x=>x.member)),top:rank(rows),regional:rank(local),favorite:rank(same),other:count(rows.filter(x=>members[x.member][1]===members[me.member][1]&&x.other>=0).map(x=>x.other)),rise:prev.length?rise:[]}
-}
-async function friends(req,env,headers,d){
- const result=(data,status=200)=>Response.json(data,{headers,status})
- const text=await req.text();if(text.length>400)return result({},400);
- const {key,op,member,favs,area,other}=JSON.parse(text)
- if(typeof key!=='string'||!/^[0-9a-f]{64}$/.test(key))return result({},400)
- const hex=a=>Array.from(a,n=>n.toString(16).padStart(2,'0')).join('')
- const owner=hex(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(key))))
- const query=(q,...args)=>env.DB.prepare(q).bind(...args)
- if(op==='leave'){await query('DELETE FROM fans WHERE owner=?',owner).run();return result({removed:true})}
- const valid=(v,max)=>Number.isInteger(v)&&v>=0&&v<max;
- if(!['join','read'].includes(op)||!valid(member,members.length)||!valid(area,10)||!(other===-1||valid(other,groups.length)&&groups[other]!==members[member][1])||!Array.isArray(favs)||favs.length>3||!favs.every(i=>valid(i,songs.length))||new Set(favs).size!==favs.length)return result({},400)
- if(op==='join'){
- if(!favs.length)return result({},400)
- await query('INSERT INTO fans VALUES(?,?,?,?,?,?,?,?) ON CONFLICT(owner) DO UPDATE SET member=excluded.member,favs=excluded.favs,area=excluded.area,other=excluded.other,updated=excluded.updated,since=CASE WHEN fans.updated<=excluded.updated-30 THEN excluded.since ELSE fans.since END',owner,hex(crypto.getRandomValues(new Uint8Array(8))),member,JSON.stringify(favs),area,other,d,d).run()
- }
- const rows=(await query('SELECT tag,member,favs,area,other,since,owner=? AS mine FROM fans WHERE updated>? ORDER BY updated DESC,tag LIMIT 5000',owner,d-30).all()).results.map(x=>({...x,favs:JSON.parse(x.favs)}))
- const mine=rows.find(x=>x.mine),tag=mine?.tag||''
- return result({...insights({member,favs,area,tag},rows,d),tag,mine})
-}
-const day=()=>Math.floor((Date.now()+32400000)/86400000)
-const worker={
- async scheduled(event,env){if(env.FRIENDS==='on')await env.DB.prepare('DELETE FROM fans WHERE updated<=?').bind(day()-30).run();await env.DB.batch(['votes','totals'].map(t=>env.DB.prepare('DELETE FROM '+t+' WHERE day < ?').bind(day()-7)))},
- async fetch(req,env){
-  const origin=req.headers.get('Origin')
-  if(!origin||origin!==env.SITE_ORIGIN)return new Response(null,{status:403})
-  const headers={'Access-Control-Allow-Origin':origin,'Access-Control-Allow-Methods':'POST, OPTIONS','Access-Control-Allow-Headers':'Content-Type','Cache-Control':'no-store','Vary':'Origin'}
-  const fail=status=>new Response(null,{headers,status})
-  if(req.method==='OPTIONS')return fail(204)
-  if(new URL(req.url).pathname==='/calls'){
-   if(req.method!=='POST'||!req.headers.get('Content-Type')?.startsWith('application/json'))return fail(400);
-   try{return await callAPI(req,env.DB,headers)}catch(e){return fail(e instanceof SyntaxError||e instanceof TypeError?400:503)}
-  }
-  if(req.method!=='POST'||!req.headers.get('Content-Type')?.startsWith('application/json')||Number(req.headers.get('Content-Length'))>400)return fail(400)
-  try{
-   if(env.FRIENDS==='on'&&new URL(req.url).pathname==='/friends')return await friends(req,env,headers,day())
-   const body=await req.text();if(body.length>400)return fail(400)
-   const {id,day:d,type,value,visit}=JSON.parse(body)
-   if(typeof id!=='string'||!(/^[a-f0-9]{32}$/).test(id)||day()!==d||!['read','poll','song','light'].includes(type))return fail(400)
-   const statements=[]
-   if(visit===true&&type==='read'){
-    statements.push(env.DB.prepare("INSERT OR IGNORE INTO votes SELECT ?,'visit',?,0 WHERE NOT EXISTS(SELECT 1 FROM votes WHERE day=? AND kind='light' AND voter=?)").bind(d,id,d,id))
-   }
-   if(type==='light')statements.push(env.DB.prepare("INSERT OR IGNORE INTO votes SELECT ?,'changed',?,0 WHERE EXISTS(SELECT 1 FROM votes WHERE day=? AND kind='visit' AND voter=?)").bind(d,id,d,id))
-   if(type!=='read'){
-    if(!Number.isInteger(value)||value<0||value>={poll:2,light:12,song:385}[type])return fail(400)
-    statements.push(env.DB.prepare('INSERT OR IGNORE INTO votes VALUES(?,?,?,?)').bind(d,type,id,value))
-   }
-   statements.push(env.DB.prepare('SELECT kind,choice FROM votes WHERE day=? AND voter=?').bind(d,id))
-   statements.push(env.DB.prepare("SELECT kind,choice,SUM(n) AS n FROM totals WHERE day BETWEEN ? AND ? AND (kind='song' OR day=?) GROUP BY kind,choice").bind(d-(d+3)%7,d,d))
-   const data=await env.DB.batch(statements),mine={},counts={poll:{},light:{},song:{},yellow:0}
-   for(const r of data.at(-2).results)if(['poll','light','song'].includes(r.kind))mine[r.kind]=r.choice
-   for(const r of data.at(-1).results){
-    if(r.kind==='visit')counts.yellow+=r.n
-    else if(r.kind==='changed')counts.yellow-=r.n
-    else if(['poll','light','song'].includes(r.kind))counts[r.kind][r.choice]=r.n
-   }
-   return Response.json({mine,counts},{headers})
-  }catch(e){return fail(e instanceof SyntaxError?400:503)}
- }
-}
-
-const NS=388, NN=123;
-async function callAPI(req,db,h){
- const reply=(obj,status=200)=>Response.json(obj,{headers:h,status}),bad=()=>reply({},400);
- if(Number(req.headers.get('Content-Length'))>600)return bad();
- const raw=await req.text();if(raw.length>600)return bad();
- const {op,s,v,uid,id,n,before}=JSON.parse(raw);
- const run=(q,...x)=>db.prepare(q).bind(...x);
- const votes='(SELECT count(*) FROM votes16 WHERE rev=a.id)';
- const leaf='a.hidden=0 AND NOT EXISTS(SELECT 1 FROM scores16 b WHERE b.base=a.id)';
- const live=leaf+" AND a.notes!='null'";
- if(op==='index')return reply((await db.prepare('SELECT s,count(*) AS n,max('+votes+') AS votes FROM scores16 a WHERE '+live+' GROUP BY s').all()).results);
- const int=Number.isInteger;
- if(!int(s)||s<0||s>=NS)return bad();
- if(op==='videos')return reply((await run('SELECT v,count(*) AS n FROM scores16 a WHERE s=? AND '+live+' GROUP BY v ORDER BY max(id) DESC LIMIT 50',s).all()).results);
- if(typeof v!=='string'||!/^[-_a-zA-Z0-9]{11}$/.test(v))return bad();
- const match='a.s=? AND a.v=? AND ';
- if(op==='history'){
-  const bound=int(before)&&before>0?before:9007199254740991;
-  return reply((await run('SELECT a.id,a.base,a.stamp,a.notes,b.notes AS old,('+leaf+') AS current FROM scores16 a LEFT JOIN scores16 b ON b.id=a.base AND b.hidden=0 WHERE '+match+'a.id<? AND a.hidden=0 ORDER BY a.id DESC LIMIT 20',s,v,bound).all()).results)
- }
- if(op==='get')return reply((await run('SELECT a.id,a.notes,'+votes+' AS votes FROM scores16 a WHERE '+match+live+' ORDER BY a.id LIMIT 600',s,v).all()).results);
- if(id!==null&&(!int(id)||id<1))return bad();
- if(typeof uid!=='string'||!/^[a-f0-9]{32}$/.test(uid))return bad();
- if(op==='vote'){
-  if(!id)return bad();
-  const r=await run('INSERT OR IGNORE INTO votes16 SELECT id,? FROM scores16 a WHERE '+match+live+' AND id=? AND author<>?',uid,s,v,id,uid).run();
-  return reply({added:r.meta.changes>0})
- }
- if(op!=='post'||(!id&&n===null))return bad();
- if(n!==null){
-  if(!Array.isArray(n)||n.length!==3||!n.every(int))return bad();
-  const [t,k,l]=n;
-  if(t<0||t>216000||k<0||k>=NN+5||l<0||l>300||(k!==0&&l))return bad()
- }
- const now=Date.now(),str=JSON.stringify(n);
- const q='INSERT OR IGNORE INTO scores16(s,v,base,author,stamp,notes) SELECT ?,?,?,?,?,? WHERE (? IS NULL OR EXISTS(SELECT 1 FROM scores16 a WHERE '+match+leaf+' AND id=? AND notes<>?)) AND (?=1 OR (NOT EXISTS(SELECT 1 FROM scores16 a WHERE '+match+live+' AND notes=?) AND (SELECT count(*) FROM scores16 a WHERE '+match+live+')<600)) AND (SELECT count(*) FROM scores16 WHERE author=? AND stamp>?)<40 AND (SELECT count(*) FROM scores16 WHERE author=? AND stamp>?)<300';
- const r=await run(q,s,v,id,uid,now,str,id,s,v,id,str,+(n===null),s,v,str,s,v,uid,now-60000,uid,now-86400000).run();
- return r.meta.changes?reply({id:r.meta.last_row_id}):reply({},409)
-}
-
-const schema=["CREATE TABLE IF NOT EXISTS scores16 (id INTEGER PRIMARY KEY AUTOINCREMENT,s INTEGER NOT NULL,v TEXT NOT NULL,base INTEGER UNIQUE,author TEXT NOT NULL,stamp INTEGER NOT NULL,notes TEXT NOT NULL,hidden INTEGER NOT NULL DEFAULT 0)", "\nCREATE INDEX IF NOT EXISTS score_song16 ON scores16(s,v,id)", "\nCREATE INDEX IF NOT EXISTS score_author16 ON scores16(author,stamp)", "\nCREATE TABLE IF NOT EXISTS votes16 (rev INTEGER NOT NULL,voter TEXT NOT NULL,PRIMARY KEY(rev,voter))","CREATE TABLE IF NOT EXISTS votes (\n day INTEGER NOT NULL, kind TEXT NOT NULL, voter TEXT NOT NULL, choice INTEGER NOT NULL,\n PRIMARY KEY(day,kind,voter)\n) WITHOUT ROWID", "CREATE TABLE IF NOT EXISTS totals (\n day INTEGER NOT NULL, kind TEXT NOT NULL, choice INTEGER NOT NULL, n INTEGER NOT NULL,\n PRIMARY KEY(day,kind,choice)\n) WITHOUT ROWID", "CREATE TRIGGER IF NOT EXISTS count_vote AFTER INSERT ON votes BEGIN\n INSERT INTO totals(day,kind,choice,n) VALUES(NEW.day,NEW.kind,NEW.choice,1)\n ON CONFLICT(day,kind,choice) DO UPDATE SET n=n+1;\nEND", "CREATE TABLE IF NOT EXISTS fans(owner TEXT PRIMARY KEY,tag TEXT UNIQUE NOT NULL,member INTEGER,favs TEXT,area INTEGER,other INTEGER,since INTEGER,updated INTEGER)", "CREATE INDEX IF NOT EXISTS active_fans ON fans(updated)"];
-let ready;
-function init(db){
- if(!ready) ready=db.batch(schema.map(q=>db.prepare(q))).catch(e=>{ready=null;throw e})
- return ready
-}
-const config=env=>({DB:env.DB,SITE_ORIGIN:ORIGIN,FRIENDS:ENABLE_FRIENDS?'on':'off'})
-export default {
- async scheduled(event,env){
-  await init(env.DB)
-  await worker.scheduled(event,config(env))
-  if(!ENABLE_FRIENDS) await env.DB.prepare('DELETE FROM fans WHERE updated<=?').bind(day()-30).run()
- },
- async fetch(req,env){
-  const path=new URL(req.url).pathname
-  const message=(text,status=200)=>new Response(text,{status,headers:{'Content-Type':'text/plain; charset=utf-8','Cache-Control':'no-store'}})
-  if(!env.DB)return message('DB 未接続。Bindings で D1 の変数名を DB にしてください。',503)
-  if(path!=='/' && path!=='/calls' && (path!=='/friends'||!ENABLE_FRIENDS))return message('Not found',404)
-  try{await init(env.DB)}catch(e){console.error(e);return message('DB 初期化エラー。D1 の接続と Worker のログを確認してください。',503)}
-  if(req.method==='GET'&&path==='/')return message('もっちPRESS V16.0 ｜ DB 接続OK\n全体集計 ON\nハロ友掲載 '+(ENABLE_FRIENDS?'ON':'OFF'))
-  return worker.fetch(req,config(env))
- }
-}
+name: Update and publish Mocchi Press
+on:
+  workflow_dispatch:
+    inputs:
+      operation:
+        description: '操作（update=収集 / news=記事 / member=メンバー / restore=復元）'
+        type: choice
+        options: [update, news_edit, news_hide, news_restore, news_purge, blog_batch, member_edit, member_graduate, member_activate, restore]
+        default: update
+      target:
+        description: '対象（公式記事URL / メンバー氏名 / 復元コミットSHA）'
+        type: string
+      title:
+        description: '記事見出し / メンバー色名（変更する場合のみ）'
+        type: string
+      date:
+        description: '記事日付 / 誕生日（YYYY-MM-DD）'
+        type: string
+      kind:
+        description: 'カテゴリ（ブログ・グループ・FC・チケット・SNS・桃羽・グッズ・その他） / 色コード #RRGGBB'
+        type: string
+      details:
+        description: '記事の短い説明 / 愛称（カンマ区切り）'
+        type: string
+      extra:
+        description: '関連メンバー氏名（カンマ区切り） / member_edit時は所属グループID（任意）'
+        type: string
+      batch:
+        description: "blog_batch用：確認済みJSON配列（管理画面で作成）"
+        type: string
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish.yml', 'mocchi-press-v16.0.zip']
+  schedule:
+    - cron: '41 2,5,8,11,14,17,20,23 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: mocchi-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Expand V16.0, keep existing archive
+        run: |
+          set -eu
+          test -f mocchi-press-v16.0.zip
+          pkg=$(mktemp -d)
+          unzip -q mocchi-press-v16.0.zip -d "$pkg"
+          mkdir -p site scripts ops
+          cp -a "$pkg/scripts/." scripts/
+          cp "$pkg/requirements.txt" requirements.txt
+          for f in "$pkg"/site/* "$pkg"/site/.nojekyll; do
+            name=$(basename "$f")
+            if [ "$name" = latest.json ] || [ "$name" = members.json ]; then
+              [ -f "site/$name" ] && continue
+            fi
+            cp "$f" "site/$name"
+          done
+      - name: Configure optional daily vote endpoint
+        env:
+          ENABLE_FRIENDS: ${{ vars.MOCCHI_FRIENDS }}
+          DAILY_ENDPOINT: ${{ vars.MOCCHI_DAILY_API }}
+        run: |
+          python3 - <<'PY'
+          import os, re, pathlib
+          endpoint=os.environ.get('DAILY_ENDPOINT','').strip()
+          if endpoint:
+              if not re.fullmatch(r'https://[a-z0-9-]+[.][a-z0-9-]+[.]workers[.]dev/?',endpoint): raise ValueError('Invalid MOCCHI_DAILY_API')
+              calls=pathlib.Path('site/calls.html')
+              calls.write_text(calls.read_text().replace('data-api=""','data-api="'+endpoint.rstrip('/')+'/calls"'))
+              p=pathlib.Path('site/daily.html')
+              assert "api=''" in p.read_text()
+              p.write_text(p.read_text().replace("api=''", "api='"+endpoint+"'"))
+              if os.environ.get('ENABLE_FRIENDS')=='on':
+                  f=pathlib.Path('site/friends.js')
+                  f.write_text(f.read_text().replace("const endpoint=''", "const endpoint='"+endpoint.rstrip('/')+"/friends'"))
+              home=pathlib.Path('site/index.html')
+              home.write_text(home.read_text().replace('data-mode="sample"', 'data-mode="shared"').replace('data-visit=""','data-visit="'+endpoint+'"'))
+          PY
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - name: Verify blog indexing and source monitoring
+        run: python -m unittest discover -s scripts -p 'test_*.py'
+      - name: Merge new member master without overwriting existing edits
+        run: python scripts/migrate_members.py
+      - name: Apply authenticated admin operation
+        run: |
+          python scripts/ops.py command
+          python scripts/migrate_members.py
+      - name: Collect public sources
+        if: github.event_name != 'workflow_dispatch' || inputs.operation == 'update'
+        run: python scripts/update.py
+        env:
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          INSTAGRAM_ACCOUNT_ID: ${{ secrets.INSTAGRAM_ACCOUNT_ID }}
+          META_GRAPH_VERSION: ${{ vars.META_GRAPH_VERSION }}
+          TIKTOK_ACCESS_TOKEN: ${{ secrets.TIKTOK_ACCESS_TOKEN }}
+          BLOG_SOURCE_LABELS: ${{ vars.BLOG_SOURCE_LABELS || 'yes' }}
+      - name: Resume public blog archive
+        if: github.event_name != 'workflow_dispatch' || inputs.operation == 'update'
+        run: python scripts/backfill.py
+      - name: Validate and apply corrections
+        run: python scripts/ops.py finish
+        env:
+          BLOG_SOURCE_LABELS: ${{ vars.BLOG_SOURCE_LABELS || 'yes' }}
+          CF_WEB_ANALYTICS_TOKEN: ${{ vars.CF_WEB_ANALYTICS_TOKEN }}
+      - name: Resolve Apple Music track links
+        run: python scripts/apple_tracks.py
+      - name: Save versioned public data backup
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add site/latest.json site/members.json ops/overrides.json ops/suppressed.json site/health.json
+          if [ -f ops/apple-track-cache.json ]; then git add ops/apple-track-cache.json; fi
+          if [ -f ops/blog-backfill.json ]; then git add ops/blog-backfill.json; fi
+          if ! git diff --cached --quiet; then
+            git commit -m 'V16.0 public data backup'
+            git push origin HEAD:main
+          fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish
+        id: deployment
+        uses: actions/deploy-pages@v4
+  monitor:
+    needs: deploy
+    if: github.event_name != 'workflow_dispatch' || inputs.operation == 'update'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'requests>=2.32,<3'
+      - name: Open or close health alert
+        run: |
+          unzip -o mocchi-press-v16.0.zip scripts/notify.py
+          python scripts/notify.py
+        env:
+          GH_TOKEN: ${{ github.token }}
