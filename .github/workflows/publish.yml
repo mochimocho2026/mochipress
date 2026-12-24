@@ -30,7 +30,7 @@ on:
         type: string
   push:
     branches: [main]
-    paths: ['.github/workflows/publish.yml', 'mocchi-press-v17.0.zip']
+    paths: ['.github/workflows/publish.yml', 'mocchi-press-v18.1.zip']
   schedule:
     - cron: '41 2,5,8,11,14,17,20,23 * * *'
 permissions:
@@ -50,12 +50,14 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
-      - name: Expand V17.0, keep existing archive
+      - name: Expand V18.1, keep existing archive
         run: |
           set -eu
-          test -f mocchi-press-v17.0.zip
+          test -f mocchi-press-v18.1.zip
           pkg=$(mktemp -d)
-          unzip -q mocchi-press-v17.0.zip -d "$pkg"
+          unzip -q mocchi-press-v18.1.zip -d "$pkg"
+          # Stop before publishing if any song/name mapping differs from V17.
+          echo "9d7738fe716ede7bdf3acd77c68581b5301533672b4f7127447cd0d2bef86be9  $pkg/site/call-data.js" | sha256sum --check -
           mkdir -p site scripts ops
           cp -a "$pkg/scripts/." scripts/
           cp "$pkg/requirements.txt" requirements.txt
@@ -69,13 +71,20 @@ jobs:
       - name: Configure optional daily vote endpoint
         env:
           ENABLE_FRIENDS: ${{ vars.MOCCHI_FRIENDS }}
+          RANK_ENDPOINT: ${{ vars.MOCCHI_RANK_API }}
           DAILY_ENDPOINT: ${{ vars.MOCCHI_DAILY_API }}
         run: |
           python3 - <<'PY'
           import os, re, pathlib
+          rank=os.environ.get('RANK_ENDPOINT','').strip().rstrip('/')
+          if rank and re.fullmatch(r'https://[a-z0-9-]+[.][a-z0-9-]+[.]workers[.]dev',rank):
+              page=pathlib.Path('site/calls.html')
+              page.write_text(page.read_text().replace('data-rank=""','data-rank="'+rank+'"'))
           endpoint=os.environ.get('DAILY_ENDPOINT','').strip()
+          if not endpoint: raise ValueError('Keep the V17 MOCCHI_DAILY_API to preserve call access')
           if endpoint:
               if not re.fullmatch(r'https://[a-z0-9-]+[.][a-z0-9-]+[.]workers[.]dev/?',endpoint): raise ValueError('Invalid MOCCHI_DAILY_API')
+              if rank==endpoint.rstrip('/'): raise ValueError('Use a separate ranking worker')
               calls=pathlib.Path('site/calls.html')
               calls.write_text(calls.read_text().replace('data-api=""','data-api="'+endpoint.rstrip('/')+'/calls"'))
               p=pathlib.Path('site/daily.html')
@@ -126,7 +135,7 @@ jobs:
           if [ -f ops/apple-track-cache.json ]; then git add ops/apple-track-cache.json; fi
           if [ -f ops/blog-backfill.json ]; then git add ops/blog-backfill.json; fi
           if ! git diff --cached --quiet; then
-            git commit -m 'V17.0 public data backup'
+            git commit -m 'V18.1 public data backup'
             git push origin HEAD:main
           fi
       - uses: actions/configure-pages@v5
@@ -164,7 +173,7 @@ jobs:
       - run: pip install 'requests>=2.32,<3'
       - name: Open or close health alert
         run: |
-          unzip -o mocchi-press-v17.0.zip scripts/notify.py
+          unzip -o mocchi-press-v18.1.zip scripts/notify.py
           python scripts/notify.py
         env:
           GH_TOKEN: ${{ github.token }}
