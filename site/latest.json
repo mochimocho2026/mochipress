@@ -195,6 +195,22 @@
       "common": true
     },
     {
+      "id": "pub-0c48eb15a1c18d2a525c",
+      "title": "NEW ハロー！プロジェクト オフィシャルショップ大阪店限定オリジナル商品『つばきファクトリー土居楓奏＆西村乙輝 大阪店来店写真』12/26(土)販売開始！！ つばきファクトリー",
+      "url": "https://helloproject.com/tsubakifactory/news/21431/",
+      "date": "2026-12-24",
+      "category": "グループ",
+      "members": [
+        "土居楓奏",
+        "西村乙輝"
+      ],
+      "description": "つばきファクトリー公式ニュースの公開情報。詳細は出典へ。",
+      "source": "つばきファクトリー公式ニュース",
+      "groups": [
+        "tsubakifactory"
+      ]
+    },
+    {
       "id": "pub-29b5a7b03be047cd0046",
       "title": "NEW Juice=Juice「Goal～明日はあっちだよ～ (26/27)」12月25日(金)よりデジタルリリース！ Juice=Juice",
       "url": "https://helloproject.com/juicejuice/news/21451/",
@@ -206,6 +222,60 @@
       "groups": [
         "juicejuice"
       ]
+    },
+    {
+      "id": "pub-7198874aff4d7d853c3a",
+      "title": "NEW ハロー！プロジェクト オフィシャルショップ大阪店限定オリジナル商品『Juice=Juice井上玲音＆松永里愛 大阪店来店写真』12/26(土)販売開始！！ Juice=Juice",
+      "url": "https://helloproject.com/juicejuice/news/21430/",
+      "date": "2026-12-24",
+      "category": "グループ",
+      "members": [
+        "井上玲音",
+        "松永里愛"
+      ],
+      "description": "Juice=Juice公式ニュースの公開情報。詳細は出典へ。",
+      "source": "Juice=Juice公式ニュース",
+      "groups": [
+        "juicejuice"
+      ]
+    },
+    {
+      "id": "pub-c6195d013867c0e02f49",
+      "url": "https://ameblo.jp/ocha-norma/entry-12988401983.html",
+      "date": "2026-12-24",
+      "groups": [
+        "ochanorma"
+      ],
+      "category": "ブログ",
+      "title": "りはりは！",
+      "description": "",
+      "members": [
+        "西﨑美空"
+      ],
+      "source": "公式ブログ索引",
+      "topic": "りはりは！",
+      "topic_source": "source_title",
+      "author": "西﨑美空",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-ba8acd8baac03f75fb23",
+      "url": "https://ameblo.jp/beyooooonds/entry-12988395401.html",
+      "date": "2026-12-24",
+      "groups": [
+        "beyooooonds"
+      ],
+      "category": "ブログ",
+      "title": "ジム納め。",
+      "description": "",
+      "members": [
+        "平井美葉"
+      ],
+      "source": "公式ブログ索引",
+      "topic": "ジム納め。",
+      "topic_source": "source_title",
+      "author": "平井美葉",
+      "lucky_items": []
     },
     {
       "id": "pub-3cc64132c6be0bf8feb2",
@@ -7990,7 +8060,7 @@
   "drafts": {
     "2026-12-24": "☀️アンジュルム＆桃羽NEWS｜12/24(木)\n\n公開ソース自動集計（前日〜当日）\n\n【FC・チケット｜12-24】\n【HELLO! PROJECT STREAM】オリジナル番組「3-Talk Room Vol.3 」配信スタート！\n🔗https://www.upfc.jp/helloproject/news_detail.php?@uid=zi64VXIugviRik8n\n\n【FC・チケット｜12-24】\n「アンジュルム 伊勢鈴蘭バースデーイベント2027」当日券予約販売のお知らせ\n🔗https://www.upfc.jp/helloproject/news_detail.php?@uid=MkiTEijge4fHWgB7\n\n【FC・チケット｜12-24】\n「Hello! Projectデジタルコレクション」期間限定レアリティ確定チケット専用カードパック追加！\n🔗https://www.upfc.jp/helloproject/news_detail.php?@uid=5wx0n55QQ9yPXNmU\n\n【グループ｜12-23】\nオンラインストア「e-LineUP!」プレオープンのお知らせ HELLO! PROJECT\n🔗https://helloproject.com/angerme/news/21448/\n\n【ブログ｜12-23】\n長野桃羽｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988342147.html\n\n【ブログ｜12-23】\n下井谷幸穂｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988341698.html\n\n【ブログ｜12-23】\n川名凜｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988338679.html\n\n【ブログ｜12-23】\n松本わかな｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988334951.html\n\n未連携：X／締切日時の抽出。名前・愛称による分類は出演確認ではありません。 取得要確認：公式ブログ、YouTube、研修生リハーサル日記、Instagram、TikTok、ブログ過去記事\n\n#アンジュルム #ANGERME #長野桃羽"
   },
-  "checked_at": "2026-12-24T18:29:03+09:00",
+  "checked_at": "2026-12-24T20:13:14+09:00",
   "sources": {
     "公式サイト掲載ブログ": {
       "state": "ok",
@@ -8033,7 +8103,7 @@
     },
     "Juice=Juice公式ニュース": {
       "state": "ok",
-      "count": 3
+      "count": 4
     },
     "つばきファクトリー公式ニュース掲載ブログ": {
       "state": "ok",
@@ -8097,7 +8167,7 @@
       "state": "not_configured"
     }
   },
-  "last_success_at": "2026-12-24T18:29:03+09:00",
+  "last_success_at": "2026-12-24T20:13:14+09:00",
   "archive_coverage": {
     "state": "paused",
     "detail": "過去記事の自動取得停止中・手動確認で補完",
@@ -8253,7 +8323,7 @@
         "processed": 0,
         "review": 0,
         "list_complete": false,
-        "indexed": 342,
+        "indexed": 344,
         "lucky": 6
       }
     },
