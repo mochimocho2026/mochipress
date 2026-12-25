@@ -64,20 +64,20 @@
       "checked": "2026-12-25"
     },
     {
-      "title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」 つばきファクトリー BEYOOOOONDS OCHA NORMA",
-      "date": "2026-02-03",
-      "end": "2027-02-04",
-      "artist": "ハロー！プロジェクト",
-      "url": "https://helloproject.com/ochanorma/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
-      "seen": "2026-12-25",
-      "checked": "2026-12-25"
-    },
-    {
       "title": "発売4thアルバム『4th -daybreak-』発売記念イベント【一覧】 つばきファクトリー",
       "date": "2027-01-27",
       "end": "2027-02-17",
       "artist": "つばきファクトリー",
       "url": "https://helloproject.com/tsubakifactory/event/9e7621dd4d7fee1ed578a1aaabddd23eb2c9bf35631dbc305722fc1af861dd9c/",
+      "seen": "2026-12-25",
+      "checked": "2026-12-25"
+    },
+    {
+      "title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」 つばきファクトリー BEYOOOOONDS OCHA NORMA",
+      "date": "2026-02-03",
+      "end": "2027-02-04",
+      "artist": "ハロー！プロジェクト",
+      "url": "https://helloproject.com/ochanorma/event/a4b6e6d56adaa2ab562266157f111d26da6d527c9b1f7a1db4247b73fb09baa3/",
       "seen": "2026-12-25",
       "checked": "2026-12-25"
     },
@@ -154,6 +154,15 @@
       "checked": "2026-12-25"
     },
     {
+      "title": "1/25(月)ハロショ大阪店にて『＜ハロショ大阪二人会 第五十二席＞～ロージークロニクル村越彩菜＆島川波菜～』トークイベント開催決定！＆【HELLO! PROJECT STREAM】にて配信決定！ ロージークロニクル",
+      "date": "2027-01-25",
+      "end": "2027-01-25",
+      "artist": "ロージークロニクル",
+      "url": "https://helloproject.com/rosychronicle/event/b4f4ce24fd9e8586df0ea2e880e2521a2688667f20b852891635ec4685e4762b/",
+      "seen": "2026-12-25",
+      "checked": "2026-12-25"
+    },
+    {
       "title": "EVENT NEW ロージークロニクル「JOYPOLIS IDOL FESTIVAL」出演！ ロージークロニクル",
       "date": "2026-12-25",
       "end": "2026-12-25",
@@ -173,6 +182,22 @@
     }
   ],
   "news": [
+    {
+      "id": "pub-d3c45e91234607e4c3db",
+      "title": "★ファンクラブ会員限定イベント★「アンジュルム 新メンバーおひろめFCイベント2027～吉田光里・坂本葵花～」開催決定！",
+      "url": "https://www.upfc.jp/helloproject/news_detail.php?@uid=78RwzrwwWEXwtPyE",
+      "date": "2026-12-25",
+      "category": "FC・チケット",
+      "members": [
+        "吉田光里",
+        "坂本葵花"
+      ],
+      "description": "FC公開情報の公開情報。詳細は出典へ。",
+      "source": "FC公開情報",
+      "groups": [
+        "angerme"
+      ]
+    },
     {
       "id": "pub-7c088df1e2cec98def59",
       "title": "NEW オデッセー出版：電子書籍配信情報【2026年12月25日リリース】 BEYOOOOONDS",
@@ -197,6 +222,25 @@
       "source": "ハロプロ研修生公式ニュース",
       "groups": [],
       "common": true
+    },
+    {
+      "id": "pub-ebe3476575cb85239481",
+      "url": "https://ameblo.jp/ocha-norma/entry-12988491869.html",
+      "date": "2026-12-25",
+      "groups": [
+        "ochanorma"
+      ],
+      "category": "ブログ",
+      "title": "めりくり！",
+      "description": "",
+      "members": [
+        "西﨑美空"
+      ],
+      "source": "公式ブログ索引",
+      "topic": "めりくり！",
+      "topic_source": "source_title",
+      "author": "西﨑美空",
+      "lucky_items": []
     },
     {
       "id": "pub-b64ef2d3009a26c4f5e2",
@@ -9216,9 +9260,9 @@
     }
   ],
   "drafts": {
-    "2026-12-25": "☀️アンジュルム＆桃羽NEWS｜12/25(金)\n\n公開ソース自動集計（前日〜当日）\n\n【グループ｜12-25】\nNEW \"Hello! Project Live Video Relay 2026-2027\"12月31日(木)ライブ映像をYouTubeプレミア公開！ HELLO! PROJECT\n🔗https://helloproject.com/angerme/news/21455/\n\n【FC・チケット｜12-24】\n【HELLO! PROJECT STREAM】オリジナル番組「3-Talk Room Vol.3 」配信スタート！\n🔗https://www.upfc.jp/helloproject/news_detail.php?@uid=zi64VXIugviRik8n\n\n【FC・チケット｜12-24】\n「アンジュルム 伊勢鈴蘭バースデーイベント2027」当日券予約販売のお知らせ\n🔗https://www.upfc.jp/helloproject/news_detail.php?@uid=MkiTEijge4fHWgB7\n\n【FC・チケット｜12-24】\n「Hello! Projectデジタルコレクション」期間限定レアリティ確定チケット専用カードパック追加！\n🔗https://www.upfc.jp/helloproject/news_detail.php?@uid=5wx0n55QQ9yPXNmU\n\n【ブログ｜12-24】\n伊勢鈴蘭｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988437814.html\n\n【ブログ｜12-24】\n川名凜｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988437677.html\n\n【ブログ｜12-24】\n松本わかな｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988431197.html\n\n【ブログ｜12-24】\n長野桃羽｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988429816.html\n\n【ブログ｜12-24】\n下井谷幸穂｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988427711.html\n\n【ブログ｜12-24】\n後藤花｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988421513.html\n\n未連携：X／締切日時の抽出。名前・愛称による分類は出演確認ではありません。 取得要確認：公式ブログ、YouTube、研修生リハーサル日記、Instagram、TikTok、ブログ過去記事\n\n#アンジュルム #ANGERME #長野桃羽"
+    "2026-12-25": "☀️アンジュルム＆桃羽NEWS｜12/25(金)\n\n公開ソース自動集計（前日〜当日）\n\n【FC・チケット｜12-25】\n★ファンクラブ会員限定イベント★「アンジュルム 新メンバーおひろめFCイベント2027～吉田光里・坂本葵花～」開催決定！\n🔗https://www.upfc.jp/helloproject/news_detail.php?@uid=78RwzrwwWEXwtPyE\n\n【グループ｜12-25】\nNEW \"Hello! Project Live Video Relay 2026-2027\"12月31日(木)ライブ映像をYouTubeプレミア公開！ HELLO! PROJECT\n🔗https://helloproject.com/angerme/news/21455/\n\n【FC・チケット｜12-24】\n【HELLO! PROJECT STREAM】オリジナル番組「3-Talk Room Vol.3 」配信スタート！\n🔗https://www.upfc.jp/helloproject/news_detail.php?@uid=zi64VXIugviRik8n\n\n【FC・チケット｜12-24】\n「アンジュルム 伊勢鈴蘭バースデーイベント2027」当日券予約販売のお知らせ\n🔗https://www.upfc.jp/helloproject/news_detail.php?@uid=MkiTEijge4fHWgB7\n\n【FC・チケット｜12-24】\n「Hello! Projectデジタルコレクション」期間限定レアリティ確定チケット専用カードパック追加！\n🔗https://www.upfc.jp/helloproject/news_detail.php?@uid=5wx0n55QQ9yPXNmU\n\n【ブログ｜12-24】\n伊勢鈴蘭｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988437814.html\n\n【ブログ｜12-24】\n川名凜｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988437677.html\n\n【ブログ｜12-24】\n松本わかな｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988431197.html\n\n【ブログ｜12-24】\n長野桃羽｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988429816.html\n\n【ブログ｜12-24】\n下井谷幸穂｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988427711.html\n\n【ブログ｜12-24】\n後藤花｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988421513.html\n\n未連携：X／締切日時の抽出。名前・愛称による分類は出演確認ではありません。 取得要確認：公式ブログ、YouTube、研修生リハーサル日記、Instagram、TikTok、ブログ過去記事\n\n#アンジュルム #ANGERME #長野桃羽"
   },
-  "checked_at": "2026-12-25T15:31:53+09:00",
+  "checked_at": "2026-12-25T18:26:32+09:00",
   "sources": {
     "公式サイト掲載ブログ": {
       "state": "ok",
@@ -9270,7 +9314,7 @@
     },
     "つばきファクトリー公式ニュース": {
       "state": "ok",
-      "count": 7
+      "count": 6
     },
     "BEYOOOOONDS公式ニュース掲載ブログ": {
       "state": "ok",
@@ -9297,7 +9341,7 @@
     },
     "ロージークロニクル公式ニュース": {
       "state": "ok",
-      "count": 3
+      "count": 2
     },
     "研修生公式公演一覧": {
       "state": "ok",
@@ -9325,7 +9369,7 @@
       "state": "not_configured"
     }
   },
-  "last_success_at": "2026-12-25T15:31:53+09:00",
+  "last_success_at": "2026-12-25T18:26:32+09:00",
   "archive_coverage": {
     "state": "paused",
     "detail": "過去記事の自動取得停止中・手動確認で補完",
@@ -9481,7 +9525,7 @@
         "processed": 0,
         "review": 0,
         "list_complete": false,
-        "indexed": 403,
+        "indexed": 404,
         "lucky": 6
       }
     },
