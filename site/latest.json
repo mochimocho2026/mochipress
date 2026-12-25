@@ -154,6 +154,15 @@
       "checked": "2026-12-25"
     },
     {
+      "title": "EVENT NEW ロージークロニクル「JOYPOLIS IDOL FESTIVAL」出演！ ロージークロニクル",
+      "date": "2026-12-25",
+      "end": "2026-12-25",
+      "artist": "ロージークロニクル",
+      "url": "https://helloproject.com/rosychronicle/event/8cbc22b783bb9b01a370f63a4cbde70e060cdbe6bc48e22c82b472ddf7749d05/",
+      "seen": "2026-12-25",
+      "checked": "2026-12-25"
+    },
+    {
       "title": "ロージークロニクル「GiRLS POWER LiVE supported by STARIGHT」出演！ ロージークロニクル",
       "date": "2027-01-19",
       "end": "2027-01-19",
@@ -9209,7 +9218,7 @@
   "drafts": {
     "2026-12-25": "☀️アンジュルム＆桃羽NEWS｜12/25(金)\n\n公開ソース自動集計（前日〜当日）\n\n【グループ｜12-25】\nNEW \"Hello! Project Live Video Relay 2026-2027\"12月31日(木)ライブ映像をYouTubeプレミア公開！ HELLO! PROJECT\n🔗https://helloproject.com/angerme/news/21455/\n\n【FC・チケット｜12-24】\n【HELLO! PROJECT STREAM】オリジナル番組「3-Talk Room Vol.3 」配信スタート！\n🔗https://www.upfc.jp/helloproject/news_detail.php?@uid=zi64VXIugviRik8n\n\n【FC・チケット｜12-24】\n「アンジュルム 伊勢鈴蘭バースデーイベント2027」当日券予約販売のお知らせ\n🔗https://www.upfc.jp/helloproject/news_detail.php?@uid=MkiTEijge4fHWgB7\n\n【FC・チケット｜12-24】\n「Hello! Projectデジタルコレクション」期間限定レアリティ確定チケット専用カードパック追加！\n🔗https://www.upfc.jp/helloproject/news_detail.php?@uid=5wx0n55QQ9yPXNmU\n\n【ブログ｜12-24】\n伊勢鈴蘭｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988437814.html\n\n【ブログ｜12-24】\n川名凜｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988437677.html\n\n【ブログ｜12-24】\n松本わかな｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988431197.html\n\n【ブログ｜12-24】\n長野桃羽｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988429816.html\n\n【ブログ｜12-24】\n下井谷幸穂｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988427711.html\n\n【ブログ｜12-24】\n後藤花｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988421513.html\n\n未連携：X／締切日時の抽出。名前・愛称による分類は出演確認ではありません。 取得要確認：公式ブログ、YouTube、研修生リハーサル日記、Instagram、TikTok、ブログ過去記事\n\n#アンジュルム #ANGERME #長野桃羽"
   },
-  "checked_at": "2026-12-25T14:06:47+09:00",
+  "checked_at": "2026-12-25T15:31:53+09:00",
   "sources": {
     "公式サイト掲載ブログ": {
       "state": "ok",
@@ -9316,7 +9325,7 @@
       "state": "not_configured"
     }
   },
-  "last_success_at": "2026-12-25T14:06:47+09:00",
+  "last_success_at": "2026-12-25T15:31:53+09:00",
   "archive_coverage": {
     "state": "paused",
     "detail": "過去記事の自動取得停止中・手動確認で補完",
