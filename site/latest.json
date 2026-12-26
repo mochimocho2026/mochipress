@@ -26,7 +26,7 @@
       "artist": "モーニング娘。'26",
       "url": "https://helloproject.com/morningmusume/event/5011b50e0a9ad733f93c3d4b8926b8208549248a1596d59b0194c3df8edfa8d7/",
       "seen": "2026-12-27",
-      "checked": "2026-12-26"
+      "checked": "2026-12-27"
     },
     {
       "title": "段原瑠々「BS-TBS Presents All That Music2027」出演！ Juice=Juice",
@@ -35,7 +35,7 @@
       "artist": "Juice=Juice",
       "url": "https://helloproject.com/juicejuice/event/5c60b63582760eaf6ad72c8ff16f39467c0982324fff535b76118085d4287f06/",
       "seen": "2026-12-27",
-      "checked": "2026-12-26"
+      "checked": "2026-12-27"
     },
     {
       "title": "Juice=Juice『第59回 NHK福祉大相撲』出演決定！ Juice=Juice",
@@ -62,7 +62,7 @@
       "artist": "つばきファクトリー",
       "url": "https://helloproject.com/tsubakifactory/event/9e7621dd4d7fee1ed578a1aaabddd23eb2c9bf35631dbc305722fc1af861dd9c/",
       "seen": "2026-12-27",
-      "checked": "2026-12-26"
+      "checked": "2026-12-27"
     },
     {
       "title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」 つばきファクトリー BEYOOOOONDS OCHA NORMA",
@@ -98,7 +98,7 @@
       "artist": "BEYOOOOONDS",
       "url": "https://helloproject.com/beyooooonds/event/069a5ee813b618cd97118749c5bb075b37473af75b0a4fcbd091807b0ac93fee/",
       "seen": "2026-12-27",
-      "checked": "2026-12-26"
+      "checked": "2026-12-27"
     },
     {
       "title": "billboard classics BEYOOOOOPHONIC Ⅳ BEYOOOOONDS",
@@ -152,7 +152,7 @@
       "artist": "ロージークロニクル",
       "url": "https://helloproject.com/rosychronicle/event/3bbfd0efacf488518d0e07ac7e129a2722b008f3034a4eae72ad1c44b1748b3f/",
       "seen": "2026-12-27",
-      "checked": "2026-12-26"
+      "checked": "2026-12-27"
     },
     {
       "title": "1/25(月)ハロショ大阪店にて『＜ハロショ大阪二人会 第五十二席＞～ロージークロニクル村越彩菜＆島川波菜～』トークイベント開催決定！＆【HELLO! PROJECT STREAM】にて配信決定！ ロージークロニクル",
@@ -161,7 +161,7 @@
       "artist": "ロージークロニクル",
       "url": "https://helloproject.com/rosychronicle/event/b4f4ce24fd9e8586df0ea2e880e2521a2688667f20b852891635ec4685e4762b/",
       "seen": "2026-12-27",
-      "checked": "2026-12-26"
+      "checked": "2026-12-27"
     }
   ],
   "news": [
@@ -692,6 +692,25 @@
       "topic": "CDJ！",
       "topic_source": "source_title",
       "author": "遠藤彩加里",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-05a58ed1eebc6e17279f",
+      "url": "https://ameblo.jp/juicejuice-official/entry-12988625106.html",
+      "date": "2026-12-26",
+      "groups": [
+        "juicejuice"
+      ],
+      "category": "ブログ",
+      "title": "♡ライブだいすき",
+      "description": "",
+      "members": [
+        "江端妃咲"
+      ],
+      "source": "公式ブログ索引",
+      "topic": "♡ライブだいすき",
+      "topic_source": "source_title",
+      "author": "江端妃咲",
       "lucky_items": []
     },
     {
@@ -11269,7 +11288,7 @@
   "drafts": {
     "2026-12-27": "☀️アンジュルム＆桃羽NEWS｜12/27(日)\n\n公開ソース自動集計（前日〜当日）\n\n【ブログ｜12-26】\n伊勢鈴蘭｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988622978.html\n\n【ブログ｜12-26】\n松本わかな｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988622756.html\n\n【ブログ｜12-26】\n橋迫鈴｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988622563.html\n\n【ブログ｜12-26】\n川名凜｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988620003.html\n\n【ブログ｜12-26】\n後藤花｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988607486.html\n\n未連携：X／締切日時の抽出。名前・愛称による分類は出演確認ではありません。 取得要確認：公式ブログ、YouTube、研修生リハーサル日記、Instagram、TikTok、ブログ過去記事\n\n#アンジュルム #ANGERME #長野桃羽"
   },
-  "checked_at": "2026-12-27T00:11:43+09:00",
+  "checked_at": "2026-12-27T03:08:05+09:00",
   "sources": {
     "公式サイト掲載ブログ": {
       "state": "ok",
@@ -11376,7 +11395,7 @@
       "state": "not_configured"
     }
   },
-  "last_success_at": "2026-12-27T00:11:43+09:00",
+  "last_success_at": "2026-12-27T03:08:05+09:00",
   "archive_coverage": {
     "state": "paused",
     "detail": "過去記事の自動取得停止中・手動確認で補完",
@@ -11532,7 +11551,7 @@
         "processed": 0,
         "review": 0,
         "list_complete": false,
-        "indexed": 511,
+        "indexed": 512,
         "lucky": 6
       }
     },
