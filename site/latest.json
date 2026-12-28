@@ -166,6 +166,18 @@
   ],
   "news": [
     {
+      "id": "pub-feb8829478e156388807",
+      "title": "【HELLO! PROJECT STREAM】「Hello! Project 2026 Winter -White Tales-／-Silver Trails-」再配信決定！",
+      "url": "https://www.upfc.jp/helloproject/news_detail.php?@uid=D8mBTbd6jq47LiqK",
+      "date": "2026-12-28",
+      "category": "FC・チケット",
+      "members": [],
+      "description": "研修生FC公開情報の公開情報。詳細は出典へ。",
+      "source": "研修生FC公開情報",
+      "groups": [],
+      "common": true
+    },
+    {
       "id": "pub-ce90529c9f869499e4ca",
       "title": "NEW 【UF Goods Land】Hello! Project 2027 Winter「Crossroads」グッズ公開！ HELLO! PROJECT",
       "url": "https://helloproject.com/angerme/news/21480/",
@@ -12264,9 +12276,9 @@
     }
   ],
   "drafts": {
-    "2026-12-28": "☀️アンジュルム＆桃羽NEWS｜12/28(月)\n\n公開ソース自動集計（前日〜当日）\n\n【グッズ｜12-28】\nNEW 【UF Goods Land】Hello! Project 2027 Winter「Crossroads」グッズ公開！ HELLO! PROJECT\n🔗https://helloproject.com/angerme/news/21480/\n\n【ブログ｜12-27】\n松本わかな｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988721205.html\n\n【ブログ｜12-27】\n川名凜｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988718673.html\n\n【ブログ｜12-27】\n長野桃羽｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988717747.html\n\n【ブログ｜12-27】\n後藤花｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988716845.html\n\n【ブログ｜12-27】\n伊勢鈴蘭｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988715204.html\n\n未連携：X／締切日時の抽出。名前・愛称による分類は出演確認ではありません。 取得要確認：公式ブログ、YouTube、研修生リハーサル日記、Instagram、TikTok、ブログ過去記事\n\n#アンジュルム #ANGERME #長野桃羽"
+    "2026-12-28": "☀️アンジュルム＆桃羽NEWS｜12/28(月)\n\n公開ソース自動集計（前日〜当日）\n\n【FC・チケット｜12-28】\n【HELLO! PROJECT STREAM】「Hello! Project 2026 Winter -White Tales-／-Silver Trails-」再配信決定！\n🔗https://www.upfc.jp/helloproject/news_detail.php?@uid=D8mBTbd6jq47LiqK\n\n【グッズ｜12-28】\nNEW 【UF Goods Land】Hello! Project 2027 Winter「Crossroads」グッズ公開！ HELLO! PROJECT\n🔗https://helloproject.com/angerme/news/21480/\n\n【ブログ｜12-27】\n松本わかな｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988721205.html\n\n【ブログ｜12-27】\n川名凜｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988718673.html\n\n【ブログ｜12-27】\n長野桃羽｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988717747.html\n\n【ブログ｜12-27】\n後藤花｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988716845.html\n\n【ブログ｜12-27】\n伊勢鈴蘭｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988715204.html\n\n未連携：X／締切日時の抽出。名前・愛称による分類は出演確認ではありません。 取得要確認：公式ブログ、YouTube、研修生リハーサル日記、Instagram、TikTok、ブログ過去記事\n\n#アンジュルム #ANGERME #長野桃羽"
   },
-  "checked_at": "2026-12-28T15:34:00+09:00",
+  "checked_at": "2026-12-28T18:39:47+09:00",
   "sources": {
     "公式サイト掲載ブログ": {
       "state": "ok",
@@ -12283,7 +12295,7 @@
     },
     "FCグッズ公開告知": {
       "state": "ok",
-      "count": 18
+      "count": 17
     },
     "公式ブログ": {
       "state": "skipped",
@@ -12357,7 +12369,7 @@
     },
     "研修生FC公開情報": {
       "state": "ok",
-      "count": 2
+      "count": 3
     },
     "研修生リハーサル日記": {
       "state": "skipped",
@@ -12373,7 +12385,7 @@
       "state": "not_configured"
     }
   },
-  "last_success_at": "2026-12-28T15:34:00+09:00",
+  "last_success_at": "2026-12-28T18:39:47+09:00",
   "archive_coverage": {
     "state": "paused",
     "detail": "過去記事の自動取得停止中・手動確認で補完",
