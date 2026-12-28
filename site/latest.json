@@ -166,6 +166,25 @@
   ],
   "news": [
     {
+      "id": "pub-d64bfb98cf2729b59795",
+      "url": "https://ameblo.jp/juicejuice-official/entry-12988718584.html",
+      "date": "2026-12-28",
+      "groups": [
+        "juicejuice"
+      ],
+      "category": "ブログ",
+      "title": "箱買い！",
+      "description": "",
+      "members": [
+        "遠藤彩加里"
+      ],
+      "source": "公式ブログ索引",
+      "topic": "箱買い！",
+      "topic_source": "source_title",
+      "author": "遠藤彩加里",
+      "lucky_items": []
+    },
+    {
       "id": "pub-faa7386adc37a3da2069",
       "url": "https://ameblo.jp/tsubaki-factory/entry-12988717992.html",
       "date": "2026-12-27",
@@ -12235,7 +12254,7 @@
   "drafts": {
     "2026-12-28": "☀️アンジュルム＆桃羽NEWS｜12/28(月)\n\n公開ソース自動集計（前日〜当日）\n\n【ブログ｜12-27】\n松本わかな｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988721205.html\n\n【ブログ｜12-27】\n川名凜｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988718673.html\n\n【ブログ｜12-27】\n長野桃羽｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988717747.html\n\n【ブログ｜12-27】\n後藤花｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988716845.html\n\n【ブログ｜12-27】\n伊勢鈴蘭｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988715204.html\n\n未連携：X／締切日時の抽出。名前・愛称による分類は出演確認ではありません。 取得要確認：公式ブログ、YouTube、研修生リハーサル日記、Instagram、TikTok、ブログ過去記事\n\n#アンジュルム #ANGERME #長野桃羽"
   },
-  "checked_at": "2026-12-28T09:11:02+09:00",
+  "checked_at": "2026-12-28T12:32:32+09:00",
   "sources": {
     "公式サイト掲載ブログ": {
       "state": "ok",
@@ -12342,7 +12361,7 @@
       "state": "not_configured"
     }
   },
-  "last_success_at": "2026-12-28T09:11:02+09:00",
+  "last_success_at": "2026-12-28T12:32:32+09:00",
   "archive_coverage": {
     "state": "paused",
     "detail": "過去記事の自動取得停止中・手動確認で補完",
@@ -12498,7 +12517,7 @@
         "processed": 0,
         "review": 0,
         "list_complete": false,
-        "indexed": 562,
+        "indexed": 563,
         "lucky": 6
       }
     },
