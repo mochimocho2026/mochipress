@@ -193,6 +193,79 @@
       "lucky_items": []
     },
     {
+      "id": "pub-fe14bed97311687858d1",
+      "url": "https://ameblo.jp/mm-12ki/entry-12988816558.html",
+      "date": "2026-12-29",
+      "groups": [
+        "morningmusume"
+      ],
+      "category": "ブログ",
+      "title": "地元！静岡",
+      "description": "",
+      "members": [],
+      "source": "公式ブログ索引",
+      "topic": "地元！静岡",
+      "topic_source": "source_title",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-18fccdba4e89eaf90c38",
+      "url": "https://ameblo.jp/juicejuice-official/entry-12988897154.html",
+      "date": "2026-12-29",
+      "groups": [
+        "juicejuice"
+      ],
+      "category": "ブログ",
+      "title": "明日は！",
+      "description": "",
+      "members": [
+        "工藤由愛"
+      ],
+      "source": "公式ブログ索引",
+      "topic": "明日は！",
+      "topic_source": "source_title",
+      "author": "工藤由愛",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-5ba858e95d97690cc3c1",
+      "url": "https://ameblo.jp/beyooooonds-blog/entry-12988886915.html",
+      "date": "2026-12-29",
+      "groups": [
+        "beyooooonds"
+      ],
+      "category": "ブログ",
+      "title": "頭から煙が出そうですよ。",
+      "description": "",
+      "members": [
+        "杉山結菜"
+      ],
+      "source": "公式ブログ索引",
+      "topic": "頭から煙が出そうですよ。",
+      "topic_source": "source_title",
+      "author": "杉山結菜",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-697f5e57efe53c40d042",
+      "url": "https://ameblo.jp/beyooooonds-blog/entry-12988886886.html",
+      "date": "2026-12-29",
+      "groups": [
+        "beyooooonds"
+      ],
+      "category": "ブログ",
+      "title": "ハッピーターンの粉",
+      "description": "",
+      "members": [
+        "大坪茉乃"
+      ],
+      "source": "公式ブログ索引",
+      "topic": "ハッピーターンの粉",
+      "topic_source": "source_title",
+      "author": "大坪茉乃",
+      "lucky_items": []
+    },
+    {
       "id": "pub-feb8829478e156388807",
       "title": "【HELLO! PROJECT STREAM】「Hello! Project 2026 Winter -White Tales-／-Silver Trails-」再配信決定！",
       "url": "https://www.upfc.jp/helloproject/news_detail.php?@uid=D8mBTbd6jq47LiqK",
@@ -13326,7 +13399,7 @@
   "drafts": {
     "2026-12-29": "☀️アンジュルム＆桃羽NEWS｜12/29(火)\n\n公開ソース自動集計（前日〜当日）\n\n【グループ｜12-29】\nNEW YouTube Station スタート！ モーニング娘。'26 アンジュルム Juice=Juice つばきファクトリー BEYOOOOONDS\n🔗https://helloproject.com/angerme/news/21481/\n\n【FC・チケット｜12-28】\n【HELLO! PROJECT STREAM】「Hello! Project 2026 Winter -White Tales-／-Silver Trails-」再配信決定！\n🔗https://www.upfc.jp/helloproject/news_detail.php?@uid=D8mBTbd6jq47LiqK\n\n【グッズ｜12-28】\n【e-LineUP!】Hello! Project 2027 Winter「Crossroads」グッズ公開！ HELLO! PROJECT\n🔗https://helloproject.com/angerme/news/21480/\n\n【ブログ｜12-28】\n伊勢鈴蘭｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988811221.html\n\n【ブログ｜12-28】\n川名凜｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988811049.html\n\n【ブログ｜12-28】\n為永幸音｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988810826.html\n\n【ブログ｜12-28】\n後藤花｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988809816.html\n\n【ブログ｜12-28】\n松本わかな｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988802338.html\n\n未連携：X／締切日時の抽出。名前・愛称による分類は出演確認ではありません。 取得要確認：公式ブログ、YouTube、研修生リハーサル日記、Instagram、TikTok、ブログ過去記事\n\n#アンジュルム #ANGERME #長野桃羽"
   },
-  "checked_at": "2026-12-29T18:31:49+09:00",
+  "checked_at": "2026-12-29T21:24:33+09:00",
   "sources": {
     "公式サイト掲載ブログ": {
       "state": "ok",
@@ -13433,7 +13506,7 @@
       "state": "not_configured"
     }
   },
-  "last_success_at": "2026-12-29T18:31:49+09:00",
+  "last_success_at": "2026-12-29T21:24:33+09:00",
   "archive_coverage": {
     "state": "paused",
     "detail": "過去記事の自動取得停止中・手動確認で補完",
@@ -13589,7 +13662,7 @@
         "processed": 0,
         "review": 0,
         "list_complete": false,
-        "indexed": 618,
+        "indexed": 622,
         "lucky": 6
       }
     },
