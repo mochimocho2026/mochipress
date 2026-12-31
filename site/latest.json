@@ -157,6 +157,78 @@
   ],
   "news": [
     {
+      "id": "pub-0a85e2dc1f6b2695d82f",
+      "title": "NEW アンジュルム 平山遊季コンサート欠席に関するお知らせ アンジュルム",
+      "url": "https://helloproject.com/angerme/news/21483/",
+      "date": "2026-12-31",
+      "category": "グループ",
+      "members": [
+        "平山遊季"
+      ],
+      "description": "公式ニュースの公開情報。詳細は出典へ。",
+      "source": "公式ニュース",
+      "groups": [
+        "angerme"
+      ]
+    },
+    {
+      "id": "pub-89df8e0ce4979c24d8ed",
+      "url": "https://ameblo.jp/tsubaki-factory/entry-12989103182.html",
+      "date": "2026-12-31",
+      "groups": [
+        "tsubakifactory"
+      ],
+      "category": "ブログ",
+      "title": "たくさんの愛ワラビー",
+      "description": "",
+      "members": [
+        "福田真琳"
+      ],
+      "source": "公式ブログ索引",
+      "topic": "たくさんの愛ワラビー",
+      "topic_source": "source_title",
+      "author": "福田真琳",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-cc419ec63e4236c05273",
+      "url": "https://ameblo.jp/tsubaki-factory/entry-12989102881.html",
+      "date": "2026-12-31",
+      "groups": [
+        "tsubakifactory"
+      ],
+      "category": "ブログ",
+      "title": "2026振り返り♪",
+      "description": "",
+      "members": [
+        "小野田紗栞"
+      ],
+      "source": "公式ブログ索引",
+      "topic": "2026振り返り♪",
+      "topic_source": "source_title",
+      "author": "小野田紗栞",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-d4c0d3bb0ccc43cfb131",
+      "url": "https://ameblo.jp/tsubaki-factory-new/entry-12989086770.html",
+      "date": "2026-12-31",
+      "groups": [
+        "tsubakifactory"
+      ],
+      "category": "ブログ",
+      "title": "2026年Thank you！",
+      "description": "",
+      "members": [
+        "村田結生"
+      ],
+      "source": "公式ブログ索引",
+      "topic": "2026年Thank you！",
+      "topic_source": "source_title",
+      "author": "村田結生",
+      "lucky_items": []
+    },
+    {
       "id": "pub-c3c0bbbe69519348c2c7",
       "url": "https://ameblo.jp/ocha-norma/entry-12989080207.html",
       "date": "2026-12-31",
@@ -173,6 +245,136 @@
       "topic": "進撃の巨人〜完〜まで行きました。",
       "topic_source": "source_title",
       "author": "西﨑美空",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-d30d3822861cef6475f2",
+      "url": "https://ameblo.jp/ocha-norma/entry-12989077480.html",
+      "date": "2026-12-31",
+      "groups": [
+        "ochanorma"
+      ],
+      "category": "ブログ",
+      "title": "2026年ありがとう@",
+      "description": "",
+      "members": [
+        "斉藤円香"
+      ],
+      "source": "公式ブログ索引",
+      "topic": "2026年ありがとう@",
+      "topic_source": "source_title",
+      "author": "斉藤円香",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-62c8c126f6300f503d06",
+      "url": "https://ameblo.jp/ocha-norma/entry-12989040612.html",
+      "date": "2026-12-31",
+      "groups": [
+        "ochanorma"
+      ],
+      "category": "ブログ",
+      "title": "✏️2026年振り返り/爆語り✏️",
+      "description": "",
+      "members": [
+        "中山夏月姫"
+      ],
+      "source": "公式ブログ索引",
+      "topic": "✏️2026年振り返り/爆語り✏️",
+      "topic_source": "source_title",
+      "author": "中山夏月姫",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-6a4484b4fda9b73cb06f",
+      "url": "https://ameblo.jp/morningmusume16ki/entry-12989100203.html",
+      "date": "2026-12-31",
+      "groups": [
+        "morningmusume"
+      ],
+      "category": "ブログ",
+      "title": "2026年ありがとうございました！",
+      "description": "",
+      "members": [
+        "石川華望"
+      ],
+      "source": "公式ブログ索引",
+      "topic": "2026年ありがとうございました！",
+      "topic_source": "source_title",
+      "author": "石川華望",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-acb8b2babc101e8e77ff",
+      "url": "https://ameblo.jp/mm-12ki/entry-12989061699.html",
+      "date": "2026-12-31",
+      "groups": [
+        "morningmusume"
+      ],
+      "category": "ブログ",
+      "title": "良いお年を！",
+      "description": "",
+      "members": [],
+      "source": "公式ブログ索引",
+      "topic": "良いお年を！",
+      "topic_source": "source_title",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-84923e6d538f724ec8c8",
+      "url": "https://ameblo.jp/juicejuice-official/entry-12989100163.html",
+      "date": "2026-12-31",
+      "groups": [
+        "juicejuice"
+      ],
+      "category": "ブログ",
+      "title": "私の夢",
+      "description": "",
+      "members": [
+        "松永里愛"
+      ],
+      "source": "公式ブログ索引",
+      "topic": "私の夢",
+      "topic_source": "source_title",
+      "author": "松永里愛",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-3696ef3d5e149af51179",
+      "url": "https://ameblo.jp/angerme-new/entry-12989104667.html",
+      "date": "2026-12-31",
+      "groups": [
+        "angerme"
+      ],
+      "category": "ブログ",
+      "title": "今年も。",
+      "description": "",
+      "members": [
+        "後藤花"
+      ],
+      "source": "公式ブログ索引",
+      "topic": "今年も。",
+      "topic_source": "source_title",
+      "author": "後藤花",
+      "lucky_items": []
+    },
+    {
+      "id": "pub-cd419fc179d1c778239c",
+      "url": "https://ameblo.jp/angerme-new/entry-12989095621.html",
+      "date": "2026-12-31",
+      "groups": [
+        "angerme"
+      ],
+      "category": "ブログ",
+      "title": "2026年ラストブログ！良いお年を〜",
+      "description": "",
+      "members": [
+        "松本わかな"
+      ],
+      "source": "公式ブログ索引",
+      "topic": "2026年ラストブログ！良いお年を〜",
+      "topic_source": "source_title",
+      "author": "松本わかな",
       "lucky_items": []
     },
     {
@@ -15496,9 +15698,9 @@
     }
   ],
   "drafts": {
-    "2026-12-31": "☀️アンジュルム＆桃羽NEWS｜12/31(木)\n\n公開ソース自動集計（前日〜当日）\n\n【ブログ｜12-30】\n川名凜｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12989006018.html\n\n【ブログ｜12-30】\n為永幸音｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12989005474.html\n\n【ブログ｜12-30】\n後藤花｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12989002981.html\n\n【ブログ｜12-30】\n長野桃羽｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12989002507.html\n\n【ブログ｜12-30】\n松本わかな｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988997011.html\n\n【ブログ｜12-30】\n伊勢鈴蘭｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988996758.html\n\n未連携：X／締切日時の抽出。名前・愛称による分類は出演確認ではありません。 取得要確認：公式ブログ、YouTube、研修生リハーサル日記、Instagram、TikTok、ブログ過去記事\n\n#アンジュルム #ANGERME #長野桃羽"
+    "2026-12-31": "☀️アンジュルム＆桃羽NEWS｜12/31(木)\n\n公開ソース自動集計（前日〜当日）\n\n【グループ｜12-31】\nNEW アンジュルム 平山遊季コンサート欠席に関するお知らせ アンジュルム\n🔗https://helloproject.com/angerme/news/21483/\n\n【ブログ｜12-31】\n後藤花｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12989104667.html\n\n【ブログ｜12-31】\n松本わかな｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12989095621.html\n\n【ブログ｜12-30】\n川名凜｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12989006018.html\n\n【ブログ｜12-30】\n為永幸音｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12989005474.html\n\n【ブログ｜12-30】\n後藤花｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12989002981.html\n\n【ブログ｜12-30】\n長野桃羽｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12989002507.html\n\n【ブログ｜12-30】\n松本わかな｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988997011.html\n\n【ブログ｜12-30】\n伊勢鈴蘭｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12988996758.html\n\n未連携：X／締切日時の抽出。名前・愛称による分類は出演確認ではありません。 取得要確認：公式ブログ、YouTube、研修生リハーサル日記、Instagram、TikTok、ブログ過去記事\n\n#アンジュルム #ANGERME #長野桃羽"
   },
-  "checked_at": "2026-12-31T18:29:39+09:00",
+  "checked_at": "2026-12-31T21:24:03+09:00",
   "sources": {
     "公式サイト掲載ブログ": {
       "state": "ok",
@@ -15507,7 +15709,7 @@
     },
     "公式ニュース": {
       "state": "ok",
-      "count": 7
+      "count": 10
     },
     "FC公開情報": {
       "state": "ok",
@@ -15605,7 +15807,7 @@
       "state": "not_configured"
     }
   },
-  "last_success_at": "2026-12-31T18:29:39+09:00",
+  "last_success_at": "2026-12-31T21:24:03+09:00",
   "archive_coverage": {
     "state": "paused",
     "detail": "過去記事の自動取得停止中・手動確認で補完",
@@ -15761,7 +15963,7 @@
         "processed": 0,
         "review": 0,
         "list_complete": false,
-        "indexed": 733,
+        "indexed": 743,
         "lucky": 6
       }
     },
