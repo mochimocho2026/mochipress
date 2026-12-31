@@ -17,7 +17,7 @@
       "artist": "ハロー！プロジェクト",
       "url": "https://helloproject.com/helloprokenshusei/event/362cb7ef8c20832e8b0462115ef809bd0a763ea4508b9b0831c9b1b0d3042e70/",
       "seen": "2027-01-01",
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     {
       "title": "1/22(金)ハロショ大阪店にて 『＜ハロショ大阪二人会 第五十一席＞～モーニング娘。'27岡村ほまれ＆井上春華～』トークイベント開催決定！＆【HELLO! PROJECT STREAM】にて配信決定！ モーニング娘。'27",
@@ -53,7 +53,7 @@
       "artist": "ハロー！プロジェクト",
       "url": "https://helloproject.com/beyooooonds/event/ddbabef9841132c9030f2400b8ab4719148c472b4524e2d4775de11958d01dc5/",
       "seen": "2027-01-01",
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     {
       "title": "発売4thアルバム『4th -daybreak-』発売記念イベント【一覧】 つばきファクトリー",
@@ -80,7 +80,7 @@
       "artist": "つばきファクトリー",
       "url": "https://helloproject.com/tsubakifactory/event/a1c7fdc1e4323318d1ef929a59bb82d25121f7c2de96a2b96ad76074f50f6f57/",
       "seen": "2027-01-01",
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     {
       "title": "BEYOOOOONDS「LIVE SDD BICYCLE 2027」出演！ BEYOOOOONDS",
@@ -107,7 +107,7 @@
       "artist": "BEYOOOOONDS",
       "url": "https://helloproject.com/beyooooonds/event/32443d8388a3138caa6e2d7d783e25ff6b976ddb28e867842e5619a3ee9f7a2d/",
       "seen": "2027-01-01",
-      "checked": "2026-12-31"
+      "checked": "2027-01-01"
     },
     {
       "title": "Hello! Project「NEW YEAR CELEBRATION 2027-OCHA NORMA-」 OCHA NORMA",
@@ -16632,7 +16632,7 @@
   "drafts": {
     "2027-01-01": "☀️アンジュルム＆桃羽NEWS｜1/1(金)\n\n公開ソース自動集計（前日〜当日）\n\n【FC・チケット｜01-01】\n「Hello! Projectデジタルコレクション」にて新春還元FESを開催します！\n🔗https://www.upfc.jp/helloproject/news_detail.php?@uid=KF3YGpD1twXxjAnS\n\n【グループ｜12-31】\nNEW アンジュルム 平山遊季コンサート欠席に関するお知らせ アンジュルム\n🔗https://helloproject.com/angerme/news/21483/\n\n【ブログ｜12-31】\n下井谷幸穂｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12989115353.html\n\n【ブログ｜12-31】\n川名凜｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12989114948.html\n\n【ブログ｜12-31】\n長野桃羽｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12989114893.html\n\n【ブログ｜12-31】\n伊勢鈴蘭｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12989113466.html\n\n【ブログ｜12-31】\n橋迫鈴｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12989110034.html\n\n【ブログ｜12-31】\n平山遊季｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12989105915.html\n\n【ブログ｜12-31】\n後藤花｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12989104667.html\n\n【ブログ｜12-31】\n松本わかな｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12989095621.html\n\n未連携：X／締切日時の抽出。名前・愛称による分類は出演確認ではありません。 取得要確認：公式ブログ、YouTube、研修生リハーサル日記、Instagram、TikTok、ブログ過去記事\n\n#アンジュルム #ANGERME #長野桃羽"
   },
-  "checked_at": "2027-01-01T03:20:40+09:00",
+  "checked_at": "2027-01-01T06:16:56+09:00",
   "sources": {
     "公式サイト掲載ブログ": {
       "state": "ok",
@@ -16739,7 +16739,7 @@
       "state": "not_configured"
     }
   },
-  "last_success_at": "2027-01-01T03:20:40+09:00",
+  "last_success_at": "2027-01-01T06:16:56+09:00",
   "archive_coverage": {
     "state": "paused",
     "detail": "過去記事の自動取得停止中・手動確認で補完",
