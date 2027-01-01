@@ -26,7 +26,7 @@
       "artist": "モーニング娘。'26",
       "url": "https://helloproject.com/morningmusume/event/5011b50e0a9ad733f93c3d4b8926b8208549248a1596d59b0194c3df8edfa8d7/",
       "seen": "2027-01-02",
-      "checked": "2027-01-01"
+      "checked": "2027-01-02"
     },
     {
       "title": "段原瑠々「BS-TBS Presents All That Music2027」出演！ Juice=Juice",
@@ -35,7 +35,7 @@
       "artist": "Juice=Juice",
       "url": "https://helloproject.com/juicejuice/event/5c60b63582760eaf6ad72c8ff16f39467c0982324fff535b76118085d4287f06/",
       "seen": "2027-01-02",
-      "checked": "2027-01-01"
+      "checked": "2027-01-02"
     },
     {
       "title": "Juice=Juice『第59回 NHK福祉大相撲』出演決定！ Juice=Juice",
@@ -44,7 +44,7 @@
       "artist": "Juice=Juice",
       "url": "https://helloproject.com/juicejuice/event/45f5d1c5af4212ac369d9123fd4e31a84c21aae387dde3cc160cf44ba8e5efa3/",
       "seen": "2027-01-02",
-      "checked": "2027-01-01"
+      "checked": "2027-01-02"
     },
     {
       "title": "Juice=Juice・BEYOOOOONDS「CENTRAL MUSIC & ENTERTAINMENT FESTIVAL 2027 Curated by THE FIRST TAKE」出演！ Juice=Juice BEYOOOOONDS",
@@ -62,7 +62,7 @@
       "artist": "つばきファクトリー",
       "url": "https://helloproject.com/tsubakifactory/event/9e7621dd4d7fee1ed578a1aaabddd23eb2c9bf35631dbc305722fc1af861dd9c/",
       "seen": "2027-01-02",
-      "checked": "2027-01-01"
+      "checked": "2027-01-02"
     },
     {
       "title": "Hello! Project 30th Anniversary「タイム・マシーン XXXX」 つばきファクトリー BEYOOOOONDS OCHA NORMA",
@@ -98,7 +98,7 @@
       "artist": "BEYOOOOONDS",
       "url": "https://helloproject.com/beyooooonds/event/bc8d1a3660aa3b854fd78cb6769c1d3a1a9cc63251451363d2ee698e0baff48a/",
       "seen": "2027-01-02",
-      "checked": "2027-01-01"
+      "checked": "2027-01-02"
     },
     {
       "title": "「JAPAN JAM 2027」BEYOOOOONDS出演決定！！ BEYOOOOONDS",
@@ -143,7 +143,7 @@
       "artist": "ロージークロニクル",
       "url": "https://helloproject.com/rosychronicle/event/b4f4ce24fd9e8586df0ea2e880e2521a2688667f20b852891635ec4685e4762b/",
       "seen": "2027-01-02",
-      "checked": "2027-01-01"
+      "checked": "2027-01-02"
     }
   ],
   "news": [
@@ -17750,7 +17750,7 @@
   "drafts": {
     "2027-01-02": "☀️アンジュルム＆桃羽NEWS｜1/2(土)\n\n公開ソース自動集計（前日〜当日）\n\n【FC・チケット｜01-01】\n「Hello! Projectデジタルコレクション」にて新春還元FESを開催します！\n🔗https://www.upfc.jp/helloproject/news_detail.php?@uid=KF3YGpD1twXxjAnS\n\n【ブログ｜01-01】\n為永幸音｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12989217968.html\n\n【ブログ｜01-01】\n長野桃羽｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12989217828.html\n\n【ブログ｜01-01】\n伊勢鈴蘭｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12989216088.html\n\n【ブログ｜01-01】\n川名凜｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12989215859.html\n\n【ブログ｜01-01】\n下井谷幸穂｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12989213894.html\n\n【ブログ｜01-01】\n松本わかな｜公式ブログ\n🔗https://ameblo.jp/angerme-new/entry-12989203433.html\n\n未連携：X／締切日時の抽出。名前・愛称による分類は出演確認ではありません。 取得要確認：公式ブログ、YouTube、研修生リハーサル日記、Instagram、TikTok、ブログ過去記事\n\n#アンジュルム #ANGERME #長野桃羽"
   },
-  "checked_at": "2027-01-02T00:28:47+09:00",
+  "checked_at": "2027-01-02T03:11:54+09:00",
   "sources": {
     "公式サイト掲載ブログ": {
       "state": "ok",
@@ -17857,7 +17857,7 @@
       "state": "not_configured"
     }
   },
-  "last_success_at": "2027-01-02T00:28:47+09:00",
+  "last_success_at": "2027-01-02T03:11:54+09:00",
   "archive_coverage": {
     "state": "paused",
     "detail": "過去記事の自動取得停止中・手動確認で補完",
